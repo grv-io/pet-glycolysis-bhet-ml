@@ -1,0 +1,11 @@
+model,split,R2,R2_sd,MAE,MAE_sd,n_seeds,rows_scored
+XGBoost (reference),unseen_catalyst,0.074,,20.97,,1,268
+XGBoost (reference),random,0.446,,16.04,,1,268
+"Keras ANN A (64-32, no reg.)",unseen_catalyst,-0.978,,29.55,,1,268
+Keras ANN B (L2 + dropout + early stop),unseen_catalyst,-0.564,0.074,26.83,0.72,3,268
+"Keras ANN A (64-32, no reg.)",random,0.219,,17.99,,1,268
+Keras ANN B (L2 + dropout + early stop),random,0.258,0.037,19.23,0.51,3,268
+Kinetic-hybrid NN (torch),unseen_catalyst,-0.347,,23.69,,3,268
+Kinetic-hybrid NN (torch),random,0.33,,16.21,,3,268
+"XGBoost, no offset","new catalyst, known lab",0.468,,15.65,,1,168
+XGBoost + lab offset,"new catalyst, known lab",0.482,,15.35,,1,168
