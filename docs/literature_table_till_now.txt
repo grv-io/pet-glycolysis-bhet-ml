@@ -1,0 +1,148 @@
+           Paper Title                      Authors & Year                   Paper Link (DOI)         PDF (Drive      Catalyst / Material                  Active Sites               Physicochemical                      Temperature (°    Pressure /      Timing /      Performance                              Additional Notes
+                                                                                                           Link)                                                                           Properties                                C)      Flow Rate     TOS (Hours)  (Conversion/Yield)              Recycled 5 times; easily filtered.
+                                                                                                                  Pd-Cu / gamma-Al2O3 (5                                                                                                      Atmospheric                                               High SA prevents ZnO thermal
+                                                                                                                  wt%)                      SECTION 1: NANO CATALYSTS & SUPPORTED METALS                                                      Atmospheric                                               aggregation. Colorless BHET obtained.
+                                                                                                                                                                                                                                              Atmospheric
+PET Glycolysis to BHET Efficiently          Lei Zhou et al. (2024)     10.3390/molecules29184305 NA                                         Lewis acid: Cu(delta)+, Pd(delta)+ polarize Support matrix; Cu/Pd ratio 2.5:1  160                Atmospheric  80 min       99% Conv. / 86% BHET Yield      Outstanding energy economy coefficient.
+Catalyzed by Stable and Recyclable Pd-                                                                                                                                                                                                     Microwave 800W
+Cu/gamma-Al2O3                                                                                                                              C=O.                                                                                              Atmospheric                                               Highly resistant to real waste bottle
+                                                                                                                                                                                                                                                                                                        dyes/additives.
+Colorless BHET obtained from PET by         Suojiang Zhang, Janet S. https://www.researchgate. NA                 ZnO / SBA-15 (5 wt%)      Lewis acid: Lattice Zn2+. Lewis base:  Mesoporous silica support               197                Atmospheric  1h           100% Conv. / 91% BHET Yield
+modified mesoporous catalyst ZnO/SBA-                                                                                                                                                                                                                                                                   Fastest heterogeneous glycolytic process
+15                                          Lee (2022)                 net/publication/354483877_C                                          Siloxane bridges on SBA-15.                                                                          0.7 bar                                                using microwave irradiation.
+
+                                                                       olorless_BHET_obtained_fro                                                                                                                                             Atmospheric                                               Outstanding dispersion of active phase.
+                                                                                                                                                                                                                                              Atmospheric
+                                                                       m_PET_by_modified_mesopo                                                                                                                                               Atmospheric                                               Water-tolerant solid acid catalyst.
+                                                                                                                                                                                                                                              1 atm H2/Ar
+                                                                       rous_catalyst_ZnOSBA-15                                                                                                                                                Atmospheric                                               Outperformed hydrothermal and solvent-
+                                                                                                                                                                                                                                              Atmospheric                                               free synthesis methods.
+Efficient Recycling of Polyethylene         Jin-Tao Du, Yu-Hang Gu, https://www.researchgate. NA                  ZnFe2O4 (3-6 nm)          Lewis base: Rich oxygen vacancies      3-6 nm particle size                    200                Atmospheric  1h           99.1% Conv. / 90.2% BHET Yield
+Terephthalate by Ultrasmall ZnFe2O4                                                                                                                                                                                                                                                                     Performance linked to decarbonation
+Nanoparticles                               Hao Wu, Tengfei Li, Jian- net/publication/405056090_E                                           strongly adsorb EG.                                                                                                                                         temp. Regenerable.
+                                                                                                                                                                                                                                                                                                        Zero-cost precursor; sustainable
+                                            Feng Chen (2026)           fficient_Recycling_of_Polyeth                                                                                                                                                                                                    chemistry.
+
+                                                                       ylene_Terephthalate_by_Ultra                                                                                                                                                                                                     Converts biowaste to functional upcycling
+                                                                                                                                                                                                                                                                                                        catalyst.
+                                                                       small_ZnFe_2_O_4_Nanoparti                                                                                                                                                                                                       Undergoes hydrogenolysis/beta-scission,
+                                                                                                                                                                                                                                                                                                        not standard glycolysis.
+                                                                       cles
+                                                                                                                                                                                                                                                                                                        Kinetic baseline. Difficult to separate
+Integrated Chemical Upcycling of Poly Devendra Sharma et al. NA                                       NA          Ni2P-SiO2                 Lewis acid: Ni(delta)+. Lewis base: P  Frustrated Lewis Pair character         180                             10 h         Complete Conv. / High BHET      heavy metals from BHET.
+                                                                                                                  CaO                                                                                                                                                                                   Reaction limited by thermodynamic
+(ethylene terephthalate) Waste to Multiple (2025)                                                                                           (delta)-.                                                                                                                   Yield                           equilibrium with dimers.
+
+Value-Added Products Catalyzed by Ni2P                                                                                                                                                                                                                                                                  Deactivates completely in presence of
+                                                                                                                                                                                                                                                                                                        trace water due to protonation.
+Supported on SiO2
+
+                                                                                                                                        SECTION 2: MIXED METAL OXIDES & HETEROGENEOUS CATALYSTS
+
+Simplified, fast, and efficient microwave   Karzan H. Zangana,         https://www.researchgate. NA                                         Lewis base: Lattice O2- on highly      Heterogeneous solid                     N/R                             3.5 min 75% BHET Yield
+assisted chemical recycling of poly         Antonio Fernandez-         net/publication/364730747_S
+(ethylene terephthalate) waste              Mato, Justin D. Holmes     implified_fast_and_efficient_                                        dispersed CaO.
+                                            (2023)                     microwave_assisted_chemica
+Heterogeneous CaO(SrO, BaO)/MCF as                                     l_recycling_of_poly_ethylene_t
+highly active and recyclable catalysts for                             erephthalate_waste
+the glycolysis of poly(ethylene
+terephthalate)                              Yujun Zhao, Mengshuai      https://www.researchgate. NA               12% CaO / MCF             Lewis base: O2- active sites on        Mesocellular porous foam, 3D            N/R                             N/R          100% Conv. / >80% BHET Yield
+                                            Liu, Ruiyang Zhao,         net/publication/327497416_H
+Chemical Recycling of Used PET by           Fusheng Liu, Xiaoping      eterogeneous_CaOSrO_BaOM                                             external/internal foam structure.      open porous structure
+Glycolysis Using Niobia-Based Catalysts     Ge, Shitao Yu (2018)       CF_as_highly_active_and_recy
+                                                                       clable_catalysts_for_the_glyc
+A comparative study of cobalt ferrite                                  olysis_of_polyethylene_tereph
+(CoFe2O4) catalysts                                                    thalate
+
+Co-Al-CO3 layered double hydroxide: an      Shadi                      https://pubs.acs.org/doi/10. NA            SO4(2-)/Nb2O5 * nH2O (20 Bronsted acid: Surface sulfates. Lewis Calcined at 300 C                        195                             220 min 100% Conv. / 85% BHET Yield
+efficient and regenerable catalyst for
+glycolysis of polyethylene terephthalate    Shirazimoghaddam,          1021/acsengineeringau.                     wt%)                      acid: Nb5+.
+
+                                            Ihsan Amin, Jimmy A. 2c00029?
+
+                                            Faria Albanese, N.         __cf_chl_f_tk=jeFP25imyqVGl
+
+                                            Raveendran Shiju (2023) Ft_cWmG9e58j4jbUwEbZhgn
+
+                                                                       xIE2ufM-1783424029-1.0.1.1-
+
+                                                                       9Q9FVpPV48NLrhMGzbKLmf
+
+                                                                       TrLdUGTL1EQ1dSHszvAE4
+
+                                            Somayeh Mohammadi,         https://www.researchgate. NA               CoFe2O4 (Coprecipitated)  Lewis acid: Co2+, Fe3+, synergized by  Trapped FeCl3 in lattice                200                             1h           95.4% BHET Yield
+                                            Martin Bouldo, Mojtaba     net/publication/381912919_F
+                                            Enayati (2024)             eCl3-                                                                trapped FeCl3.
+                                                                       Doped_Cobalt_Ferrite_as_an_
+                                                                       Efficient_Magnetic_Catalyst_f
+                                                                       or_PET_Glycolysis_Depolymer
+                                                                       ization
+
+                                            Deepthi Thomas et al. NA                                  NA          Co-Al-CO3 LDH (Co:Al = 3:1) Bronsted base: Interlayer CO3(2-)    Nanoplatelets <50 nm; d003 7.7          180                             2h           100% Conv. / 96% BHET Yield
+
+                                            (2023)                                                                                          abstracts H+.                          A
+
+                                                                                                                                                  SECTION 3: BIOMASS DERIVED CATALYSTS
+
+Effective catalysts derived from waste      Isti Yunita, Siraphat      https://www.researchgate. NA               Ostrich Eggshell CaO      Lewis base: O2- strongly activates EG  Biomass-derived oxide                   192                             2h           76.4% BHET Yield
+ostrich eggshells for glycolysis of post-   Putisompon, Peerapong      net/publication/331230389_E
+consumer PET bottles                        Chumkaeo, Thinnaphat       ffective_catalysts_derived_fro                                       hydroxyls.
+                                            Poonsawat, Ekasith         m_waste_ostrich_eggshells_f
+                                            Somsook (2019)             or_glycolysis_of_post-
+                                                                       consumer_PET_bottles
+
+Glycolysis of Poly(Ethylene Terephthalate) Samson                      10.3390/polym13010037          NA          Waste Orange Peel Carbon  Lewis base: Alkaline earth oxides inherent Mesoporous (Type-IV isotherm)          190                          90 min       100% Conv. / 79% BHET Yield
+                                                                                                                  (Ash)                     in biochar abstract EG protons.                                                   260
+Using Biomass-Waste Derived Recyclable Lalhmangaihzuala et al.                                                                                                                                                             180-190
+                                                                                                                                                                                                                              196
+Heterogeneous Catalyst                      (2020)
+
+Catalytic Degradation of Polyethylene       Yufang Wu et al. (2022) 10.1002/anie.202117528            NA          UiO-66(Zr)            SECTION 4: METAL-ORGANIC FRAMEWORKS (MOFs) & ZEOLITES                                                              24 h         98% Yield to TA/MMT
+
+Terephthalate Using a Phase-Transitional                                                                                                       Lewis acid: Zr6 nodes. Transforms to MIL- Zr-based MOF
+                                                                                                                                               140A.
+
+Zirconium-Based Metal-Organic
+
+Framework
+
+Chemical recycling of PET by catalyzed      Mateus E. Viana, A. Riul, https://www.sciencedirect. NA               Zn(OAc)2 * 2H2O           SECTION 5: HOMOGENEOUS SALTS & ORGANOCATALYSTS                                                                 3-4 h        ~100% Conv. / >90% BHET Yield
+glycolysis: Kinetics of the heterogeneous   Gizilene M. Carvalho, A. com/science/article/abs/pii/
+reaction                                    Rubira, E. Muniz (2012) S1385894711008588?via%                                                   Lewis acid: Zn2+ coordinates ester C=O. Dissolved homogeneous
+                                                                                                                                             Lewis base: Acetate activates EG.
+Kinetics of catalytic glycolysis of PET                                        3Dihub
+wastes with sodium carbonate
+                                            R. Lopez-Fonseca, I.       https://www.researchgate. NA               Na2CO3                    Bronsted base: CO3(2-) abstracts proton, Dissolved homogeneous                                                 1h           ~80% BHET Yield
+Unraveling the role of water in catalytic   Duque-Ingunza, B. de       net/publication/241114394_K                                          forms EG- nucleophile.
+glycolysis of PET                           Rivas, L. Flores-Giraldo,  inetics_of_catalytic_glycolysis
+                                            J. I. Gutierrez-Ortiz      _of_PET_wastes_with_sodium
+                                            (2011)                     _carbonate
+
+                                            Zixian Jia, Jie Zhang, Lin https://www.researchgate. NA               TBD and DBU               Organobase: Strong proton abstraction. Soluble organocatalyst                  180-190                         >1 h         Severe yield loss with water
+
+                                            Gao, Hongyu Sun,           net/publication/394648504_U
+
+                                            Jianfeng Chen, Lijiao nraveling_the_role_of_water_i
+
+                                            Qin, Jianzhong Yin         n_catalytic_glycolysis_of_PET
+
+                                            (2025)
+                 Paper Title                Authors & Year            Paper Link (DOI)  PDF (Drive      Catalyst / Material                  Active Sites                   Physicochemical        Temperature (°  Pressure /     Timing /      Performance                              Additional Notes
+                                                                                             Link)  CAAC-Cu (3 wt%)                                                               Properties                 C)    Flow Rate    TOS (Hours)  (Conversion/Yield)
+Efficient Glycolysis of Polyethylene     Lei Zhou, Enbo Qin, Hao                                                             Lewis acid: Cu+ activates C=O. Bronsted                                                                                                         Extraordinary activity at very low
+Terephthalate (PET) Catalyzed by Cyclic  Huang, Yuanyou Wang,     https://www.researchgate. NA                               base: Amino-carbene bonds with EG.       Ea = 98.7 kJ/mol                       160   Atmospheric  90 min       98.2% Conv. / 86.5% BHET Yield  temperatures.
+(alkyl)(amino)carbene Copper Complexes   Mingxin Li (2024)        net/publication/383969465_P
+                                                                  ET_Glycolysis_to_BHET_Effici
+                                                                  ently_Catalyzed_by_Stable_an
+                                                                  d_Recyclable_Pd-Cug-Al2O3
+
+Efficient Glycolysis of Waste PET at Room Cheng Zhang et al.      NA                    NA          TFA-TBD-Zn(OAc)2         Bifunctional: Guanidine base (TBD)       Anisole co-solvent utilized  30-140          Atmospheric  1.5 h        100% Conv. / 96.1% BHET Yield Achieves near-quantitative yield at ultra-
+                                                                                                                                                                                                     190           Atmospheric   3h                                                        low temps (30 C).
+Temperature Enabled by a Bifunctional (2026)                                                                                 abstracts proton; Zn2+ activates ester.
+
+Catalyst System and Co-solvent
+
+Chemical recycling of poly(ethylene      Graziela Baccarin et al. NA                    NA          Lithium octoate          Lewis acid: Li+. Lewis base: Octoate     Dissolved in PEG400                                                    N/R (Oligoesters obtained)      Specifically applied to post-consumer
+terephthalate) fiber residues from two   (2021)                                                                              anion.                                                                                                                                          marine ropes.
+sources
+

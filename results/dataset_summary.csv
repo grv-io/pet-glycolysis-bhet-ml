@@ -1,0 +1,39 @@
+section,item,count
+totals,papers listed,70
+totals,papers contributing rows,55
+totals,rows,922
+totals,rows with DOI,901
+papers_by_access,full text,41
+papers_by_access,abstract only,21
+papers_by_access,not reachable,8
+papers_by_access_detailed,full_text,31
+papers_by_access_detailed,abstract_only,21
+papers_by_access_detailed,failed,8
+papers_by_access_detailed,full_text_pdf,7
+papers_by_access_detailed,local_file,3
+papers_by_source_type,original,60
+papers_by_source_type,review,9
+papers_by_source_type,dataset,1
+rows_by_source_type,original,458
+rows_by_source_type,dataset,272
+rows_by_source_type,review_table,192
+rows_by_verify_status,confirmed,563
+rows_by_verify_status,corrected,282
+rows_by_verify_status,unverifiable,43
+rows_by_verify_status,added,34
+rows_by_catalyst_class,organocatalyst,317
+rows_by_catalyst_class,supported_metal_or_oxide,113
+rows_by_catalyst_class,metal_salt_homogeneous,84
+rows_by_catalyst_class,ionic_liquid,72
+rows_by_catalyst_class,biomass_or_waste_derived,58
+rows_by_catalyst_class,LDH_hydrotalcite,53
+rows_by_catalyst_class,metal_oxide,48
+rows_by_catalyst_class,other,41
+rows_by_catalyst_class,spinel_ferrite,25
+rows_by_catalyst_class,DES,23
+rows_by_catalyst_class,mixed_oxide,21
+rows_by_catalyst_class,none_blank,17
+rows_by_catalyst_class,zeolite_or_clay,16
+rows_by_catalyst_class,MOF,15
+rows_by_catalyst_class,polyoxometalate,14
+rows_by_catalyst_class,carbon_based,5

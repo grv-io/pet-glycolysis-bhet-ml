@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# full texts and PDFs of papers are copyrighted: not stored in the repo (see data/papers.csv for DOIs)
+pdfs/
+sources/
+.elsevier_key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+subset,split,model,R2,MAE
+metal_heterogeneous,random,xgb_v1,0.456,15.5
+metal_heterogeneous,random,xgb_monotone,0.493,14.9
+metal_heterogeneous,random,kinetic_hybrid,0.376,15.5
+metal_heterogeneous,random,ensemble_mono+hybrid,0.504,14.5
+metal_heterogeneous,new_paper,xgb_v1,-0.027,22.8
+metal_heterogeneous,new_paper,xgb_monotone,-0.011,23.1
+metal_heterogeneous,new_paper,kinetic_hybrid,-0.41,25.0
+metal_heterogeneous,new_paper,ensemble_mono+hybrid,-0.02,21.8
+metal_heterogeneous,new_catalyst,xgb_v1,0.216,19.3
+metal_heterogeneous,new_catalyst,xgb_monotone,0.181,19.8
+metal_heterogeneous,new_catalyst,kinetic_hybrid,-0.523,25.3
+metal_heterogeneous,new_catalyst,ensemble_mono+hybrid,0.055,20.8

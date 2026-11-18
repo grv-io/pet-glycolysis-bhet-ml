@@ -1,0 +1,16 @@
+split,model,R2,MAE_pct_points
+random,xgb_all_features,0.558,15.2
+random,xgb_conditions_only,0.408,18.0
+random,random_forest,0.593,14.4
+random,gaussian_process,0.488,16.5
+new_paper,xgb_all_features,-0.107,25.7
+new_paper,xgb_conditions_only,-0.114,25.4
+new_paper,random_forest,-0.131,25.7
+new_paper,gaussian_process,-0.098,27.1
+new_catalyst,xgb_all_features,0.066,23.1
+new_catalyst,xgb_conditions_only,-0.072,24.4
+new_catalyst,random_forest,-0.038,23.9
+new_catalyst,gaussian_process,0.017,25.5
+random,baseline_class_mean,0.167,22.6
+new_paper,baseline_class_mean,-0.111,26.0
+new_catalyst,baseline_class_mean,-0.009,25.4

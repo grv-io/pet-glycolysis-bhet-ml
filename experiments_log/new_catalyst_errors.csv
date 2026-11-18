@@ -1,0 +1,671 @@
+catalyst,class,paper,true,pred,abs_err
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,16.59,87.4,70.81
+[Bmim]ZnCl3,ionic_liquid,P046,0.1315,70.2,70.0685
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,19.0,87.3,68.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,11.1,77.3,66.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,11.1,77.3,66.2
+C12H28N6,organocatalyst,P052,9.0,74.8,65.8
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,7.5,73.1,65.6
+[BMIM][OAc],ionic_liquid,P050,98.0,32.5,65.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,7.9,73.1,65.19999999999999
+[Bmim]ZnCl3,ionic_liquid,P046,1.5615,66.7,65.13850000000001
+[Bmim]ZnCl3,ionic_liquid,P046,0.7044,65.0,64.2956
+CAAC-CuCl,other,P015,86.5,23.1,63.4
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.3,76.9,62.60000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.8,76.9,62.10000000000001
+[Bmim]ZnCl3,ionic_liquid,P046,7.849,69.9,62.051
+[Bmim]ZnCl3,ionic_liquid,P046,0.6499,62.4,61.750099999999996
+None (uncatalyzed),none_blank,P048,3.35,65.0,61.65
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,24.1,84.6,60.49999999999999
+C12H28N6,organocatalyst,P052,11.0,71.2,60.2
+[Bmim]ZnCl3,ionic_liquid,P046,16.2325,74.6,58.36749999999999
+CoCl2 1:3 dcype,other,P021,10.0,68.0,58.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,26.7,84.6,57.89999999999999
+CuAl-CO3,LDH_hydrotalcite,P033,0.0,57.7,57.7
+CuAl-CO3,LDH_hydrotalcite,P033,0.0,57.7,57.7
+C14H18N2,organocatalyst,P053,89.0,31.4,57.6
+KOAc,metal_salt_homogeneous,P021,87.0,29.5,57.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,17.1,74.6,57.49999999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.9,56.7,55.800000000000004
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,12.1,67.8,55.699999999999996
+CaO/MCF,supported_metal_or_oxide,P006,12.6,68.2,55.6
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,7.6,63.1,55.5
+ZnO,metal_oxide,P029,91.2,35.8,55.400000000000006
+ZnO,metal_oxide,P029,92.6,37.2,55.39999999999999
+"[P6,6,6,14][Dec]",ionic_liquid,P050,75.0,19.7,55.3
+ZnO,metal_oxide,P029,92.4,37.2,55.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.8,69.9,55.10000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,17.2,72.0,54.8
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,10.0,64.3,54.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,8.9,63.1,54.2
+Si-TEA,organocatalyst,P065,87.0,33.0,54.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,18.0,72.0,54.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,20.7,74.6,53.89999999999999
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,7.0,60.6,53.6
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.4,67.8,53.4
+ZnO,metal_oxide,P029,89.18,35.8,53.38000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,9.8,63.1,53.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,21.2,74.4,53.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,3.6,56.7,53.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,29.3,82.3,53.0
+C12H28N6,organocatalyst,P052,22.0,74.8,52.8
+"[P6,6,6,14][Dec]",ionic_liquid,P050,72.4,19.7,52.7
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,17.2,69.9,52.7
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,4.1,56.7,52.6
+None (control),none_blank,P050,0.0,52.4,52.4
+[Bmim]ZnCl3,ionic_liquid,P046,15.048,67.3,52.251999999999995
+[Bmim]ZnCl3,ionic_liquid,P046,18.5935,70.7,52.106500000000004
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,30.3,82.3,52.0
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,87.1,35.6,51.49999999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,22.9,74.3,51.4
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,18.6,69.9,51.300000000000004
+CaO,biomass_or_waste_derived,P057,0.0,51.2,51.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,23.4,74.4,51.00000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,23.4,74.4,51.00000000000001
+C14H18N2,organocatalyst,P053,83.0,32.7,50.3
+Fe3O4,metal_oxide,P008,12.7,62.5,49.8
+"[P6,6,6,14][Dec]",ionic_liquid,P050,69.0,19.7,49.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,22.4,71.6,49.199999999999996
+[Bmim]ZnCl3,ionic_liquid,P046,16.1729,65.1,48.927099999999996
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,30.2,78.9,48.7
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,27.6,76.1,48.49999999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,28.1,76.1,47.99999999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,23.2,70.9,47.7
+CoFe2O4,spinel_ferrite,P008,20.1,67.7,47.6
+CaO/MCF,supported_metal_or_oxide,P006,10.4,57.5,47.1
+Fe3O4@ZIF-8,MOF,P041,49.0,96.1,47.099999999999994
+ZnO,metal_oxide,P029,82.8,35.8,47.0
+Si-TEA,organocatalyst,P065,80.0,33.0,47.0
+[Bmim]ZnCl3,ionic_liquid,P046,18.1154,65.1,46.98459999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,10.0,56.7,46.7
+[Bmim]Zn(OAc)3,ionic_liquid,P021,72.44,26.0,46.44
+γ-Fe2O3,metal_oxide,P017,40.0,86.4,46.400000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,28.2,74.3,46.099999999999994
+ZnSO4,metal_salt_homogeneous,P021,1.27,47.2,45.93
+Co-Al-CO3 LDH,LDH_hydrotalcite,P009,96.0,50.5,45.5
+[Bmim]ZnCl3,ionic_liquid,P046,18.9777,64.4,45.42230000000001
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,23.0,68.4,45.400000000000006
+"[P6,6,6,14][Dec]",ionic_liquid,P050,64.9,19.7,45.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,11.5,56.7,45.2
+C14H18N2,organocatalyst,P053,100.0,54.9,45.1
+[Bmim]ZnCl3,ionic_liquid,P046,20.495,65.1,44.60499999999999
+C14H18N2,organocatalyst,P053,75.0,30.6,44.4
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,30.6,75.0,44.4
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,20.0,64.3,44.3
+Si-TEA,organocatalyst,P065,0.0,44.0,44.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,30.3,74.3,44.0
+Si-TEA,organocatalyst,P065,0.0,44.0,44.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,19.6,63.6,44.0
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,79.6,35.6,43.99999999999999
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,8.4,51.9,43.5
+CH2N2,organocatalyst,P021,95.0,51.6,43.4
+[Ni(COD)2] 1:4 P(OiPr)3,other,P021,0.0,43.1,43.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,13.9,56.7,42.800000000000004
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,31.9,74.3,42.4
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,20.0,62.3,42.3
+no catalyst,none_blank,P033,0.0,42.1,42.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.6,56.7,42.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,15.3,56.8,41.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,32.8,74.3,41.5
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,76.8,35.6,41.199999999999996
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,76.8,35.6,41.199999999999996
+[Bmim]ZnCl3,ionic_liquid,P046,29.4154,70.6,41.18459999999999
+CaO,biomass_or_waste_derived,P057,13.96,55.1,41.14
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,33.2,74.3,41.099999999999994
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,38.0,78.9,40.900000000000006
+CaO,biomass_or_waste_derived,P010,33.0,73.8,40.8
+ZnO,metal_oxide,P029,90.5,49.9,40.6
+CaO,biomass_or_waste_derived,P057,14.55,55.1,40.55
+RZnO,metal_oxide,P017,50.0,90.5,40.5
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,99.0,58.7,40.3
+Fe3O4@SiO2-IL magnetic nanoparticles,other,P021,100.0,59.9,40.1
+CaO,biomass_or_waste_derived,P057,22.8,62.8,40.0
+CaO,biomass_or_waste_derived,P057,20.29,60.2,39.910000000000004
+Zn(NO3)2,metal_salt_homogeneous,P021,7.32,47.0,39.68
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,75.2,35.6,39.6
+[Ni(COD)2] 1:2 dppe,other,P021,71.0,31.4,39.6
+CoFe2O4,spinel_ferrite,P008,95.4,55.9,39.50000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,12.5,51.9,39.4
+"cobalt oxide nanoparticles (NaBH4 route, core-shell)",metal_oxide,P027,90.0,50.7,39.3
+CaO,biomass_or_waste_derived,P057,16.06,55.1,39.040000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,36.0,75.0,39.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,49.7,88.5,38.8
+CoFe2O4,spinel_ferrite,P008,17.3,56.0,38.7
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,39.4,78.1,38.699999999999996
+Co(OAc)2,metal_salt_homogeneous,P021,78.69,40.1,38.589999999999996
+Fe3O4,metal_oxide,P029,3.6,41.8,38.199999999999996
+CaO,biomass_or_waste_derived,P057,6.94,44.9,37.96
+CoFe2O4,spinel_ferrite,P008,32.5,70.4,37.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,43.3,81.2,37.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,36.5,74.4,37.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,41.0,78.9,37.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,18.8,56.7,37.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,50.7,88.5,37.8
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,19.1,56.9,37.8
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,40.3,78.1,37.8
+No catalyst,none_blank,P008,9.5,47.2,37.7
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,19.0,56.7,37.7
+Si-TEA,organocatalyst,P065,88.0,50.5,37.5
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,73.0,35.6,37.4
+Ni2P/SiO2,supported_metal_or_oxide,P001,0.0,37.3,37.3
+[C6COOHbim]Br,ionic_liquid,P021,8.5,45.8,37.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,14.6,51.9,37.3
+Ni2P/SiO2,supported_metal_or_oxide,P001,0.0,37.3,37.3
+MnO2,metal_oxide,P021,100.0,62.9,37.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.1,37.1,37.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,37.5,74.4,36.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.4,37.1,36.7
+Si-TEA,organocatalyst,P065,90.0,53.4,36.6
+CaO/MCF,supported_metal_or_oxide,P006,31.8,68.2,36.400000000000006
+Si-TEA,organocatalyst,P065,88.5,52.1,36.4
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,26.0,62.3,36.3
+[C10COOHbim]Br,ionic_liquid,P021,9.5,45.8,36.3
+[Ni(COD)2] 1:2 dppe,other,P021,67.0,30.9,36.1
+CaO/MCF,supported_metal_or_oxide,P006,80.7,44.6,36.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,29.1,65.2,36.1
+[Ni(COD)2] 1:2 dppe,other,P021,67.0,30.9,36.1
+Zn(OAc)2,metal_salt_homogeneous,P044,80.0,44.0,36.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,20.8,56.7,35.900000000000006
+[Bmim]ZnCl3,ionic_liquid,P046,38.2821,74.1,35.817899999999995
+Ti/SBA-15,supported_metal_or_oxide,P035,87.2,51.4,35.800000000000004
+[Co(dcype)Cl2],other,P021,10.0,45.8,35.8
+Si-TEA,organocatalyst,P065,89.0,53.4,35.6
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,21.3,56.7,35.400000000000006
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,14.0,49.4,35.4
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,42.8,78.1,35.3
+Ni2P/SiO2,supported_metal_or_oxide,P001,42.0,77.3,35.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,46.0,81.2,35.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,30.1,65.2,35.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,2.1,37.1,35.0
+ChCl:Zn(OAc)2,DES,P054,91.6,56.6,34.99999999999999
+CeO2,metal_oxide,P029,6.1,40.6,34.5
+Si-TEA,organocatalyst,P065,85.0,50.5,34.5
+Blank,none_blank,P006,0.0,34.3,34.3
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,30.0,64.3,34.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,29.3,63.6,34.3
+FeSO4,metal_salt_homogeneous,P021,12.0,46.3,34.3
+amino acid ionic liquid,ionic_liquid,P056,84.5,50.3,34.2
+"[P6,6,6,14]Cl",ionic_liquid,P050,0.0,33.8,33.8
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,31.5,65.2,33.7
+Si-TEA,organocatalyst,P065,87.0,53.4,33.6
+NiAl-CO3,LDH_hydrotalcite,P033,62.34,28.9,33.440000000000005
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,30.0,63.4,33.4
+N(C2H5)3,organocatalyst,P065,91.0,57.9,33.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,23.7,56.7,33.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,23.9,56.7,32.800000000000004
+[MTOA]Cl,ionic_liquid,P050,0.0,32.7,32.7
+ZnO,metal_oxide,P029,68.4,35.8,32.60000000000001
+Ni(NO3)2,metal_salt_homogeneous,P021,4.0,36.6,32.6
+CaO,biomass_or_waste_derived,P057,20.31,52.7,32.39
+SiO2 (MCF),other,P006,0.0,32.2,32.2
+N(C4H9)3,organocatalyst,P053,3.9,35.7,31.800000000000004
+"1,2,2,6,6-pentamethylpiperidine",organocatalyst,P053,3.9,35.7,31.800000000000004
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,33.4,65.0,31.6
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,88.0,56.4,31.6
+Si-TEA,organocatalyst,P065,83.0,51.7,31.299999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,57.2,88.5,31.299999999999997
+Zn(OAc)2,metal_salt_homogeneous,P021,23.0,54.3,31.299999999999997
+Mg-Al-O@Fe3O4,mixed_oxide,P021,82.0,50.8,31.200000000000003
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,80.0,48.9,31.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,25.9,56.9,31.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,32.6,63.6,31.0
+CAAC-CuCl,other,P015,49.3,18.3,30.999999999999996
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,25.9,56.7,30.800000000000004
+Graphite carbon nitride colloid (GCNC),carbon_based,P021,80.3,49.5,30.799999999999997
+TFA-TBD + Zn(OAc)2,other,P016,96.1,65.6,30.5
+CAAC-CuCl,other,P015,48.7,18.3,30.400000000000002
+"Ca/Mg/K-rich mineral ash, mainly metal oxides",biomass_or_waste_derived,P059,79.57,49.2,30.36999999999999
+[Ni(COD)2] 1:2 dppf,other,P021,15.0,45.3,30.299999999999997
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,62.48,92.7,30.220000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,48.9,79.0,30.1
+[Ni(COD)2] 1:4 PPh3,other,P021,13.0,43.1,30.1
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,26.8,56.9,30.099999999999998
+[C10COOHbim]NTf2,ionic_liquid,P021,7.5,37.4,29.9
+Mn(OAc)2,metal_salt_homogeneous,P021,80.77,50.9,29.869999999999997
+TFA-TBD + Zn(OAc)2,other,P016,90.8,61.0,29.799999999999997
+[Co(dcype)Cl2],other,P021,82.0,52.4,29.6
+CaAl-CO3,LDH_hydrotalcite,P033,16.23,45.7,29.470000000000002
+CaAl-CO3,LDH_hydrotalcite,P033,16.23,45.7,29.470000000000002
+Urea/Zn(OAc)2,metal_salt_homogeneous,P021,77.9,48.5,29.400000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,27.4,56.8,29.4
+MgO,mixed_oxide,P028,84.0,55.2,28.799999999999997
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,93.0,64.2,28.799999999999997
+Zn(OAc)2,metal_salt_homogeneous,P021,83.88,55.1,28.779999999999994
+Cu(OAc)2,metal_salt_homogeneous,P021,1.16,29.9,28.74
+ZnO,metal_oxide,P029,8.7,37.2,28.500000000000004
+CaO/MCF,supported_metal_or_oxide,P006,7.8,36.1,28.3
+Si-TEA,organocatalyst,P065,0.0,28.3,28.3
+Si-TEA,organocatalyst,P065,0.0,28.3,28.3
+Si-TEA,organocatalyst,P065,0.0,28.3,28.3
+Si-TEA,organocatalyst,P065,0.0,28.3,28.3
+[Ni(COD)2] 1:2 dcype,other,P021,59.0,30.9,28.1
+CaO,biomass_or_waste_derived,P057,0.0,27.9,27.9
+Zn(OAc)2,metal_salt_homogeneous,P021,82.97,55.1,27.869999999999997
+PbAl-CO3,LDH_hydrotalcite,P033,75.6,47.8,27.799999999999997
+PbAl-CO3,LDH_hydrotalcite,P033,75.6,47.8,27.799999999999997
+[BMIM][OAc],ionic_liquid,P050,0.0,27.6,27.6
+[BMIM][OAc],ionic_liquid,P050,0.0,27.6,27.6
+Ni2P/SiO2,supported_metal_or_oxide,P001,93.0,65.4,27.599999999999994
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.0,27.5,27.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.0,27.5,27.5
+[BMIM][OAc],ionic_liquid,P050,5.0,32.5,27.5
+[Bmim]ZnCl3,ionic_liquid,P046,37.5753,65.0,27.4247
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,0.3,27.5,27.2
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,78.0,50.9,27.1
+C12H28N6,organocatalyst,P052,26.0,53.1,27.1
+IL/SiO2@Fe3O4,ionic_liquid,P019,100.0,72.9,27.099999999999994
+Cu(OAc)2,metal_salt_homogeneous,P021,14.68,41.6,26.92
+Ni(OAc)2,metal_salt_homogeneous,P021,1.22,27.7,26.48
+Al2O3,metal_oxide,P029,0.8,27.1,26.3
+FeCl3,metal_salt_homogeneous,P008,65.1,38.8,26.299999999999997
+Si-TEA,organocatalyst,P065,74.0,47.8,26.200000000000003
+CaO,biomass_or_waste_derived,P057,0.0,26.2,26.2
+CoFe2O4,spinel_ferrite,P008,97.1,70.9,26.19999999999999
+C12H28N6,organocatalyst,P052,49.0,74.8,25.799999999999997
+Si-TEA,organocatalyst,P065,79.0,53.3,25.700000000000003
+Ni2P/SiO2,supported_metal_or_oxide,P001,92.0,66.3,25.700000000000003
+BEt3,organocatalyst,P021,56.0,30.4,25.6
+ZnAl-CO3,LDH_hydrotalcite,P033,48.7,74.3,25.599999999999994
+CoAl-CO3,LDH_hydrotalcite,P033,60.42,34.9,25.520000000000003
+CoFe2O4,spinel_ferrite,P008,95.9,70.4,25.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,44.0,69.2,25.200000000000003
+SiO2 (SBA-15),other,P006,0.0,25.2,25.2
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,60.8,35.6,25.199999999999996
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,36.0,61.0,25.0
+C14H18N2,organocatalyst,P053,68.0,43.1,24.9
+C14H18N2,organocatalyst,P053,7.0,31.7,24.7
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,89.0,64.4,24.599999999999994
+ZnO,metal_oxide,P017,51.7,76.1,24.39999999999999
+C12H28N6,organocatalyst,P052,61.0,36.8,24.200000000000003
+ZnO,metal_oxide,P029,13.2,37.2,24.000000000000004
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,62.38,86.3,23.919999999999995
+CoFe2O4,spinel_ferrite,P008,93.4,69.5,23.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,33.0,56.9,23.9
+CaO/MCF,supported_metal_or_oxide,P006,18.9,42.6,23.700000000000003
+Zn(OAc)2,metal_salt_homogeneous,P047,58.34,81.8,23.459999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,54.75,78.2,23.450000000000003
+SiO2,metal_oxide,P065,72.0,48.8,23.200000000000003
+None (control),none_blank,P029,0.6,23.8,23.2
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,33.6,56.8,23.199999999999996
+Zn(NO3)2,metal_salt_homogeneous,P021,78.64,55.5,23.14
+[Ni(COD)2] 1:2 dppe,other,P021,59.0,36.0,23.0
+CuCl2,metal_salt_homogeneous,P021,19.0,42.0,23.0
+Co3O4,metal_oxide,P027,70.0,93.0,23.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,56.1,79.0,22.9
+[Co(dcype)Cl2],other,P021,75.0,52.4,22.6
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,87.0,64.5,22.5
+CoFe2O4,spinel_ferrite,P008,33.5,56.0,22.5
+BaO/MCF,supported_metal_or_oxide,P006,27.6,50.0,22.4
+Ni2P,other,P001,39.0,61.3,22.299999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,58.0,80.2,22.200000000000003
+NiCl2,metal_salt_homogeneous,P021,55.0,32.9,22.1
+ZnO,metal_oxide,P029,14.1,35.8,21.699999999999996
+CaO/MCF,supported_metal_or_oxide,P006,80.1,58.5,21.599999999999994
+CaO/MCF,supported_metal_or_oxide,P006,80.1,58.5,21.599999999999994
+SiO2,metal_oxide,P065,26.0,47.5,21.5
+Zn(NO3)2,metal_salt_homogeneous,P021,25.69,47.0,21.31
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,57.0,35.7,21.299999999999997
+Zn(OAc)2,metal_salt_homogeneous,P047,55.0,76.2,21.200000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,56.9,35.7,21.199999999999996
+Fe@graphitic carbon,biomass_or_waste_derived,P061,94.6,73.6,21.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,35.8,56.6,20.800000000000004
+"[P6,6,6,14][Dec]",ionic_liquid,P050,0.0,20.8,20.8
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,85.0,64.3,20.700000000000003
+[C2C2im][OAc],ionic_liquid,P051,10.0,30.6,20.6
+NiSO4,metal_salt_homogeneous,P021,55.0,34.4,20.6
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,85.0,64.4,20.599999999999994
+OPA,biomass_or_waste_derived,P021,79.0,58.5,20.5
+NiO,metal_oxide,P029,10.2,30.7,20.5
+CaO/MCF,supported_metal_or_oxide,P006,78.9,58.5,20.400000000000006
+Zn(OAc)2,metal_salt_homogeneous,P047,62.95,83.2,20.25
+CaO,biomass_or_waste_derived,P010,61.0,81.2,20.200000000000003
+C12H28N6,organocatalyst,P052,55.0,75.2,20.200000000000003
+CaO/MCF,supported_metal_or_oxide,P006,78.9,58.7,20.200000000000003
+CaO/MCF,supported_metal_or_oxide,P006,80.5,60.4,20.1
+CoFe2O4,spinel_ferrite,P008,54.0,74.0,20.0
+Ni(OAc)2,metal_salt_homogeneous,P021,21.65,41.4,19.75
+Zn(OAc)2,metal_salt_homogeneous,P047,63.29,83.0,19.71
+[AMIM]Cl,ionic_liquid,P050,0.0,19.7,19.7
+[Bmim]Zn(OAc)3,ionic_liquid,P021,38.4,18.7,19.7
+Ni2P/SiO2,supported_metal_or_oxide,P001,85.0,65.4,19.599999999999994
+Orange peel ash (OPA),biomass_or_waste_derived,P011,79.0,59.5,19.5
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,55.1,35.6,19.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,59.5,79.0,19.5
+OPA,biomass_or_waste_derived,P021,78.0,58.5,19.5
+"cobalt oxide nanoparticles (NaBH4 route, core-shell)",metal_oxide,P027,97.0,77.6,19.400000000000006
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,60.0,79.4,19.400000000000006
+Zn(OAc)2,metal_salt_homogeneous,P047,57.71,77.0,19.29
+Ni2P/SiO2,supported_metal_or_oxide,P001,90.0,70.8,19.200000000000003
+Ni2P/SiO2,supported_metal_or_oxide,P001,90.0,70.8,19.200000000000003
+CaO/MCF,supported_metal_or_oxide,P006,78.9,59.8,19.10000000000001
+Mg-Al oxide,mixed_oxide,P017,52.1,71.1,18.999999999999993
+MnOx/TiO2,supported_metal_or_oxide,P031,74.0,92.9,18.900000000000006
+CuSO4,metal_salt_homogeneous,P021,17.0,35.8,18.799999999999997
+CoFe2O4/[C10COOHbim]OAc,spinel_ferrite,P021,95.4,76.9,18.5
+Nb2O5,metal_oxide,P017,85.0,66.5,18.5
+ZrCl4,metal_salt_homogeneous,P021,69.0,50.6,18.4
+Si-TEA,organocatalyst,P065,16.0,34.3,18.299999999999997
+Orange peel ash (OPA),biomass_or_waste_derived,P011,78.0,59.7,18.299999999999997
+rGO/[TESPMI]2CoCl4,carbon_based,P021,95.22,77.0,18.22
+CaO,biomass_or_waste_derived,P010,63.0,81.2,18.200000000000003
+Zn(OAc)2,metal_salt_homogeneous,P047,59.67,77.8,18.129999999999995
+OPA,biomass_or_waste_derived,P021,76.0,57.9,18.1
+K6SiW11ZnO39(H2O),polyoxometalate,P021,38.77,56.8,18.029999999999994
+MnO2,metal_oxide,P029,43.2,25.3,17.900000000000002
+Mg-Fe oxide,mixed_oxide,P017,68.7,86.6,17.89999999999999
+Mg-Fe oxide,mixed_oxide,P017,68.7,86.6,17.89999999999999
+C12H28N6,organocatalyst,P052,39.0,56.7,17.700000000000003
+Zn(OAc)2,metal_salt_homogeneous,P021,20.11,37.8,17.689999999999998
+[C2C2im][Al(CH3CO2)2(OH)2],ionic_liquid,P051,10.0,27.6,17.6
+CaO/MCF,supported_metal_or_oxide,P006,78.6,61.0,17.599999999999994
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,46.0,63.4,17.4
+CoCl2,metal_salt_homogeneous,P021,65.0,47.7,17.299999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,48.5,65.7,17.200000000000003
+CaO/MCF,supported_metal_or_oxide,P006,43.1,60.2,17.1
+γ-Fe2O3/N-graphene,carbon_based,P017,100.0,83.0,17.0
+Fe3O4@ZIF-8,MOF,P041,79.0,96.0,17.0
+Si-TEA,organocatalyst,P065,51.0,34.0,17.0
+CaO/MCF,supported_metal_or_oxide,P006,80.1,63.1,16.999999999999993
+CdAl-CO3,LDH_hydrotalcite,P033,30.16,47.1,16.94
+CaO/MCF,supported_metal_or_oxide,P006,77.9,61.0,16.900000000000006
+MnAl-CO3,LDH_hydrotalcite,P033,78.57,61.9,16.669999999999995
+MnAl-CO3,LDH_hydrotalcite,P033,78.57,61.9,16.669999999999995
+CaO/MCF,supported_metal_or_oxide,P006,77.5,61.0,16.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,92.0,75.5,16.5
+CaO/MCF,supported_metal_or_oxide,P006,80.3,63.8,16.5
+CH3ONa,metal_salt_homogeneous,P043,65.0,81.4,16.400000000000006
+Zn(OAc)2.2H2O/urea,DES,P055,63.8,80.2,16.400000000000006
+BaO/SBA-15,supported_metal_or_oxide,P006,21.8,38.2,16.400000000000002
+Orange peel ash (OPA),biomass_or_waste_derived,P011,76.0,59.6,16.4
+CaO,biomass_or_waste_derived,P057,58.1,74.4,16.300000000000004
+Si-TEA,organocatalyst,P065,29.0,45.3,16.299999999999997
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,79.4,63.2,16.200000000000003
+MgO/MgAl2O4 mixed oxide,mixed_oxide,P028,52.1,68.3,16.199999999999996
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,51.5,35.6,15.899999999999999
+CoFe2O4,spinel_ferrite,P008,86.4,70.7,15.700000000000003
+ZnAl-CO3,LDH_hydrotalcite,P033,60.03,75.7,15.670000000000002
+MgO/Fe3O4 mixed oxide,mixed_oxide,P028,85.4,69.8,15.600000000000009
+ZnCl2,metal_salt_homogeneous,P021,45.0,60.6,15.600000000000001
+[Ni(COD)2] 1:2 dppe,other,P021,57.0,41.4,15.600000000000001
+Zn(OAc)2,metal_salt_homogeneous,P044,80.0,64.7,15.299999999999997
+Zn(OAc)2,metal_salt_homogeneous,P044,80.0,64.7,15.299999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,51.0,35.7,15.299999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,55.7,70.9,15.200000000000003
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,64.3,15.040000000000006
+[Ch][OAc],ionic_liquid,P060,46.0,61.0,15.0
+ZnFe2O4,spinel_ferrite,P017,79.0,93.9,14.900000000000006
+ZnO/Zn2+ on SBA-15 (from ZnCl2),supported_metal_or_oxide,P036,70.0,84.9,14.900000000000006
+LiAl-CO3,LDH_hydrotalcite,P033,32.08,46.9,14.82
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,79.9,65.1,14.800000000000011
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,56.9,71.7,14.800000000000004
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,65.8,80.6,14.799999999999997
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,73.13,87.9,14.77000000000001
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,73.31,87.9,14.590000000000003
+MgAl-CO3,LDH_hydrotalcite,P033,72.14,57.6,14.54
+[Bmim][Pro],ionic_liquid,P025,75.5,89.9,14.400000000000006
+Zn(OAc)2,metal_salt_homogeneous,P044,55.0,69.3,14.299999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.1,14.240000000000009
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.1,14.240000000000009
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.1,14.240000000000009
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.1,14.240000000000009
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.1,14.240000000000009
+MnO2@HGO,supported_metal_or_oxide,P025,100.0,85.8,14.200000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,92.8,78.6,14.200000000000003
+ZnAl-CO3,LDH_hydrotalcite,P033,62.34,76.5,14.159999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.4,13.939999999999998
+CeO2-Fe3O4,mixed_oxide,P017,95.4,81.6,13.800000000000011
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,86.1,72.3,13.799999999999997
+Co(OAc)2,metal_salt_homogeneous,P021,24.73,38.5,13.77
+Fe3O4@SiO2-IL magnetic nanoparticles,other,P021,84.0,70.5,13.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,58.5,72.0,13.5
+CaO,biomass_or_waste_derived,P057,68.6,55.1,13.499999999999993
+ZnAl-CO3,LDH_hydrotalcite,P033,60.42,73.9,13.480000000000004
+CaO/MCF,supported_metal_or_oxide,P006,74.4,61.0,13.400000000000006
+[Co(dcype)Cl2],other,P021,75.0,61.6,13.399999999999999
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,43.0,56.4,13.399999999999999
+CaO,biomass_or_waste_derived,P057,68.4,55.1,13.300000000000004
+CuO,metal_oxide,P029,32.5,19.2,13.3
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,58.7,72.0,13.299999999999997
+CoFe2O4/[C10COOHbim]Br,spinel_ferrite,P021,88.03,74.8,13.230000000000004
+ZnO/SBA-15,supported_metal_or_oxide,P003,91.0,77.8,13.200000000000003
+Zn(OAc)2,metal_salt_homogeneous,P047,70.6,83.8,13.200000000000003
+ZnO-Fe3O4,mixed_oxide,P017,92.3,79.1,13.200000000000003
+Fe@graphitic carbon,biomass_or_waste_derived,P061,88.0,74.9,13.099999999999994
+Mg-Al oxide,mixed_oxide,P017,84.0,71.1,12.900000000000006
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,85.2,72.3,12.900000000000006
+SrO/SBA-15,supported_metal_or_oxide,P006,33.3,46.2,12.900000000000006
+Zn(OAc)2,metal_salt_homogeneous,P025,98.0,85.1,12.900000000000006
+Na12[WZn3(H2O)2(CoW9O34)2],polyoxometalate,P021,69.88,82.7,12.820000000000007
+Cu(OAc)2-[Bmim][OAc],ionic_liquid,P025,53.9,66.5,12.600000000000001
+[C2C2im][Fe(CH3CO2)3],ionic_liquid,P051,20.0,32.6,12.600000000000001
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,74.23,86.8,12.569999999999993
+[Ch][Zn(OAc)2],DES,P025,90.0,77.5,12.5
+CaO/MCF,supported_metal_or_oxide,P006,55.8,68.2,12.400000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,44.5,56.9,12.399999999999999
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,46.0,58.4,12.399999999999999
+[Bmim][OAc],ionic_liquid,P025,58.2,70.6,12.399999999999991
+CaO,biomass_or_waste_derived,P057,14.03,26.4,12.37
+Ni2P/SiO2,supported_metal_or_oxide,P001,83.0,70.8,12.200000000000003
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,67.2,12.14
+Ni2P/SiO2,supported_metal_or_oxide,P001,50.0,62.1,12.100000000000001
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,67.3,12.040000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,67.3,12.040000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,90.3,78.6,11.700000000000003
+CoFe2O4,spinel_ferrite,P008,44.2,55.9,11.699999999999996
+MnO2,metal_oxide,P017,88.4,76.8,11.600000000000009
+SiO2,metal_oxide,P001,60.0,48.4,11.600000000000001
+MgAl-CO3,LDH_hydrotalcite,P033,28.72,40.3,11.579999999999998
+Zn(OAc)2,metal_salt_homogeneous,P025,78.0,89.5,11.5
+CaO/SBA-15,supported_metal_or_oxide,P006,49.1,60.5,11.399999999999999
+MgO/Mg0.64Fe2O4/Fe3O4 mixed oxide,mixed_oxide,P028,68.7,80.1,11.399999999999991
+ZnAl-CO3,LDH_hydrotalcite,P033,67.24,78.5,11.260000000000005
+ZnMn2O4,mixed_oxide,P067,92.2,81.1,11.100000000000009
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,89.6,78.6,11.0
+Ni2P,other,P001,82.0,71.0,11.0
+MnOx/TiO2,supported_metal_or_oxide,P031,82.0,92.9,10.900000000000006
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,60.0,70.9,10.900000000000006
+ZIF-L,MOF,P017,93.9,83.0,10.900000000000006
+"[P6,6,6,14][Dec]",ionic_liquid,P050,10.0,20.8,10.8
+[BMIM][OAc],ionic_liquid,P050,16.9,27.6,10.700000000000003
+[Ch][OAc] on KOH-activated spent-coffee-ground biochar,carbon_based,P060,79.0,68.3,10.700000000000003
+CoFe2O4/[C10COOHbim]NTf2,spinel_ferrite,P021,86.6,75.9,10.699999999999989
+ZnAl-CO3,LDH_hydrotalcite,P033,49.08,59.6,10.520000000000003
+CaO,biomass_or_waste_derived,P057,12.21,22.6,10.39
+Na12[WZn3(H2O)2(CoW9O34)2],polyoxometalate,P021,82.42,92.8,10.379999999999995
+Co/ZnO,supported_metal_or_oxide,P017,93.2,82.9,10.299999999999997
+C12H28N6,organocatalyst,P052,61.0,71.2,10.200000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,70.0,80.2,10.200000000000003
+Ni2P/SiO2,supported_metal_or_oxide,P001,81.0,70.8,10.200000000000003
+[TBD][MSA],ionic_liquid,P025,91.0,80.8,10.200000000000003
+Zn(OAc)2,metal_salt_homogeneous,P047,67.75,77.8,10.049999999999997
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,78.0,88.0,10.0
+MnAl-CO3,LDH_hydrotalcite,P033,35.54,45.3,9.759999999999998
+MnAl-CO3,LDH_hydrotalcite,P033,35.54,45.3,9.759999999999998
+Orange peel ash (OPA),biomass_or_waste_derived,P011,75.0,65.3,9.700000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,47.4,37.8,9.600000000000001
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,69.8,9.540000000000006
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,76.0,66.6,9.400000000000006
+[C10COOHbim]OAc,ionic_liquid,P021,32.1,22.8,9.3
+CaO/MCF,supported_metal_or_oxide,P006,48.2,57.5,9.299999999999997
+EtONa,other,P042,70.0,60.8,9.200000000000003
+CaO/SBA-15,supported_metal_or_oxide,P006,71.9,62.7,9.200000000000003
+CdAl-CO3,LDH_hydrotalcite,P033,73.67,64.5,9.170000000000002
+CaAl-CO3,LDH_hydrotalcite,P033,59.75,68.8,9.049999999999997
+CaAl-CO3,LDH_hydrotalcite,P033,59.75,68.8,9.049999999999997
+Mo/ZnO,supported_metal_or_oxide,P017,94.5,85.5,9.0
+Mn(OAc)2,metal_salt_homogeneous,P021,42.15,51.1,8.950000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,56.8,65.7,8.900000000000006
+[Ch][OAc],ionic_liquid,P025,85.2,76.3,8.900000000000006
+Fe2O3,supported_metal_or_oxide,P017,70.0,78.8,8.799999999999997
+unspecified,other,P019,80.0,71.2,8.799999999999997
+MnCl2,metal_salt_homogeneous,P021,48.0,56.7,8.700000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,46.5,37.8,8.700000000000003
+EtONa,other,P042,76.0,67.3,8.700000000000003
+gamma-Fe2O3,metal_oxide,P025,90.0,81.3,8.700000000000003
+Mn3O4/MgAl2O4,supported_metal_or_oxide,P017,97.6,89.0,8.599999999999994
+EtONa,other,P042,68.0,59.5,8.5
+ZnAl-CO3,LDH_hydrotalcite,P033,60.42,68.9,8.480000000000004
+OPA,biomass_or_waste_derived,P021,75.0,66.6,8.400000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,35.92,44.3,8.379999999999995
+C14H18N2,organocatalyst,P053,40.0,31.7,8.3
+OPA,biomass_or_waste_derived,P021,71.0,62.7,8.299999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,75.6,67.3,8.299999999999997
+Na12[WZn3(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.48,76.3,8.180000000000007
+MnOx,metal_oxide,P068,86.0,77.9,8.099999999999994
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,72.2,80.2,8.0
+CaO/MCF,supported_metal_or_oxide,P006,52.5,44.6,7.899999999999999
+LiAl-CO3,LDH_hydrotalcite,P033,75.6,67.7,7.8999999999999915
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,80.3,88.0,7.700000000000003
+[Ni(COD)2] 1:1 dppe,other,P021,48.0,40.4,7.600000000000001
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,75.0,82.6,7.599999999999994
+Zn(OAc)2,metal_salt_homogeneous,P049,71.0,78.5,7.5
+Na12[WZnNi2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.96,76.5,7.459999999999994
+Zn(OAc)2,metal_salt_homogeneous,P043,75.0,82.4,7.400000000000006
+Orange peel ash (OPA),biomass_or_waste_derived,P011,73.0,65.6,7.400000000000006
+Na12[WZnMn2(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.11,76.8,7.310000000000002
+Ni2P/SiO2,supported_metal_or_oxide,P001,30.0,37.3,7.299999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,72.1,7.240000000000009
+[C6TMG]Cl/2ZnCl2,ionic_liquid,P025,92.7,85.5,7.200000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,45.0,37.8,7.200000000000003
+Co(OAc)2,metal_salt_homogeneous,P042,70.0,62.9,7.100000000000001
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,73.5,80.6,7.099999999999994
+Si-TEA,organocatalyst,P065,41.0,34.0,7.0
+Ni(COD)2,other,P021,55.0,48.0,7.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,42.7,35.7,7.0
+unspecified,metal_salt_homogeneous,P019,80.0,73.0,7.0
+CoFe2O4,spinel_ferrite,P008,77.7,70.7,7.0
+CaO,biomass_or_waste_derived,P057,64.98,58.0,6.980000000000004
+amino acid IL,ionic_liquid,P019,84.5,77.7,6.799999999999997
+ZnO,metal_oxide,P029,42.5,35.8,6.700000000000003
+[C2C2im][OAc],ionic_liquid,P051,24.0,30.6,6.600000000000001
+CaO,biomass_or_waste_derived,P057,39.7,46.3,6.599999999999994
+KOAc,metal_salt_homogeneous,P021,84.0,77.4,6.599999999999994
+Si-TEA,organocatalyst,P065,28.0,34.3,6.299999999999997
+MnO2,metal_oxide,P021,80.0,73.8,6.200000000000003
+AlCl3,metal_salt_homogeneous,P021,44.0,37.8,6.200000000000003
+Na12[WZnCu2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.61,77.5,6.109999999999999
+Na12[WZnMn2(H2O)2(ZnW9O34)2],polyoxometalate,P021,82.88,76.8,6.079999999999998
+Si-TEA,organocatalyst,P065,40.0,34.0,6.0
+CaO/MCF,supported_metal_or_oxide,P006,70.2,64.2,6.0
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,59.8,65.7,5.900000000000006
+"[P6,6,6,14][Dec]",ionic_liquid,P050,15.0,20.8,5.800000000000001
+Zn(OAc)2,metal_salt_homogeneous,P010,75.0,69.2,5.799999999999997
+ZnO-Fe3O4,mixed_oxide,P025,92.3,86.5,5.799999999999997
+Urea/Zn(OAc)2,metal_salt_homogeneous,P021,48.17,42.4,5.770000000000003
+ZIF-8,MOF,P017,77.0,82.7,5.700000000000003
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,65.3,5.700000000000003
+Zn(OAc)2.2H2O,metal_salt_homogeneous,P048,62.0,56.4,5.600000000000001
+ZnO,metal_oxide,P029,42.3,36.9,5.399999999999999
+ZnO,metal_oxide,P029,30.5,35.8,5.299999999999997
+CaO,biomass_or_waste_derived,P010,76.0,81.2,5.200000000000003
+OPA,biomass_or_waste_derived,P021,71.0,65.8,5.200000000000003
+OPA,biomass_or_waste_derived,P021,73.0,67.8,5.200000000000003
+Zn(OAc)2,metal_salt_homogeneous,P021,42.98,37.8,5.18
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,65.9,5.099999999999994
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,40.7,35.7,5.0
+[Co(dcype)Cl2],other,P021,58.0,53.0,5.0
+Co3O4,metal_oxide,P027,83.0,78.1,4.900000000000006
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,81.93,86.8,4.86999999999999
+CoFe2O4,spinel_ferrite,P008,56.1,60.9,4.799999999999997
+Co(OAc)2,metal_salt_homogeneous,P043,70.0,74.8,4.799999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,49.08,44.3,4.780000000000001
+CoFe2O4,spinel_ferrite,P008,63.3,68.0,4.700000000000003
+MgO/Fe3O4 mixed oxide,mixed_oxide,P028,74.5,69.8,4.700000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,52.2,56.9,4.699999999999996
+PbAl-CO3,LDH_hydrotalcite,P033,32.08,36.6,4.520000000000003
+PbAl-CO3,LDH_hydrotalcite,P033,32.08,36.6,4.520000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,40.2,35.7,4.5
+Mg-Al mixed oxide,mixed_oxide,P019,80.0,84.5,4.5
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,66.4,70.9,4.5
+C12H28N6,organocatalyst,P052,76.0,71.6,4.400000000000006
+CoFe2O4,spinel_ferrite,P021,72.6,76.9,4.300000000000011
+FeCl3,metal_salt_homogeneous,P021,42.0,46.3,4.299999999999997
+Ni2P/SiO2,supported_metal_or_oxide,P001,75.0,70.8,4.200000000000003
+OPA,biomass_or_waste_derived,P021,76.0,71.8,4.200000000000003
+Na12[WZnCo2(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.61,80.5,4.109999999999999
+ZnO/Zn2+ on SBA-15 (from ZnCl2),supported_metal_or_oxide,P036,75.0,79.1,4.099999999999994
+PIL-Zn2+,ionic_liquid,P025,89.1,85.0,4.099999999999994
+"1,3-DMU/Zn(OAc)2",DES,P025,82.0,86.1,4.099999999999994
+Fe3O4/MWCNT,carbon_based,P025,100.0,96.0,4.0
+CAAC-CuCl,other,P015,22.3,18.3,4.0
+rGO/[TESPMI]2CoCl4,supported_metal_or_oxide,P025,95.2,91.2,4.0
+OPA,biomass_or_waste_derived,P021,71.0,67.2,3.799999999999997
+NiAl-CO3,LDH_hydrotalcite,P033,18.82,15.1,3.7200000000000006
+Zn(OAc)2,metal_salt_homogeneous,P021,81.8,78.1,3.700000000000003
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,84.3,88.0,3.700000000000003
+CoFe2O4,spinel_ferrite,P017,96.0,92.3,3.700000000000003
+Si-TBD,organocatalyst,P065,79.0,82.7,3.700000000000003
+ZnSO4,metal_salt_homogeneous,P021,57.0,60.6,3.6000000000000014
+[BMIM][OAc],ionic_liquid,P050,33.6,30.1,3.5
+Mg-Al LDH,LDH_hydrotalcite,P019,82.0,85.4,3.4000000000000057
+[BMIM][OAc],ionic_liquid,P050,33.5,30.1,3.3999999999999986
+CaO,biomass_or_waste_derived,P010,71.0,74.2,3.200000000000003
+Fe3O4@ZIF-8,MOF,P041,81.12,78.0,3.1200000000000045
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,61.0,64.1,3.0999999999999943
+Orange peel ash (OPA),biomass_or_waste_derived,P011,69.0,65.9,3.0999999999999943
+Si-TEA,organocatalyst,P065,31.0,34.0,3.0
+CaO/SBA-15,supported_metal_or_oxide,P006,70.4,67.5,2.9000000000000057
+Co3O4,metal_oxide,P029,47.7,50.6,2.8999999999999986
+ZnSO4,metal_salt_homogeneous,P021,57.21,60.1,2.8900000000000006
+CaO,biomass_or_waste_derived,P057,64.88,62.1,2.779999999999994
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,73.7,2.700000000000003
+ZnO,metal_oxide,P029,38.1,35.4,2.700000000000003
+CoFe2O4/[C6COOHbim]Br,spinel_ferrite,P021,79.7,77.1,2.6000000000000085
+CaO,biomass_or_waste_derived,P021,76.0,73.4,2.5999999999999943
+Na2CO3,metal_salt_homogeneous,P013,80.0,82.5,2.5
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,38.1,35.6,2.5
+Na12[WZnCo2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.95,81.5,2.450000000000003
+OPA,biomass_or_waste_derived,P021,61.0,63.3,2.299999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,65.09,67.3,2.2099999999999937
+Orange peel ash (OPA),biomass_or_waste_derived,P011,54.0,56.2,2.200000000000003
+amino acid IL,ionic_liquid,P019,75.0,72.8,2.200000000000003
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,71.5,69.4,2.0999999999999943
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,85.4,87.5,2.0999999999999943
+OPA,biomass_or_waste_derived,P021,63.0,65.1,2.0999999999999943
+Zn(NO3)2,metal_salt_homogeneous,P021,53.48,55.5,2.020000000000003
+choline-based IL,ionic_liquid,P019,85.0,83.1,1.9000000000000057
+Ag-ZnO,mixed_oxide,P019,90.0,91.9,1.9000000000000057
+MnOx/TiO2,supported_metal_or_oxide,P031,91.0,92.9,1.9000000000000057
+ZnO,metal_oxide,P017,79.2,77.3,1.9000000000000057
+[Hmim]Cl-metal chloride mixed Lewis acidic IL,ionic_liquid,P021,37.5,35.6,1.8999999999999986
+OPA,biomass_or_waste_derived,P021,69.0,67.2,1.7999999999999972
+Orange peel ash (OPA),biomass_or_waste_derived,P011,63.0,64.8,1.7999999999999972
+CaO,metal_oxide,P021,75.0,76.7,1.7000000000000028
+Fe3O4,spinel_ferrite,P039,93.0,91.4,1.5999999999999943
+Fe3O4,metal_oxide,P017,93.5,91.9,1.5999999999999943
+Zn(OAc)2,metal_salt_homogeneous,P042,75.0,76.5,1.5
+ZnFe2O4,spinel_ferrite,P004,90.2,88.7,1.5
+CaO,biomass_or_waste_derived,P021,72.0,73.4,1.4000000000000057
+CoFe2O4@ZIF-8/ZIF-67,MOF,P017,88.5,89.9,1.4000000000000057
+SrO/MCF,supported_metal_or_oxide,P006,39.8,41.2,1.4000000000000057
+[BMIM][OAc],ionic_liquid,P050,28.7,30.1,1.4000000000000021
+[(COD)Ni(dppe)],other,P021,44.0,45.3,1.2999999999999972
+ZnAl-CO3,LDH_hydrotalcite,P033,64.26,65.5,1.2399999999999949
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,84.1,85.3,1.2000000000000028
+Si-TEA,organocatalyst,P065,73.0,74.2,1.2000000000000028
+Zn(OAc)2,metal_salt_homogeneous,P025,82.0,83.2,1.2000000000000028
+Orange peel ash (OPA),biomass_or_waste_derived,P011,61.0,62.2,1.2000000000000028
+CaO/MCF,supported_metal_or_oxide,P006,59.1,60.3,1.1999999999999957
+CH3ONa,metal_salt_homogeneous,P043,79.0,77.9,1.0999999999999943
+ZnO/SBA-15,supported_metal_or_oxide,P025,91.0,90.0,1.0
+Co3O4 (CoB core-shell),metal_oxide,P027,88.0,88.9,0.9000000000000057
+ZnMn2O4,spinel_ferrite,P025,92.2,93.1,0.8999999999999915
+Ni2P/SiO2,supported_metal_or_oxide,P001,70.0,70.8,0.7999999999999972
+[Ni(COD)2] 1:2 dppe,other,P021,30.0,30.7,0.6999999999999993
+EtONa,other,P042,67.0,66.4,0.5999999999999943
+CaO,biomass_or_waste_derived,P057,57.16,56.6,0.5599999999999952
+Cobalt nanoparticles (CoNP),supported_metal_or_oxide,P021,77.0,76.5,0.5
+Si-TBD,organocatalyst,P065,78.0,78.5,0.5
+CoAl-CO3,LDH_hydrotalcite,P033,17.0,17.5,0.5
+K6SiW11ZnO39(H2O),polyoxometalate,P021,65.94,65.5,0.4399999999999977
+Na12[WZnNi2(H2O)2(ZnW9O34)2],polyoxometalate,P021,77.48,77.9,0.4200000000000017
+ZnO,metal_oxide,P025,90.0,90.4,0.4000000000000057
+EtONa,other,P042,61.0,60.6,0.3999999999999986
+DBU + poly(4-vinylphenol) (PVP),organocatalyst,P023,56.4,56.7,0.30000000000000426
+Si-TEA,organocatalyst,P065,45.0,45.3,0.29999999999999716
+CoCl2 1:1 dcype,other,P021,58.0,57.7,0.29999999999999716
+Orange peel ash (OPA),biomass_or_waste_derived,P011,76.0,75.8,0.20000000000000284
+ZIF-8-Fe3O4,MOF,P017,85.2,85.4,0.20000000000000284
+OPA,biomass_or_waste_derived,P021,54.0,54.2,0.20000000000000284
+[BMIM][OAc],ionic_liquid,P050,30.3,30.1,0.1999999999999993
+Na12[WZnCu2(H2O)2(ZnW9O34)2],polyoxometalate,P021,78.42,78.6,0.1799999999999926

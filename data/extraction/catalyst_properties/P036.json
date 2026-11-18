@@ -1,0 +1,26 @@
+[
+ {
+  "catalyst_formula": "ZnO/Zn2+ on SBA-15 (from ZnCl2)",
+  "catalyst_name": "ZC (ZnCl2-derived Zn/SBA-15)",
+  "bet_area_m2g": 291.26,
+  "pore_size_nm": 7.46,
+  "pore_volume_cm3g": 0.65,
+  "particle_size_nm": null,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": 550,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Zn",
+  "support": "SBA-15",
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 3, row ZC: BET surface area 291.26 m2/g",
+   "pore_size_nm": "Table 3, row ZC: pore diameter 7.46 nm (BJH desorption, 4V/A)",
+   "pore_volume_cm3g": "Table 3, row ZC: pore volume 0.65 cm3/g",
+   "calcination_temp_C": "Sec 2: 'calcine at 550 C with a heating rate of 10 C/min for 6 hours'",
+   "support": "Zn deposited on SBA-15 by wet impregnation",
+   "active_metals": "ZnCl2 impregnated; EDS Table 1 ZC: Zn 2.90 atomic%, Cl 1.08 atomic%",
+   "acid_sites_mmolg": "Sec 3.1.5: NH3-TPD only qualitative (ZC > ZA > ZS > SBA-15), no mmol/g printed"
+  }
+ }
+]

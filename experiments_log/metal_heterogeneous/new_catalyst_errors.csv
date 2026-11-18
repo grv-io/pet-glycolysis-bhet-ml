@@ -1,0 +1,302 @@
+catalyst,class,paper,true,pred,abs_err
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,16.59,80.7,64.11
+Ni2P/SiO2,supported_metal_or_oxide,P001,0.0,62.5,62.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,0.0,62.5,62.5
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,7.0,68.6,61.599999999999994
+ZnO,metal_oxide,P029,92.6,31.2,61.39999999999999
+ZnO,metal_oxide,P029,92.4,31.2,61.2
+CaO/MCF,supported_metal_or_oxide,P006,12.6,72.7,60.1
+CaO,biomass_or_waste_derived,P057,0.0,59.1,59.1
+CuAl-CO3,LDH_hydrotalcite,P033,0.0,57.6,57.6
+CuAl-CO3,LDH_hydrotalcite,P033,0.0,57.6,57.6
+CoFe2O4,spinel_ferrite,P008,20.1,75.6,55.49999999999999
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,10.0,65.3,55.3
+ZnO,metal_oxide,P029,91.2,37.0,54.2
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,23.0,75.8,52.8
+γ-Fe2O3,metal_oxide,P017,40.0,92.5,52.5
+ZnO,metal_oxide,P029,89.18,37.0,52.18000000000001
+CaO,biomass_or_waste_derived,P057,0.0,50.9,50.9
+CaO,biomass_or_waste_derived,P057,0.0,50.9,50.9
+CoFe2O4,spinel_ferrite,P008,17.3,65.3,48.0
+Fe3O4,metal_oxide,P008,12.7,60.4,47.7
+ZnO,metal_oxide,P029,90.5,43.2,47.3
+CaO,biomass_or_waste_derived,P057,6.94,53.7,46.760000000000005
+ZnO,metal_oxide,P029,82.8,37.0,45.8
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,20.0,65.3,45.3
+CaO,biomass_or_waste_derived,P057,13.96,59.1,45.14
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,20.0,64.9,44.900000000000006
+CaO,biomass_or_waste_derived,P057,14.55,59.1,44.55
+CoFe2O4,spinel_ferrite,P008,32.5,76.3,43.8
+CaO,biomass_or_waste_derived,P057,16.06,59.1,43.040000000000006
+CaO,biomass_or_waste_derived,P057,20.29,63.0,42.71
+NiAl-CO3,LDH_hydrotalcite,P033,62.34,19.9,42.440000000000005
+CaO/MCF,supported_metal_or_oxide,P006,7.8,49.7,41.900000000000006
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,33.4,74.4,41.00000000000001
+CaO/MCF,supported_metal_or_oxide,P006,31.8,72.7,40.900000000000006
+Orange peel ash (OPA),biomass_or_waste_derived,P011,78.0,37.1,40.9
+CaO/MCF,supported_metal_or_oxide,P006,10.4,50.9,40.5
+CaO,biomass_or_waste_derived,P057,22.8,63.0,40.2
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,31.4,39.6
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,26.0,64.9,38.900000000000006
+RZnO,metal_oxide,P017,50.0,88.6,38.599999999999994
+Orange peel ash (OPA),biomass_or_waste_derived,P011,76.0,37.6,38.4
+TFA-TBD + Zn(OAc)2,other,P016,96.1,57.7,38.39999999999999
+CaO,biomass_or_waste_derived,P057,20.31,58.0,37.69
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,30.0,67.1,37.099999999999994
+CaO,biomass_or_waste_derived,P057,14.03,50.2,36.17
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,30.0,65.8,35.8
+CaO,biomass_or_waste_derived,P010,33.0,68.7,35.7
+CaO/MCF,supported_metal_or_oxide,P006,18.9,54.5,35.6
+CoAl-CO3,LDH_hydrotalcite,P033,60.42,25.7,34.72
+Orange peel ash (OPA),biomass_or_waste_derived,P011,79.0,44.3,34.7
+Orange peel ash (OPA),biomass_or_waste_derived,P011,73.0,38.8,34.2
+ZnO/SBA-15,supported_metal_or_oxide,P003,91.0,56.8,34.2
+Orange peel ash (OPA),biomass_or_waste_derived,P011,69.0,35.0,34.0
+Orange peel ash (OPA),biomass_or_waste_derived,P011,75.0,41.6,33.4
+CaO,biomass_or_waste_derived,P057,12.21,45.5,33.29
+Fe3O4@ZIF-8,MOF,P041,49.0,81.8,32.8
+TFA-TBD + Zn(OAc)2,other,P016,90.8,58.3,32.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,30.0,62.5,32.5
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,38.7,32.3
+Ni2P,other,P001,39.0,71.1,32.099999999999994
+CoFe2O4,spinel_ferrite,P008,33.5,65.3,31.799999999999997
+ZnO,metal_oxide,P029,68.4,37.0,31.400000000000006
+MgO,mixed_oxide,P028,84.0,53.6,30.4
+CoFe2O4,spinel_ferrite,P008,95.4,65.3,30.10000000000001
+Co-Al-CO3 LDH,LDH_hydrotalcite,P009,96.0,66.3,29.700000000000003
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,36.0,65.2,29.200000000000003
+SiO2,metal_oxide,P065,72.0,43.2,28.799999999999997
+Nb2O5,metal_oxide,P017,85.0,56.4,28.6
+Ti/SBA-15,supported_metal_or_oxide,P035,87.2,58.6,28.6
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,46.0,74.6,28.599999999999994
+CeO2,metal_oxide,P029,6.1,33.7,27.6
+MnO2,metal_oxide,P029,43.2,15.7,27.500000000000004
+PbAl-CO3,LDH_hydrotalcite,P033,75.6,48.1,27.499999999999993
+PbAl-CO3,LDH_hydrotalcite,P033,75.6,48.1,27.499999999999993
+Fe3O4,metal_oxide,P029,3.6,31.0,27.4
+Orange peel ash (OPA),biomass_or_waste_derived,P011,63.0,36.1,26.9
+CaO/MCF,supported_metal_or_oxide,P006,80.7,54.6,26.1
+BaO/SBA-15,supported_metal_or_oxide,P006,21.8,47.9,26.099999999999998
+Mg-Al oxide,mixed_oxide,P017,52.1,77.8,25.699999999999996
+MnOx/TiO2,supported_metal_or_oxide,P031,74.0,99.6,25.599999999999994
+ZIF-L,MOF,P017,93.9,68.4,25.5
+CaAl-CO3,LDH_hydrotalcite,P033,16.23,41.4,25.169999999999998
+CaAl-CO3,LDH_hydrotalcite,P033,16.23,41.4,25.169999999999998
+CoFe2O4,spinel_ferrite,P008,54.0,79.1,25.099999999999994
+SiO2 (SBA-15),other,P006,0.0,24.1,24.1
+Co3O4,metal_oxide,P027,70.0,94.1,24.099999999999994
+"cobalt oxide nanoparticles (NaBH4 route, core-shell)",metal_oxide,P027,90.0,66.2,23.799999999999997
+Ni2P/SiO2,supported_metal_or_oxide,P001,44.0,67.8,23.799999999999997
+Ni2P/SiO2,supported_metal_or_oxide,P001,42.0,65.6,23.599999999999994
+γ-Fe2O3/N-graphene,carbon_based,P017,100.0,76.5,23.5
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,75.0,98.2,23.200000000000003
+ZnO,metal_oxide,P029,14.1,37.3,23.199999999999996
+Cobalt nanoparticles (CoNP),supported_metal_or_oxide,P021,77.0,99.6,22.599999999999994
+MnO2,metal_oxide,P021,100.0,77.5,22.5
+ZnO,metal_oxide,P029,8.7,31.2,22.5
+Orange peel ash (OPA),biomass_or_waste_derived,P011,61.0,38.8,22.200000000000003
+Fe3O4@ZIF-8,MOF,P041,81.12,59.8,21.320000000000007
+LiAl-CO3,LDH_hydrotalcite,P033,75.6,54.5,21.099999999999994
+CoFe2O4,spinel_ferrite,P008,44.2,65.3,21.099999999999994
+CoFe2O4,spinel_ferrite,P008,97.1,76.3,20.799999999999997
+Mg-Fe oxide,mixed_oxide,P017,68.7,89.4,20.700000000000003
+Mg-Fe oxide,mixed_oxide,P017,68.7,89.4,20.700000000000003
+Mn3O4/MgAl2O4,supported_metal_or_oxide,P017,97.6,76.9,20.69999999999999
+SiO2 (MCF),other,P006,0.0,20.6,20.6
+Mg-Al-O@Fe3O4,mixed_oxide,P021,82.0,61.5,20.5
+CdAl-CO3,LDH_hydrotalcite,P033,30.16,49.9,19.74
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,85.0,65.3,19.700000000000003
+"Ca/Mg/K-rich mineral ash, mainly metal oxides",biomass_or_waste_derived,P059,79.57,59.9,19.669999999999995
+CoFe2O4,spinel_ferrite,P008,95.9,76.3,19.60000000000001
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,62.48,81.5,19.020000000000003
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,93.0,74.0,19.0
+MgAl-CO3,LDH_hydrotalcite,P033,72.14,53.5,18.64
+CaO/MCF,supported_metal_or_oxide,P006,43.1,61.7,18.6
+Ni2P/SiO2,supported_metal_or_oxide,P001,93.0,74.6,18.400000000000006
+Orange peel ash (OPA),biomass_or_waste_derived,P011,54.0,35.8,18.200000000000003
+ZnO,metal_oxide,P029,13.2,31.2,18.0
+Ni2P/SiO2,supported_metal_or_oxide,P001,90.0,72.1,17.900000000000006
+Ni2P/SiO2,supported_metal_or_oxide,P001,90.0,72.1,17.900000000000006
+CoFe2O4/[C10COOHbim]OAc,spinel_ferrite,P021,95.4,77.7,17.700000000000003
+MgO/MgAl2O4 mixed oxide,mixed_oxide,P028,52.1,69.7,17.6
+MnOx/TiO2,supported_metal_or_oxide,P031,82.0,99.6,17.599999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,61.8,17.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,61.8,17.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,61.8,17.540000000000006
+[Ch][OAc] on KOH-activated spent-coffee-ground biochar,carbon_based,P060,79.0,61.5,17.5
+ZnO,metal_oxide,P025,90.0,72.6,17.400000000000006
+BaO/MCF,supported_metal_or_oxide,P006,27.6,44.9,17.299999999999997
+CaO/MCF,supported_metal_or_oxide,P006,48.2,65.4,17.200000000000003
+CaO,biomass_or_waste_derived,P010,61.0,78.1,17.099999999999994
+CaO/MCF,supported_metal_or_oxide,P006,55.8,72.7,16.900000000000006
+Fe3O4,metal_oxide,P017,93.5,76.7,16.799999999999997
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,60.0,76.7,16.700000000000003
+CaO,biomass_or_waste_derived,P057,58.1,74.7,16.6
+Ni2P/SiO2,supported_metal_or_oxide,P001,92.0,75.4,16.599999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,62.8,16.540000000000006
+CaO/MCF,supported_metal_or_oxide,P006,80.5,64.8,15.700000000000003
+CoFe2O4,spinel_ferrite,P008,93.4,77.7,15.700000000000003
+Orange peel ash (OPA),biomass_or_waste_derived,P011,76.0,60.4,15.600000000000001
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.8,15.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.8,15.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.8,15.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.8,15.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.8,15.540000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.9,15.440000000000005
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,63.9,15.440000000000005
+ZnAl-CO3,LDH_hydrotalcite,P033,48.7,63.8,15.099999999999994
+CaO,biomass_or_waste_derived,P010,63.0,78.1,15.099999999999994
+CaO/MCF,supported_metal_or_oxide,P006,80.1,65.2,14.899999999999991
+CaO/MCF,supported_metal_or_oxide,P006,80.1,65.2,14.899999999999991
+MgO/Fe3O4 mixed oxide,mixed_oxide,P028,85.4,70.7,14.700000000000003
+Co3O4,metal_oxide,P029,47.7,33.0,14.700000000000003
+CoFe2O4,spinel_ferrite,P021,72.6,87.1,14.5
+MnAl-CO3,LDH_hydrotalcite,P033,78.57,64.4,14.169999999999987
+MnAl-CO3,LDH_hydrotalcite,P033,78.57,64.4,14.169999999999987
+ZnO/Zn2+ on SBA-15 (from ZnCl2),supported_metal_or_oxide,P036,75.0,60.9,14.100000000000001
+ZnFe2O4,spinel_ferrite,P017,79.0,93.1,14.099999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,79.34,65.4,13.939999999999998
+ZnO,metal_oxide,P017,79.2,65.4,13.799999999999997
+ZnO,metal_oxide,P017,51.7,65.5,13.799999999999997
+CaO/SBA-15,supported_metal_or_oxide,P006,49.1,62.7,13.600000000000001
+ZnAl-CO3,LDH_hydrotalcite,P033,75.6,62.1,13.499999999999993
+Na12[WZn3(H2O)2(CoW9O34)2],polyoxometalate,P021,69.88,83.3,13.420000000000002
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,46.0,59.1,13.100000000000001
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,89.0,75.9,13.099999999999994
+ZnO-Fe3O4,mixed_oxide,P017,92.3,79.2,13.099999999999994
+CaO,biomass_or_waste_derived,P057,39.7,52.5,12.799999999999997
+CaO,biomass_or_waste_derived,P057,68.6,55.8,12.799999999999997
+CaO/MCF,supported_metal_or_oxide,P006,80.1,67.4,12.699999999999989
+CaO,biomass_or_waste_derived,P057,68.4,55.8,12.600000000000009
+CoFe2O4,spinel_ferrite,P008,63.3,75.6,12.299999999999997
+NiO,metal_oxide,P029,10.2,22.2,12.0
+NiAl-CO3,LDH_hydrotalcite,P033,18.82,7.1,11.72
+ZnO,metal_oxide,P029,42.3,30.6,11.699999999999996
+Fe2O3,supported_metal_or_oxide,P017,70.0,81.6,11.599999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,54.75,66.3,11.549999999999997
+"cobalt oxide nanoparticles (NaBH4 route, core-shell)",metal_oxide,P027,97.0,85.6,11.400000000000006
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,86.1,74.7,11.399999999999991
+CaO/MCF,supported_metal_or_oxide,P006,78.9,67.6,11.300000000000011
+Fe@graphitic carbon,biomass_or_waste_derived,P061,94.6,83.3,11.299999999999997
+CaO/MCF,supported_metal_or_oxide,P006,78.9,67.7,11.200000000000003
+SiO2,metal_oxide,P065,26.0,37.2,11.200000000000003
+CaO/MCF,supported_metal_or_oxide,P006,78.6,67.5,11.099999999999994
+CaAl-CO3,LDH_hydrotalcite,P033,59.75,70.7,10.950000000000003
+CaAl-CO3,LDH_hydrotalcite,P033,59.75,70.7,10.950000000000003
+ZIF-8,MOF,P017,77.0,87.9,10.900000000000006
+Ni2P/SiO2,supported_metal_or_oxide,P001,83.0,72.1,10.900000000000006
+Ag-ZnO,mixed_oxide,P019,90.0,79.1,10.900000000000006
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,62.38,73.2,10.82
+Fe3O4@SiO2-IL magnetic nanoparticles,other,P021,84.0,94.8,10.799999999999997
+SrO/SBA-15,supported_metal_or_oxide,P006,33.3,44.0,10.700000000000003
+Fe@graphitic carbon,biomass_or_waste_derived,P061,88.0,77.3,10.700000000000003
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,85.2,74.7,10.5
+MgO/Mg0.64Fe2O4/Fe3O4 mixed oxide,mixed_oxide,P028,68.7,79.2,10.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,85.0,74.6,10.400000000000006
+CaO/MCF,supported_metal_or_oxide,P006,77.9,67.5,10.400000000000006
+CaO/MCF,supported_metal_or_oxide,P006,77.5,67.5,10.0
+ZnO,metal_oxide,P029,38.1,28.8,9.3
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,85.0,75.9,9.099999999999994
+CaO/MCF,supported_metal_or_oxide,P006,74.4,65.5,8.900000000000006
+Ni2P/SiO2,supported_metal_or_oxide,P001,81.0,72.1,8.900000000000006
+ZnO-Fe3O4,mixed_oxide,P025,92.3,83.4,8.899999999999991
+Na12[WZnMn2(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.11,75.4,8.709999999999994
+CoFe2O4,spinel_ferrite,P008,86.4,77.7,8.700000000000003
+Co/ZnO,supported_metal_or_oxide,P017,93.2,84.5,8.700000000000003
+SiO2,metal_oxide,P001,60.0,51.4,8.600000000000001
+MnOx/TiO2,supported_metal_or_oxide,P031,91.0,99.6,8.599999999999994
+Na12[WZn3(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.48,75.9,8.579999999999998
+MnAl-CO3,LDH_hydrotalcite,P033,35.54,44.1,8.560000000000002
+MnAl-CO3,LDH_hydrotalcite,P033,35.54,44.1,8.560000000000002
+CuO,metal_oxide,P029,32.5,24.0,8.5
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,87.0,78.6,8.400000000000006
+Mo/ZnO,supported_metal_or_oxide,P017,94.5,86.1,8.400000000000006
+CaO/MCF,supported_metal_or_oxide,P006,80.3,71.9,8.399999999999991
+ZnAl-CO3,LDH_hydrotalcite,P033,35.92,44.1,8.18
+Fe3O4@SiO2-IL magnetic nanoparticles,other,P021,100.0,92.2,7.799999999999997
+MgAl-CO3,LDH_hydrotalcite,P033,28.72,36.5,7.780000000000001
+CaO,biomass_or_waste_derived,P057,64.98,57.3,7.680000000000007
+Fe3O4/MWCNT,carbon_based,P025,100.0,92.4,7.599999999999994
+Na12[WZnMn2(H2O)2(ZnW9O34)2],polyoxometalate,P021,82.88,75.4,7.47999999999999
+Al2O3,metal_oxide,P029,0.8,8.2,7.3999999999999995
+CoFe2O4/[C10COOHbim]Br,spinel_ferrite,P021,88.03,80.8,7.230000000000004
+MnO2,metal_oxide,P021,80.0,87.0,7.0
+CeO2-Fe3O4,mixed_oxide,P017,95.4,88.5,6.900000000000006
+Fe3O4,spinel_ferrite,P039,93.0,86.2,6.799999999999997
+ZnO,metal_oxide,P029,30.5,37.3,6.799999999999997
+MnOx,metal_oxide,P068,86.0,92.6,6.599999999999994
+CaO/MCF,supported_metal_or_oxide,P006,78.9,72.4,6.5
+CoFe2O4,spinel_ferrite,P008,56.1,62.6,6.5
+ZnAl-CO3,LDH_hydrotalcite,P033,60.03,66.3,6.269999999999996
+Mg-Al oxide,mixed_oxide,P017,84.0,77.8,6.200000000000003
+Orange peel ash (OPA),biomass_or_waste_derived,P011,71.0,64.8,6.200000000000003
+CaO/SBA-15,supported_metal_or_oxide,P006,71.9,65.8,6.1000000000000085
+CaO/MCF,supported_metal_or_oxide,P006,70.2,64.3,5.900000000000006
+ZnMn2O4,mixed_oxide,P067,92.2,86.4,5.799999999999997
+CaO,biomass_or_waste_derived,P021,72.0,77.8,5.799999999999997
+Na12[WZnNi2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.96,78.2,5.759999999999991
+CdAl-CO3,LDH_hydrotalcite,P033,73.67,68.0,5.670000000000002
+ZnO/SBA-15,supported_metal_or_oxide,P025,91.0,85.4,5.599999999999994
+ZnMn2O4,spinel_ferrite,P025,92.2,97.8,5.599999999999994
+ZnAl-CO3,LDH_hydrotalcite,P033,64.26,58.8,5.460000000000008
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,79.4,74.0,5.400000000000006
+ZnAl-CO3,LDH_hydrotalcite,P033,60.42,65.8,5.3799999999999955
+MnO2@HGO,supported_metal_or_oxide,P025,100.0,94.7,5.299999999999997
+gamma-Fe2O3,metal_oxide,P025,90.0,84.7,5.299999999999997
+ZnO,metal_oxide,P029,42.5,37.3,5.200000000000003
+Na12[WZn3(H2O)2(CoW9O34)2],polyoxometalate,P021,82.42,87.5,5.079999999999998
+ZnAl-CO3,LDH_hydrotalcite,P033,49.08,44.1,4.979999999999997
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,81.93,77.1,4.8300000000000125
+rGO/[TESPMI]2CoCl4,supported_metal_or_oxide,P025,95.2,100.0,4.799999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,60.42,65.2,4.780000000000001
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,79.9,75.3,4.6000000000000085
+CaO,biomass_or_waste_derived,P010,71.0,75.6,4.599999999999994
+Fe3O4@ZIF-8,MOF,P041,79.0,83.5,4.5
+Ni2P/SiO2,supported_metal_or_oxide,P001,50.0,54.4,4.399999999999999
+SO4(2-)/Nb2O5.nH2O,supported_metal_or_oxide,P007,61.0,65.3,4.299999999999997
+Mg-Al LDH,LDH_hydrotalcite,P019,82.0,77.7,4.299999999999997
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,73.13,77.3,4.170000000000002
+CoFe2O4,spinel_ferrite,P017,96.0,100.0,4.0
+CoAl-CO3,LDH_hydrotalcite,P033,17.0,13.0,4.0
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,73.31,77.3,3.989999999999995
+ZnAl-CO3,LDH_hydrotalcite,P033,62.34,66.3,3.9599999999999937
+rGO/[TESPMI]2CoCl4,carbon_based,P021,95.22,91.6,3.6200000000000045
+Co3O4 (CoB core-shell),metal_oxide,P027,88.0,91.4,3.4000000000000057
+Na12[WZnCo2(H2O)2(ZnW9O34)2],polyoxometalate,P021,84.61,81.3,3.3100000000000023
+CaO/MCF,supported_metal_or_oxide,P006,59.1,62.4,3.299999999999997
+ZnAl-CO3,LDH_hydrotalcite,P033,65.09,61.8,3.2900000000000063
+CaO,biomass_or_waste_derived,P057,64.88,61.6,3.279999999999994
+Ni2P/SiO2,supported_metal_or_oxide,P001,92.0,95.2,3.200000000000003
+Na12[WZnCu2(H2O)2(ZnW9O34)2],polyoxometalate,P021,78.42,81.6,3.1799999999999926
+Na12[WZnCo2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.95,81.0,2.950000000000003
+Ni2P/SiO2,supported_metal_or_oxide,P001,75.0,72.1,2.9000000000000057
+Pd-Cu/gamma-Al2O3,supported_metal_or_oxide,P002,71.5,74.4,2.9000000000000057
+Zn-exchanged LTA (ZnCl2 precursor),zeolite_or_clay,P037,74.23,77.1,2.8699999999999903
+CaO,metal_oxide,P021,75.0,72.2,2.799999999999997
+Ni2P,other,P001,82.0,84.7,2.700000000000003
+MnO2,metal_oxide,P017,88.4,85.9,2.5
+ZnAl-CO3,LDH_hydrotalcite,P033,49.08,51.5,2.4200000000000017
+Na12[WZnNi2(H2O)2(ZnW9O34)2],polyoxometalate,P021,77.48,79.8,2.319999999999993
+ZnO/Zn2+ on SBA-15 (from ZnCl2),supported_metal_or_oxide,P036,70.0,67.7,2.299999999999997
+CoFe2O4/[C6COOHbim]Br,spinel_ferrite,P021,79.7,82.0,2.299999999999997
+Ni2P/SiO2,supported_metal_or_oxide,P001,70.0,72.1,2.0999999999999943
+CaO,biomass_or_waste_derived,P010,76.0,78.1,2.0999999999999943
+CaO/MCF,supported_metal_or_oxide,P006,52.5,54.5,2.0
+CoFe2O4@ZIF-8/ZIF-67,MOF,P017,88.5,90.5,2.0
+PbAl-CO3,LDH_hydrotalcite,P033,32.08,33.9,1.8200000000000003
+PbAl-CO3,LDH_hydrotalcite,P033,32.08,33.9,1.8200000000000003
+CaO,biomass_or_waste_derived,P021,76.0,77.8,1.7999999999999972
+Mg-Al mixed oxide,mixed_oxide,P019,80.0,81.5,1.5
+ZIF-8-Fe3O4,MOF,P017,85.2,86.5,1.2999999999999972
+CaO/SBA-15,supported_metal_or_oxide,P006,70.4,69.2,1.2000000000000028
+Co3O4,metal_oxide,P027,83.0,82.4,0.5999999999999943
+CoFe2O4/[C10COOHbim]NTf2,spinel_ferrite,P021,86.6,87.1,0.5
+MgO/Fe3O4 mixed oxide,mixed_oxide,P028,74.5,74.2,0.29999999999999716
+ZnFe2O4,spinel_ferrite,P004,90.2,89.9,0.29999999999999716
+Na12[WZnCu2(H2O)2(ZnW9O34)2],polyoxometalate,P021,83.61,83.4,0.20999999999999375
+CaO,biomass_or_waste_derived,P057,57.16,57.3,0.14000000000000057
+Fe3O4@SiO2@(mim)[ZnCl(OH)2],supported_metal_or_oxide,P040,76.0,75.9,0.09999999999999432
+SrO/MCF,supported_metal_or_oxide,P006,39.8,39.7,0.09999999999999432
+LiAl-CO3,LDH_hydrotalcite,P033,32.08,32.0,0.0799999999999983
+ZnAl-CO3,LDH_hydrotalcite,P033,67.24,67.3,0.060000000000002274
+CoFe2O4,spinel_ferrite,P008,77.7,77.7,0.0

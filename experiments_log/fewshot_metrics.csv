@@ -1,0 +1,13 @@
+subset,runs_revealed,n_scored,R2,MAE
+all,0,543,-0.212,25.3
+all,1,432,-0.057,22.8
+all,2,387,0.145,20.5
+all,3,347,0.186,20.3
+no_birmingham,0,418,-0.09,23.4
+no_birmingham,1,308,-0.204,23.4
+no_birmingham,2,264,0.039,21.6
+no_birmingham,3,225,0.084,21.5
+metal_heterogeneous,0,238,0.174,19.3
+metal_heterogeneous,1,172,-0.195,22.1
+metal_heterogeneous,2,148,-0.032,20.9
+metal_heterogeneous,3,128,0.007,20.7

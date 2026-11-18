@@ -1,0 +1,25 @@
+[
+ {
+  "catalyst_formula": "Fe3O4@ZIF-8",
+  "catalyst_name": "Fe3O4@ZIF-8",
+  "bet_area_m2g": 611,
+  "pore_size_nm": 2.12,
+  "pore_volume_cm3g": 0.307,
+  "particle_size_nm": "180-280",
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Zn,Fe",
+  "support": "Fe3O4 core",
+  "molar_ratio": null,
+  "evidence": {
+    "bet_area_m2g": "Table 1: Fe3O4@ZIF-8 SBET 611 m2/g",
+    "pore_size_nm": "Table 1: DP 2.12 nm (average pore diameter)",
+    "pore_volume_cm3g": "Table 1: VP 0.307 cm3/g; Sec 3.1 'pore volume... 2.12 nm, 0.307 cm3/g, and 611 m2/g'",
+    "particle_size_nm": "Sec 3.1 TEM: 'hexagonal Fe3O4 particles having size range of 180-280 nm' (particle size, TEM); SEM: 102-300 nm, average 164.66 nm",
+    "active_metals": "Sec 2.3: anhydrous zinc acetate + Fe3O4 core",
+    "support": "Sec 2.3: ZIF-8 shell grown on pretreated Fe3O4 (core-shell)"
+  }
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "P003",
+  "access": "abstract_only",
+  "doi": "10.1016/j.ces.2021.117109",
+  "si_needed": false
+ },
+ {
+  "id": "P004",
+  "access": "abstract_only",
+  "doi": "10.1021/acs.iecr.6c00613",
+  "si_needed": false
+ },
+ {
+  "id": "P005",
+  "access": "abstract_only",
+  "doi": "10.1016/j.mtcomm.2022.104588",
+  "si_needed": false
+ },
+ {
+  "id": "P006",
+  "access": "abstract_only",
+  "doi": "10.1007/s11164-018-3582-y",
+  "si_needed": false
+ },
+ {
+  "id": "P008",
+  "access": "failed",
+  "doi": "10.1007/s10924-024-03341-2",
+  "si_needed": false
+ },
+ {
+  "id": "P009",
+  "access": "abstract_only",
+  "doi": "10.1039/D3SU00304C",
+  "si_needed": false
+ },
+ {
+  "id": "P010",
+  "access": "failed",
+  "doi": "10.1007/s11696-019-00710-3",
+  "si_needed": false
+ },
+ {
+  "id": "P012",
+  "access": "abstract_only",
+  "doi": "10.1016/j.cej.2011.07.031",
+  "si_needed": false
+ },
+ {
+  "id": "P013",
+  "access": "abstract_only",
+  "doi": "10.1016/j.cej.2011.01.031",
+  "si_needed": false
+ },
+ {
+  "id": "P014",
+  "access": "failed",
+  "doi": "10.1039/D5SU00528K",
+  "si_needed": false
+ },
+ {
+  "id": "P016",
+  "access": "abstract_only",
+  "doi": "10.1021/acssusresmgt.6c00011",
+  "si_needed": false
+ },
+ {
+  "id": "P018",
+  "access": "failed",
+  "doi": "10.1039/d5re00372e",
+  "si_needed": false
+ },
+ {
+  "id": "P019",
+  "access": "failed",
+  "doi": "10.1039/D4GC00911H",
+  "si_needed": true
+ },
+ {
+  "id": "P020",
+  "access": "abstract_only",
+  "doi": "10.1039/D1GC00887K",
+  "si_needed": true
+ },
+ {
+  "id": "P022",
+  "access": "failed",
+  "doi": "10.1016/j.jenvman.2021.113267",
+  "si_needed": false
+ },
+ {
+  "id": "P024",
+  "access": "failed",
+  "doi": "10.3390/suschem4040025",
+  "si_needed": false
+ },
+ {
+  "id": "P026",
+  "access": "failed",
+  "doi": "10.1039/D4SU00658E",
+  "si_needed": false
+ },
+ {
+  "id": "P030",
+  "access": "abstract_only",
+  "doi": "10.1039/d3gc01707a",
+  "si_needed": true
+ },
+ {
+  "id": "P031",
+  "access": "abstract_only",
+  "doi": "10.1039/d4nr05373g",
+  "si_needed": false
+ },
+ {
+  "id": "P035",
+  "access": "abstract_only",
+  "doi": "10.1039/d3cy01127e",
+  "si_needed": false
+ },
+ {
+  "id": "P039",
+  "access": "abstract_only",
+  "doi": "10.1021/acssuschemeng.3c01206",
+  "si_needed": false
+ },
+ {
+  "id": "P044",
+  "access": "failed",
+  "doi": "10.1039/d4re00235k",
+  "si_needed": false
+ },
+ {
+  "id": "P045",
+  "access": "failed",
+  "doi": "10.3390/polym5041258",
+  "si_needed": false
+ },
+ {
+  "id": "P055",
+  "access": "abstract_only",
+  "doi": "10.1098/rsos.260398",
+  "si_needed": false
+ },
+ {
+  "id": "P056",
+  "access": "abstract_only",
+  "doi": "10.1021/acsengineeringau.1c00039",
+  "si_needed": false
+ },
+ {
+  "id": "P058",
+  "access": "failed",
+  "doi": "10.1039/d4su00487f",
+  "si_needed": true
+ },
+ {
+  "id": "P060",
+  "access": "failed",
+  "doi": "10.1016/j.jece.2026.123879",
+  "si_needed": false
+ },
+ {
+  "id": "P062",
+  "access": "abstract_only",
+  "doi": "10.1007/s42773-024-00369-4",
+  "si_needed": false
+ },
+ {
+  "id": "P063",
+  "access": "abstract_only",
+  "doi": "10.3390/molecules31122160",
+  "si_needed": false
+ },
+ {
+  "id": "P064",
+  "access": "abstract_only",
+  "doi": "10.3390/suschem7010006",
+  "si_needed": false
+ },
+ {
+  "id": "P066",
+  "access": "abstract_only",
+  "doi": "10.1016/j.cej.2022.137926",
+  "si_needed": false
+ },
+ {
+  "id": "P067",
+  "access": "abstract_only",
+  "doi": "10.1016/j.polymdegradstab.2013.01.007",
+  "si_needed": false
+ },
+ {
+  "id": "P068",
+  "access": "abstract_only",
+  "doi": "10.1039/d4cy00823e",
+  "si_needed": false
+ },
+ {
+  "id": "P069",
+  "access": "abstract_only",
+  "doi": "10.1002/cssc.202300154",
+  "si_needed": false
+ },
+ {
+  "id": "P070",
+  "access": "abstract_only",
+  "doi": "10.1002/marc.202500497",
+  "si_needed": false
+ }
+]

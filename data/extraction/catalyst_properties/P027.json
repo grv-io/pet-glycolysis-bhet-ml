@@ -1,0 +1,85 @@
+[
+ {
+  "catalyst_formula": "cobalt oxide nanoparticles (NaBH4 route, core-shell)",
+  "catalyst_name": "CONP-NaBH4",
+  "bet_area_m2g": 79.1,
+  "pore_volume_cm3g": 0.253,
+  "pore_size_nm": null,
+  "particle_size_nm": null,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Co",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 1: CONP-NaBH4 Surface area 79.1 +/- 12.1 m2 g-1",
+   "pore_volume_cm3g": "Table 1: CONP-NaBH4 Total pore volume 0.253 cm3 g-1 (DFT)",
+   "active_metals": "EDS revealed the presence of Co, O, and minor amounts of C (Sec 3.1)"
+  }
+ },
+ {
+  "catalyst_formula": "Co3O4 (CoB core-shell)",
+  "catalyst_name": "CONP-NaBH4",
+  "bet_area_m2g": 79.1,
+  "pore_volume_cm3g": 0.253,
+  "pore_size_nm": null,
+  "particle_size_nm": null,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Co",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 1: CONP-NaBH4 Surface area 79.1 +/- 12.1 m2 g-1",
+   "pore_volume_cm3g": "Table 1: CONP-NaBH4 Total pore volume 0.253 cm3 g-1 (DFT)",
+   "active_metals": "EDS revealed the presence of Co, O, and minor amounts of C (Sec 3.1)"
+  }
+ },
+ {
+  "catalyst_formula": "Co3O4",
+  "catalyst_name": "CONP-combustion",
+  "bet_area_m2g": 29.5,
+  "pore_volume_cm3g": 0.052,
+  "pore_size_nm": null,
+  "particle_size_nm": null,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": 600,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Co",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 1: CONP-combustion 29.5 +/- 5.8 m2 g-1",
+   "pore_volume_cm3g": "Table 1: 0.052 cm3 g-1",
+   "calcination_temp_C": "dried, and calcined at 600 C for 5 h (Sec 2 synthesis)",
+   "active_metals": "EDS: Co, O"
+  }
+ },
+ {
+  "catalyst_formula": "Co3O4",
+  "catalyst_name": "CONP-hydrothermal",
+  "bet_area_m2g": 1.9,
+  "pore_volume_cm3g": 0.008,
+  "pore_size_nm": null,
+  "particle_size_nm": 20,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": 300,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Co",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 1: CONP-hydrothermal 1.9 +/- 0.99 m2 g-1",
+   "pore_volume_cm3g": "Table 1: 0.008 cm3 g-1",
+   "particle_size_nm": "FESEM (particle size, not crystallite): Size of each particle in aggregate is ~20 nm (Sec 3.1)",
+   "calcination_temp_C": "The dried product was then sintered at 300 C for 3 hours",
+   "active_metals": "EDS: Co, O"
+  }
+ }
+]

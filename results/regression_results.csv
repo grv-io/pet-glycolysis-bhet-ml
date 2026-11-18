@@ -1,0 +1,19 @@
+model,split,R2,RMSE,MAE
+Baseline (mean),random,-0.006,28.266,23.926
+Baseline (mean),unseen_catalyst,-0.013,28.362,23.943
+Linear (normal eq.),random,0.147,26.036,19.918
+Linear (normal eq.),unseen_catalyst,-1.248,42.264,33.728
+Ridge,random,0.032,27.728,22.584
+Ridge,unseen_catalyst,-0.402,33.377,26.088
+Lasso,random,0.12,26.44,21.628
+Lasso,unseen_catalyst,0.061,27.32,22.193
+KNN,random,0.322,23.204,17.934
+KNN,unseen_catalyst,0.184,25.469,20.578
+Decision tree,random,0.235,24.653,19.318
+Decision tree,unseen_catalyst,0.031,27.743,22.084
+Random forest,random,0.451,20.894,15.577
+Random forest,unseen_catalyst,0.194,25.297,19.117
+SVR (RBF),random,0.32,23.236,17.862
+SVR (RBF),unseen_catalyst,0.1,26.736,20.018
+XGBoost,random,0.425,21.367,16.465
+XGBoost,unseen_catalyst,0.08,27.038,20.723

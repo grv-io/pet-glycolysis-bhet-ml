@@ -1,0 +1,23 @@
+[
+ {
+  "catalyst_formula": null,
+  "catalyst_name": "Orange peel ash (OPA)",
+  "bet_area_m2g": 4.947,
+  "pore_size_nm": 2.522,
+  "pore_volume_cm3g": 0.022,
+  "particle_size_nm": null,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "K,Ca",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Sec 3.1: BET surface area, pore volume and average pore size '4.947 m2/g, 0.022 cm3/g and 25.22 A, respectively'",
+   "pore_size_nm": "Sec 3.1: 25.22 A converted to 2.522 nm",
+   "pore_volume_cm3g": "Sec 3.1: '0.022 cm3/g'",
+   "active_metals": "Conclusions: 'medium and strongly basic sites such as oxides of potassium and calcium'; Table 2 EDX K 21.32 wt%, Ca 13.73 wt%"
+  }
+ }
+]

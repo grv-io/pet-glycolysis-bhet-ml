@@ -1,0 +1,15 @@
+model,split,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,auc_fold_std
+Majority baseline,unseen_catalyst,0.6642,0.5,0.0,0.0,0.0,0.5,0.0
+Logistic regression,unseen_catalyst,0.6157,0.6283,0.4511,0.6667,0.5381,0.6811,0.0824
+KNN,unseen_catalyst,0.7164,0.6821,0.5778,0.5778,0.5778,0.7171,0.1013
+Naive Bayes,unseen_catalyst,0.5784,0.6249,0.4286,0.7667,0.5498,0.7122,0.0945
+SVM (RBF),unseen_catalyst,0.694,0.7037,0.5323,0.7333,0.6168,0.7641,0.1072
+Decision tree,unseen_catalyst,0.5672,0.6165,0.4207,0.7667,0.5433,0.662,0.116
+Random forest,unseen_catalyst,0.6791,0.6953,0.5154,0.7444,0.6091,0.7338,0.1117
+Majority baseline,random,0.6642,0.5,0.0,0.0,0.0,0.5,0.0
+Logistic regression,random,0.709,0.715,0.55,0.7333,0.6286,0.7826,0.0274
+KNN,random,0.7164,0.6492,0.6061,0.4444,0.5128,0.7777,0.0166
+Naive Bayes,random,0.6194,0.6805,0.4643,0.8667,0.6047,0.7725,0.0518
+SVM (RBF),random,0.6978,0.7148,0.5349,0.7667,0.6301,0.7526,0.0266
+Decision tree,random,0.6828,0.6926,0.52,0.7222,0.6047,0.7584,0.0304
+Random forest,random,0.7164,0.7124,0.5625,0.7,0.6238,0.8096,0.0312

@@ -1,0 +1,282 @@
+[
+ {
+  "catalyst_formula": "NiAl-CO3",
+  "catalyst_name": "NAC-1",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 9.59,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Ni,Al",
+  "support": null,
+  "molar_ratio": "Ni:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: NAC-1 D = 9.59 nm; SEM average particle size Table 2 = 40.31 nm (not used)",
+   "molar_ratio": "Table 1: NAC-1 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: NiAl-CO3 prepared from Ni nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "MgAl-CO3",
+  "catalyst_name": "MAC-2",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 18.52,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Mg,Al",
+  "support": null,
+  "molar_ratio": "Mg:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: MAC-2 D = 18.52 nm; SEM average particle size Table 2 = 34.92 nm (not used)",
+   "molar_ratio": "Table 1: MAC-2 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: MgAl-CO3 prepared from Mg nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CoAl-CO3",
+  "catalyst_name": "CAC-3",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 28.97,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Co,Al",
+  "support": null,
+  "molar_ratio": "Co:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-3 D = 28.97 nm; SEM average particle size Table 2 = 63.31 nm (not used)",
+   "molar_ratio": "Table 1: CAC-3 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: CoAl-CO3 prepared from Co nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "LiAl-CO3",
+  "catalyst_name": "LAC-4",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 6.67,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Li,Al",
+  "support": null,
+  "molar_ratio": "Li:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: LAC-4 D = 6.67 nm; SEM average particle size Table 2 = 81.64 nm (not used)",
+   "molar_ratio": "Table 1: LAC-4 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: LiAl-CO3 prepared from Li nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "ZnAl-CO3",
+  "catalyst_name": "ZAC-5",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 37.72,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Zn,Al",
+  "support": null,
+  "molar_ratio": "Zn:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: ZAC-5 D = 37.72 nm; SEM average particle size Table 2 = 103.09 nm (not used)",
+   "molar_ratio": "Table 1: ZAC-5 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: ZnAl-CO3 prepared from Zn nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CdAl-CO3",
+  "catalyst_name": "CAC-6",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 44.29,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Cd,Al",
+  "support": null,
+  "molar_ratio": "Cd:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-6 D = 44.29 nm; SEM average particle size Table 2 = 94.55 nm (not used)",
+   "molar_ratio": "Table 1: CAC-6 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: CdAl-CO3 prepared from Cd nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CaAl-CO3",
+  "catalyst_name": "CAC-7",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 3.76,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Ca,Al",
+  "support": null,
+  "molar_ratio": "Ca:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-7 D = 3.76 nm; SEM average particle size Table 2 = 58.04 nm (not used)",
+   "molar_ratio": "Table 1: CAC-7 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: CaAl-CO3 prepared from Ca nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CaAl-CO3",
+  "catalyst_name": "CAC-8",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 9.16,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Ca,Al",
+  "support": null,
+  "molar_ratio": "Ca:Al 2:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-8 D = 9.16 nm; no SEM value in Table 2",
+   "molar_ratio": "Table 1: CAC-8 M2+/M3+ molar ratio 2:1",
+   "active_metals": "Sec 2.2: CaAl-CO3 prepared from Ca nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "MnAl-CO3",
+  "catalyst_name": "MAC-9",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 15.64,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Mn,Al",
+  "support": null,
+  "molar_ratio": "Mn:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: MAC-9 D = 15.64 nm; SEM average particle size Table 2 = 91.21 nm (not used)",
+   "molar_ratio": "Table 1: MAC-9 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: MnAl-CO3 prepared from Mn nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "MnAl-CO3",
+  "catalyst_name": "MAC-10",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 32.09,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Mn,Al",
+  "support": null,
+  "molar_ratio": "Mn:Al 2:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: MAC-10 D = 32.09 nm; no SEM value in Table 2",
+   "molar_ratio": "Table 1: MAC-10 M2+/M3+ molar ratio 2:1",
+   "active_metals": "Sec 2.2: MnAl-CO3 prepared from Mn nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "PbAl-CO3",
+  "catalyst_name": "PAC-11",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 16.88,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Pb,Al",
+  "support": null,
+  "molar_ratio": "Pb:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: PAC-11 D = 16.88 nm; SEM average particle size Table 2 = 98.66 nm (not used)",
+   "molar_ratio": "Table 1: PAC-11 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: PbAl-CO3 prepared from Pb nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "PbAl-CO3",
+  "catalyst_name": "PAC-12",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 54.56,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Pb,Al",
+  "support": null,
+  "molar_ratio": "Pb:Al 2:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: PAC-12 D = 54.56 nm; no SEM value in Table 2",
+   "molar_ratio": "Table 1: PAC-12 M2+/M3+ molar ratio 2:1",
+   "active_metals": "Sec 2.2: PbAl-CO3 prepared from Pb nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CuAl-CO3",
+  "catalyst_name": "CAC-13",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 1.31,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Cu,Al",
+  "support": null,
+  "molar_ratio": "Cu:Al 3:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-13 D = 1.31 nm; SEM average particle size Table 2 = 84.27 nm (not used)",
+   "molar_ratio": "Table 1: CAC-13 M2+/M3+ molar ratio 3:1",
+   "active_metals": "Sec 2.2: CuAl-CO3 prepared from Cu nitrate + Al(NO3)3"
+  }
+ },
+ {
+  "catalyst_formula": "CuAl-CO3",
+  "catalyst_name": "CAC-14",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 44.01,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Cu,Al",
+  "support": null,
+  "molar_ratio": "Cu:Al 2:1",
+  "evidence": {
+   "particle_size_nm": "Crystallite size (XRD Scherrer, (003)), Table 1: CAC-14 D = 44.01 nm; no SEM value in Table 2",
+   "molar_ratio": "Table 1: CAC-14 M2+/M3+ molar ratio 2:1",
+   "active_metals": "Sec 2.2: CuAl-CO3 prepared from Cu nitrate + Al(NO3)3"
+  }
+ }
+]

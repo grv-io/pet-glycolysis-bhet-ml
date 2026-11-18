@@ -1,0 +1,17 @@
+[
+  {
+    "catalyst_formula": "ZnAl2O4/ZSM-5",
+    "catalyst_name": "s-1% ZnAl2O4/ZSM-5-500C",
+    "support": "ZSM-5",
+    "active_metals": "Zn,Al",
+    "metal_loading_wt_pct": 1,
+    "calcination_temp_C": 500,
+    "evidence": {
+      "support": "Sec 2: \"ZnAl2O4/ZSM-5 catalysts with a low loading of 1 wt% were prepared via an incipient wetness impregnation method using zinc and aluminum nitrate precursors\"",
+      "active_metals": "Sec 2: zinc and aluminum nitrate precursors",
+      "metal_loading_wt_pct": "Sec 2: \"low loading of 1 wt%\"",
+      "calcination_temp_C": "Sample label s-1%ZnAl2O4/ZSM-5-500C (Fig 3 caption)",
+      "bet_area_m2g": "Not filled: Table 1 (324.4 m2/g) is for non-sorbitol 1%ZnAl2O4/ZSM-5-500C; the s- sample BET is only in Fig 3c, no numeric text"
+    }
+  }
+]

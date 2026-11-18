@@ -1,0 +1,100 @@
+[
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A1) coprecipitated",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A1) coprecipitated, Run 1",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A1) coprecipitated, Run 2",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A1) coprecipitated, Run 3",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A1) coprecipitated, Run 4",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (A2) coprecipitated + calcined",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Fe:Co 2:1",
+  "calcination_temp_C": 600,
+  "evidence": {
+   "calcination_temp_C": "Synthesis, Coprecipitation: 'high temperature treatment at a temperature of 600 C for a duration of two hours ... (Cat A2)'",
+   "molar_ratio": "Synthesis, Coprecipitation: 14.35 ml of 0.697 M FeCl3 (=10.0 mmol Fe) and 7.90 ml of 0.632 M CoCl2.6H2O (=4.99 mmol Co) mixed; ratio computed from printed volumes and concentrations (precursor ratio, not measured composition); A2 is A1 heat-treated",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (B) solvent-free",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Co:Fe 1:2",
+  "calcination_temp_C": 600,
+  "evidence": {
+   "calcination_temp_C": "Synthesis, Solvent-Free Method: 'calcined at 600 C for 4 h (Cat B)'",
+   "molar_ratio": "Solvent-Free Method: 0.010 mol CoCl2.6H2O and 0.020 mol FeCl3 (precursor ratio)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ },
+ {
+  "catalyst_formula": "CoFe2O4",
+  "catalyst_name": "CoFe2O4 (C) hydrothermal",
+  "active_metals": "Co,Fe",
+  "support": null,
+  "molar_ratio": "Co:Fe 1:2",
+  "calcination_temp_C": null,
+  "evidence": {
+   "molar_ratio": "Hydrothermal Method: 0.0010 mol CoCl2.6H2O and 0.0020 mol FeCl3 (precursor ratio)",
+   "active_metals": "Co, Fe: CoFe2O4 (Synthesis section)"
+  }
+ }
+]

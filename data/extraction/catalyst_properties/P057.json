@@ -1,0 +1,23 @@
+[
+ {
+  "catalyst_formula": "CaO",
+  "catalyst_name": "Calcined oyster shell",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 20000,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": 1000,
+  "metal_loading_wt_pct": 70,
+  "active_metals": "Ca",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+    "particle_size_nm": "SEM, Results: calcined particles 'had an average edge length of 20 um with a regular polynomial shape' (particle size; converted 20 um -> 20000 nm; sieved <100 um)",
+    "calcination_temp_C": "Methods: 'heated at 1000 C in the air with a ramping rate of 20 C/min for 5 h'",
+    "metal_loading_wt_pct": "EDS: 'the calcined catalysts mainly contained approximately 70 wt% of Ca and 26 wt% of O' (Ca content by EDS, not a loading on a support)",
+    "active_metals": "XRD: 'The diffraction peaks correspond to cubic CaO'; EDS trace C, Na, Mg, Al, Si"
+  }
+ }
+]

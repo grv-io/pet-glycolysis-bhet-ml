@@ -1,0 +1,8 @@
+stage,rule,rows_dropped,rows_remaining
+start,raw dataset,0,922
+clean.py,catalyst not specified,3,919
+clean.py,reaction time missing,61,858
+clean.py,recycle runs (cycle > 1),27,831
+clean.py,exact duplicates,63,768
+features.py,BHET yield or temperature missing,162,606
+features.py,BHET yield outside 0-100.5 %,0,606

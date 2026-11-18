@@ -1,0 +1,23 @@
+[
+ {
+  "catalyst_formula": "Fe3O4@SiO2@(mim)[ZnCl(OH)2]",
+  "catalyst_name": "Fe3O4@SiO2@(mim)[ZnCl(OH)2] (NPs 2)",
+  "bet_area_m2g": 73.7,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 10,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": 2.2,
+  "active_metals": "Zn",
+  "support": "Fe3O4@SiO2",
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "S_BET value of 73.7 m2 g-1 (p/p0 = 0.05-0.30), NPs 2 characterization (PMC12139571)",
+   "particle_size_nm": "HR-TEM particle size 10 +/- 2 nm (TEM particle size; Scherrer crystallite 8.96 +/- 0.13 nm)",
+   "metal_loading_wt_pct": "ICP (%) Fe 54.0; Zn 2.2",
+   "calcination_temp_C": "none reported; only drying at 80 C for 8 h (not calcination)"
+  }
+ }
+]

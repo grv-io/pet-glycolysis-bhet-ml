@@ -1,0 +1,27 @@
+[
+ {
+  "catalyst_formula": "Fe@graphitic carbon",
+  "catalyst_name": "5Fe@EPS-HCP800",
+  "bet_area_m2g": 434.2,
+  "pore_size_nm": 4.545,
+  "pore_volume_cm3g": 0.353,
+  "particle_size_nm": 34.9,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": 0.31,
+  "calcination_temp_C": 800,
+  "metal_loading_wt_pct": 5.25,
+  "active_metals": "Fe",
+  "support": "EPS-derived hypercrosslinked polymer carbon (EPS-HCP)",
+  "molar_ratio": null,
+  "evidence": {
+   "bet_area_m2g": "Table 1, 5Fe@EPS-HCP800 row, S_BET 434.2 m2 g-1",
+   "pore_size_nm": "Table 1, BJH (desorption) 45.45 A converted to 4.545 nm (HK micropore 5.69 A also reported)",
+   "pore_volume_cm3g": "Table 1 V_total 0.353 cm3 g-1 (near P/P0 ~0.99); Sec 3.3 'total pore volume of 0.353 cm3 g-1'",
+   "particle_size_nm": "Sec 3.3 / Table S3: Scherrer apparent Fe crystallite size 34.9 nm for m = 5 (crystallite, not particle)",
+   "base_sites_mmolg": "Sec 3.5: 'total basicity ... 0.31 mmol g-1 for 5Fe@EPS-HCP800' (CO2-TPD)",
+   "calcination_temp_C": "Sec 2.3: 'carbonized under Ar at 800 C for 3 h'",
+   "metal_loading_wt_pct": "Table 1 Fe Conc. 5.25 (ICP-AES)",
+   "support": "Sec 2.3: Fe(acac)3 impregnated onto as-EPS-HCP, then carbonized"
+  }
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "catalyst_formula": "NiO",
+  "catalyst_name": "NiO",
+  "bet_area_m2g": null,
+  "pore_size_nm": null,
+  "pore_volume_cm3g": null,
+  "particle_size_nm": 30,
+  "acid_sites_mmolg": null,
+  "base_sites_mmolg": null,
+  "calcination_temp_C": null,
+  "metal_loading_wt_pct": null,
+  "active_metals": "Ni",
+  "support": null,
+  "molar_ratio": null,
+  "evidence": {
+    "particle_size_nm": "Methods 3.3.1 (commercial oxides, Sigma-Aldrich): NiO listed as 30 nm, purity >99.5% (nominal supplier size, not measured crystallite size)"
+  }
+ }
+]
