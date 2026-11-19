@@ -6,57 +6,55 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <!-- ===================== COVER ===================== -->
-<div class="cover">
-  <div>
-    <div class="small1">A Project Report on</div>
-    <div class="title">{{TITLE}}</div>
-    <div class="course">Submitted in partial fulfilment of the requirements of the course<br><b>{{COURSE}}</b></div>
-  </div>
-  <div>
-    <span class="lbl">Submitted by</span>
-    {{MEMBERS_COVER}}
-  </div>
-  <div class="guide"><span class="lbl">Under the guidance of</span>{{SUBMITTED_TO}}<br>{{DEPT}}</div>
+<div class="cover"><div class="in">
+  <div class="proj">A Project Report on</div>
+  <div class="title">{{TITLE}}</div>
+  <div class="sub">Submitted in partial fulfilment of the requirements of the course</div>
+  <div class="course">{{COURSE}}</div>
+  <div class="lbl">Submitted by</div>
+  {{MEMBERS_COVER}}
+  <div class="lbl">Submitted To</div>
+  <div class="guide">{{SUBMITTED_TO}}<br>{{DEPT}}</div>
   <img class="logo" src="images/mnit_logo.png" alt="">
-  <div class="inst">{{DEPT}}<br>{{INST}}<span>{{DATE}}</span></div>
+  <div class="foot">{{DEPT}}<br>{{INST}}</div>
+  <div class="date">{{DATE}}</div>
+</div></div>
+
+<!-- ===================== DECLARATION + CERTIFICATE ===================== -->
+<div class="fm">
+  <h1 class="fmh" id="decl">Declaration</h1>
+  <p>We hereby declare that this report, entitled <i>{{TITLE}}</i>, is submitted by us as part of the course {{COURSE}} at the {{DEPT}}, {{INST}}. The dataset was compiled from published studies, which are credited in the report and listed in the file <i>data/papers.csv</i>, and the work of others has been cited wherever it is used. All results in this report come from the Python code supplied with it, and we have checked them and understand them. This report has not been submitted for any other course or degree.</p>
+  {{DECL_SIG}}
+  <p>Place: Jaipur &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Date: ____________________</p>
+  <h1 class="fmh" style="margin-top:14mm">Certificate</h1>
+  <p>This is to certify that the project report entitled <i>{{TITLE}}</i>, submitted by the students named on the title page, is a record of work carried out by them for the course {{COURSE}} during the odd semester of the academic year {{SESSION_DASH}}.</p>
+  <div style="height:18mm"></div>
+  <p style="text-align:left">______________________________<br>{{SUBMITTED_TO}}<br>{{DEPT}}<br>{{INST}}</p>
 </div>
 
-<!-- ===================== FRONT MATTER ===================== -->
-<h1 class="front" id="ack" style="break-before: auto">ACKNOWLEDGEMENT</h1>
-<p>We would like to express our sincere thanks to {{SUBMITTED_TO}}, who taught us the course AI-ML in Chemical Engineering. The course showed us how regression, classification and neural networks can be applied to chemical engineering data, and he allowed us to choose a problem of our own for this project.</p>
+<!-- ===================== ACKNOWLEDGEMENT ===================== -->
+<div class="fm">
+  <h1 class="fmh" id="ack">Acknowledgement</h1>
+  <p>We would like to express our sincere thanks to {{SUBMITTED_TO}}, who taught us the course AI-ML in Chemical Engineering. The course showed us how regression, classification and neural networks can be applied to chemical engineering data, and he allowed us to choose a problem of our own for this project.</p>
 <p>We are thankful to Dr. Bikashbindu Das, {{DEPT}}, under whose guidance Ritesh Kumar Singh carried out the laboratory work on the synthesis of a ZnO-MgO catalyst and its use in PET glycolysis. That laboratory work gave us the idea for this project, and the same ZnO-MgO catalyst is used as the application case in Chapter 6.</p>
 <p>We also thank the {{DEPT}}, {{INST}}, for the facilities provided, the central library for access to the journals from which our dataset was built, and the authors of the published studies whose experimental results made this work possible.</p>
-<div class="sign">Ritesh Kumar Singh<br>(on behalf of the group)</div>
+  {{ACK_SIG}}
+</div>
 
-<h1 class="front" id="abstract">ABSTRACT</h1>
-<p>Glycolysis converts waste poly(ethylene terephthalate) (PET) with ethylene glycol into the monomer bis(2-hydroxyethyl) terephthalate (BHET), and the catalyst decides how much BHET is obtained. Testing every new catalyst in the laboratory is slow, so in this project we checked whether a machine-learning model trained on published experiments can predict the BHET yield of a catalyst before it is tested.</p>
+<!-- ===================== ABSTRACT + CONTENTS ===================== -->
+<div class="fm">
+  <h1 class="fmh" id="abstract">Abstract</h1>
+  <p>Glycolysis converts waste poly(ethylene terephthalate) (PET) with ethylene glycol into the monomer bis(2-hydroxyethyl) terephthalate (BHET), and the catalyst decides how much BHET is obtained. Testing every new catalyst in the laboratory is slow, so in this project we checked whether a machine-learning model trained on published experiments can predict the BHET yield of a catalyst before it is tested.</p>
 <p>We built our own dataset from 70 published sources: 922 reaction runs, each with the catalyst, its properties, the reaction conditions, the BHET yield and its source. After cleaning, 606 runs were usable, and the main models were trained on the 268 runs with solid metal-based catalysts (32 papers, 86 catalysts). Each catalyst was described by its class and by element properties such as electronegativity and ionic radius, so that a new catalyst can also be described by numbers.</p>
 <p>All the models of the course were compared under two validation schemes. With a random split the random forest reached R&sup2; = 0.451 (MAE 15.6 % points), but when whole catalysts were held out it fell to R&sup2; = 0.194 (MAE 19.1 % points). For classifying runs as high-yield (BHET &ge; 80 %), the RBF support vector machine was best (F1 = 0.617, ROC-AUC = 0.764). Keras neural networks overfitted the small dataset. When the laboratory of a new catalyst was already present in the data, a per-laboratory offset raised R&sup2; to 0.482. For the ZnO-MgO catalyst the model predicts 69 % BHET at 180 &deg;C and 2 h (80 % band 58-82 %) and about 80 % at 197 &deg;C. The EG:PET ratio, reaction time, catalyst loading and temperature were the most important inputs.</p>
 <p><b>Keywords:</b> PET glycolysis, BHET, heterogeneous catalyst, ZnO-MgO, random forest, support vector machine, neural network, cross-validation.</p>
-
-<h1 class="front" id="contents">CONTENTS</h1>
-<div class="toc">{{TOC}}</div>
-
-<h1 class="front" id="lof">LIST OF FIGURES</h1>
-<div class="toc lof">{{LOF}}</div>
-
-<h1 class="front" id="lot" style="break-before: auto; margin-top: 22pt">LIST OF TABLES</h1>
-<div class="toc lof">{{LOT}}</div>
-
-<h1 class="front" id="abbr" style="break-before: auto; margin-top: 22pt">LIST OF ABBREVIATIONS</h1>
-<table class="abbr">
-<tr><td>BHET</td><td>Bis(2-hydroxyethyl) terephthalate</td><td>MAE</td><td>Mean absolute error</td></tr>
-<tr><td>CV</td><td>Cross-validation</td><td>MLR</td><td>Multiple linear regression</td></tr>
-<tr><td>EG</td><td>Ethylene glycol</td><td>PET</td><td>Poly(ethylene terephthalate)</td></tr>
-<tr><td>GD</td><td>Gradient descent</td><td>RF</td><td>Random forest</td></tr>
-<tr><td>KNN</td><td>K-nearest neighbours</td><td>SHAP</td><td>SHapley Additive exPlanations</td></tr>
-<tr><td>ANN</td><td>Artificial neural network</td><td>SVM / SVR</td><td>Support vector machine / regression</td></tr>
-</table>
+  <h1 class="fmh" style="margin-top:7mm">Table of Contents</h1>
+  <div class="toc">{{TOC}}</div>
+</div>
 
 <!-- ===================== 1 INTRODUCTION ===================== -->
-<h1 id="s1" data-toc="1  Introduction"><span class="chap">CHAPTER 1</span>INTRODUCTION</h1>
+<h1 class="chap first" id="s1" data-toc="1  Introduction">Chapter 1&nbsp;&nbsp;Introduction</h1>
 
 <h2 id="s1-1">1.1 Background</h2>
 <p>Poly(ethylene terephthalate), PET, is the polyester used for drink bottles, food trays and most synthetic fibres. It does not degrade in the environment, and a large share of used PET is still landfilled or burnt. Mechanical recycling lowers the molecular weight in every cycle and cannot handle coloured or mixed waste well. Chemical recycling instead breaks the polymer back into its monomers, which can be purified and polymerized again into PET of virgin quality [1, 2].</p>
@@ -79,7 +77,7 @@
 </ol>
 
 <!-- ===================== 2 CHEMISTRY ===================== -->
-<h1 id="s2" data-toc="2  Process Chemistry"><span class="chap">CHAPTER 2</span>PROCESS CHEMISTRY</h1>
+<h1 class="chap" id="s2" data-toc="2  Process Chemistry">Chapter 2&nbsp;&nbsp;Process Chemistry</h1>
 
 <h2 id="s2-1">2.1 Glycolysis of PET</h2>
 <p>PET is a polyester of terephthalic acid and ethylene glycol ([[f:pet]]). In glycolysis the hydroxyl group of EG attacks the carbonyl carbon of an ester bond in the chain, the bond breaks and a new ester with EG is formed (transesterification). Repeated many times, this cuts the chain into oligomers, dimers and finally the monomer BHET ([[f:bhet]]).</p>
@@ -114,7 +112,7 @@
 <p>Our application case is a 1:1 ZnO-MgO mixed oxide. In the laboratory it was made by co-precipitating ZnCl<sub>2</sub> and Mg(NO<sub>3</sub>)<sub>2</sub> with NaOH at pH 10-11, washing until free of chloride, and calcining at 500 &deg;C, which gives ZnO and MgO crystallites of about 15-35 nm and 25-40 m<sup>2</sup>/g surface area. The expected mechanism is a "push-pull" at the ZnO/MgO interface: Zn<sup>2+</sup> polarizes the ester carbonyl and O<sup>2&minus;</sup> of MgO activates EG. The glycolysis test uses 2.50 g of PET in a 50 mL autoclave at 180 &deg;C, with a target of 88-93 % BHET for clear flakes [5].</p>
 
 <!-- ===================== 3 DATASET ===================== -->
-<h1 id="s3" data-toc="3  Dataset and Data Analysis"><span class="chap">CHAPTER 3</span>DATASET AND DATA ANALYSIS</h1>
+<h1 class="chap" id="s3" data-toc="3  Dataset and Data Analysis">Chapter 3&nbsp;&nbsp;Dataset and Data Analysis</h1>
 
 <h2 id="s3-1">3.1 Collection of the data</h2>
 <p>No ready dataset of glycolysis runs over many catalysts is available, so we built one. Starting from a literature table prepared for the laboratory work (about 20 catalysts), we searched for papers in each catalyst family and preferred papers with condition sweeps, because each such paper gives many rows. Review articles with comparison tables [2, 6] and an open high-throughput dataset from the University of Birmingham [7] were also used. In total 70 sources were listed (60 papers, 9 reviews, 1 dataset).</p>
@@ -166,7 +164,7 @@
 </figure>
 
 <!-- ===================== 4 METHODOLOGY ===================== -->
-<h1 id="s4" data-toc="4  Methodology"><span class="chap">CHAPTER 4</span>METHODOLOGY</h1>
+<h1 class="chap" id="s4" data-toc="4  Methodology">Chapter 4&nbsp;&nbsp;Methodology</h1>
 
 <h2 id="s4-1">4.1 Modelling subset and validation</h2>
 <p>Since our application case is a solid oxide, the models were trained on the <b>metal-based heterogeneous catalysts</b> (oxides, mixed oxides, spinels, LDHs, supported and biomass-derived catalysts containing a metal): <b>268 runs from 32 papers and 86 catalysts</b>, with 49 inputs. 90 runs (33.6 %) are high-yield (&ge; 80 %), and 46 of the 86 catalysts have only one run.</p>
@@ -242,7 +240,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
 </div>
 
 <!-- ===================== 5 RESULTS ===================== -->
-<h1 id="s5" data-toc="5  Results and Discussion"><span class="chap">CHAPTER 5</span>RESULTS AND DISCUSSION</h1>
+<h1 class="chap" id="s5" data-toc="5  Results and Discussion">Chapter 5&nbsp;&nbsp;Results and Discussion</h1>
 
 <h2 id="s5-1">5.1 Linear regression and gradient descent</h2>
 <p>The normal equation was solved in NumPy and matched scikit-learn (largest difference 6 &times; 10<sup>&minus;8</sup>). As X<sup>T</sup>X is singular for our collinear descriptors, the pseudo-inverse was used:</p>
@@ -332,7 +330,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
 <p>The model is therefore a <b>screening tool</b>: it can suggest conditions and give an expected range, but a new catalyst must still be tested in the laboratory.</p>
 
 <!-- ===================== 6 APPLICATION ===================== -->
-<h1 id="s6" data-toc="6  Application to the ZnO-MgO Catalyst"><span class="chap">CHAPTER 6</span>APPLICATION TO THE ZnO-MgO CATALYST</h1>
+<h1 class="chap" id="s6" data-toc="6  Application to the ZnO-MgO Catalyst">Chapter 6&nbsp;&nbsp;Application to the ZnO-MgO Catalyst</h1>
 <p>ZnO-MgO was described in the same way as the training runs: mixed oxide, metals Zn and Mg, calcined at 500 &deg;C, BET area 30 m<sup>2</sup>/g and particle size 25 nm (expected values from the laboratory manual [5]). The conditions were varied over temperature (160-197 &deg;C) and time (30-600 min) at EG:PET = 6 and 4 wt % catalyst. For an uncertainty, 20 XGBoost models were trained on bootstrap samples of whole papers, and the 10th-90th percentile of their predictions is reported as an 80 % band (code in Appendix A.6).</p>
 <div class="tbl keep" id="t-zno">
 <div class="cap">Predicted BHET yield (%) of ZnO-MgO at EG:PET = 6 and 4 wt % catalyst (mean of 20 models)</div>
@@ -351,7 +349,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
 <p>The yield rises with temperature and time and levels off after about 2 h ([[t:zno]], [[f:zheat]], [[f:zcurve]]). At 180 &deg;C the model predicts 69 % after 2 h (band 58-82 %); at 197 &deg;C about 80 % (band 71-89 %). Raising the EG:PET ratio from 6 to 8 also gives about 80 %, while raising the loading from 1 to 10 wt % adds only about 8 points. The laboratory target (88-93 %) is above the predicted band, probably because the model has seen few binary oxides like this one and the surface area was assumed, not measured. We therefore suggest these first experiments: (1) 180 &deg;C, 2 h, EG:PET 6, 4 wt % (prediction 69 %); (2) the same at EG:PET 8 (80 %); (3) 197 &deg;C, 2 h, EG:PET 6 (80 %); and one zinc acetate run at condition (1) as a laboratory reference.</p>
 
 <!-- ===================== 7 CONCLUSIONS ===================== -->
-<h1 id="s7" data-toc="7  Conclusions"><span class="chap">CHAPTER 7</span>CONCLUSIONS</h1>
+<h1 class="chap" id="s7" data-toc="7  Conclusions">Chapter 7&nbsp;&nbsp;Conclusions</h1>
 <h2 id="s7-1">7.1 Conclusions</h2>
 <ol>
 <li>A dataset of 922 PET glycolysis runs from 70 sources was built and checked; 268 runs of metal-based heterogeneous catalysts were used for modelling.</li>
@@ -368,7 +366,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
 {{MEMBERS_CONTRIB}}
 
 <!-- ===================== REFERENCES ===================== -->
-<h1 class="front" id="refs">REFERENCES</h1>
+<h1 class="end" id="refs">References</h1>
 <ol class="refs">
 <li>[1]&nbsp; "Polyethylene Terephthalate (PET) Recycled by Catalytic Glycolysis: A Bridge toward Circular Economy Principles," <i>Materials</i>, vol. 17, 2024, doi:10.3390/ma17122991.</li>
 <li>[2]&nbsp; "Comparison of Catalyst Effectiveness in Different Chemical Depolymerization Methods of Poly(ethylene terephthalate)," <i>Molecules</i>, vol. 28, 2023, doi:10.3390/molecules28176385.</li>
@@ -387,7 +385,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
 <p class="small"><b>Image credits</b> (Wikimedia Commons): PET recycling routes, V. Beghetto, R. Sole, C. Buranello <i>et al.</i>, CC BY 4.0; PET repeat unit, Schippmeister, CC BY-SA 4.0; BHET, public domain; k-fold CV, Gufosowa, CC BY-SA 4.0; KNN, AnAj, CC BY-SA 3.0; random forest, Harry585, CC BY-SA 4.0; logistic curve, public domain; SVM margin, Larhmam, CC BY-SA 4.0; neural network, Glosser.ca, CC BY-SA 3.0.</p>
 
 <!-- ===================== APPENDIX ===================== -->
-<h1 class="front" id="appA">APPENDIX A: PYTHON CODE</h1>
+<h1 class="end" id="appA">Appendix A&nbsp;&nbsp;Essential Python Code</h1>
 <p>The main parts of the code are given below (plotting code left out, some lines shortened). The complete notebooks and the <i>src/</i> module are submitted with the report.</p>
 
 <h2 id="appA-1">A.1 Out-of-fold evaluation with nested tuning</h2>
