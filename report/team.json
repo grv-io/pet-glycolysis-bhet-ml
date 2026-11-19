@@ -7,9 +7,25 @@
   "session": "2026-27",
   "date": "November 2026",
   "members": [
-    {"name": "Ritesh Kumar Singh", "roll": "2024UCH1345", "part": "Construction of the dataset from 70 published papers, cleaning and feature engineering, random forest, SVM/SVR, XGBoost, Keras neural network, kinetic-hybrid model, SHAP analysis, application to the ZnO-MgO catalyst, report writing (Notebooks 01-04)"},
-    {"name": "Member 2 Name", "roll": "20XXUCHXXXX", "part": "Multiple linear regression by the normal equation, gradient descent written from scratch, Ridge and Lasso regularization (Notebook 02, Sections 1-3)"},
-    {"name": "Member 3 Name", "roll": "20XXUCHXXXX", "part": "KNN regression and KNN classifier, Gaussian Naive Bayes classifier (Notebooks 02 and 03)"},
-    {"name": "Member 4 Name", "roll": "20XXUCHXXXX", "part": "Decision tree regression and classification, logistic regression baseline (Notebooks 02 and 03)"}
+    {
+      "name": "Ritesh Kumar Singh",
+      "roll": "2024UCH1345",
+      "part": "Construction of the dataset from 70 published papers, cleaning and feature engineering, random forest, SVM/SVR, XGBoost, Keras neural network, kinetic-hybrid model, SHAP analysis, application to the ZnO-MgO catalyst, report writing (Notebooks 01-04)"
+    },
+    {
+      "name": "Tanishk Soni",
+      "roll": "2024UCH1349",
+      "part": "Multiple linear regression by the normal equation, gradient descent written from scratch, Ridge and Lasso regularization (Notebook 02, Sections 1-3)"
+    },
+    {
+      "name": "Sanap Shubham Somnath",
+      "roll": "2024UCH1354",
+      "part": "KNN regression and KNN classifier, Gaussian Naive Bayes classifier (Notebooks 02 and 03)"
+    },
+    {
+      "name": "Tushar Kaswan",
+      "roll": "2024UCH1359",
+      "part": "Decision tree regression and classification, logistic regression baseline (Notebooks 02 and 03)"
+    }
   ]
 }

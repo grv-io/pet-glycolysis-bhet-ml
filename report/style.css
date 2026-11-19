@@ -90,3 +90,4 @@ table.full { width: 100%; }
 p.small, .small { font-size: 9.5pt; }
 pre.code { font-family: Consolas, "Courier New", monospace; font-size: 7.6pt; line-height: 1.28; margin: 4pt 0 8pt; white-space: pre-wrap; text-align: left; background: none; border: none; padding: 0; }
 pre.code .c { color: #555; }
+table.sig td, table.sig tr:last-child td, .cover table.mem tr:last-child td { border: none !important; }
