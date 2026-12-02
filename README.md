@@ -23,8 +23,8 @@ and predict the **BHET yield**, including for a catalyst the model has never see
 | `src/` | `merge_dataset.py`, `apply_props.py` (build the CSV), `clean.py` (cleaning rules), `features.py` (feature engineering), `common.py` (shared helpers) |
 | `notebooks/` | the four analysis notebooks (sources in `notebooks/_src/`) |
 | `figures/`, `results/` | all figures (fig01-fig34) and result tables written by the notebooks |
-| `report/` | project report and viva-preparation PDFs, with their build files |
-| `docs/` | literature table, ZnO-MgO laboratory manuals, list of papers whose full text we could not access |
+| `report/` | project report PDF and its build files |
+| `docs/` | literature table and the list of papers whose full text we could not access |
 | `scripts/`, `experiments_log/` | earlier exploratory scripts and their outputs |
 
 Full texts and PDFs of the papers are copyrighted and are not stored here; use the DOIs in `data/papers.csv`.

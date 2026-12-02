@@ -12,3 +12,8 @@ Thumbs.db
 _chrome/
 _raw.pdf
 _built.html
+
+# kept local only: viva preparation and the unpublished lab manuals
+report/viva/
+report/PET Glycolysis - Viva Preparation.pdf
+docs/lab_manual_*.txt

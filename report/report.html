@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- ===================== COVER ===================== -->
+<!-- ===================== TITLE PAGE ===================== -->
 <div class="cover"><div class="in">
   <div class="proj">A Project Report on</div>
   <div class="title">{{TITLE}}</div>
@@ -21,66 +21,54 @@
   <div class="date">{{DATE}}</div>
 </div></div>
 
-<!-- ===================== DECLARATION + CERTIFICATE ===================== -->
+<!-- ===================== SELF DECLARATION ===================== -->
 <div class="fm">
-  <h1 class="fmh" id="decl">Declaration</h1>
-  <p>We hereby declare that this report, entitled <i>{{TITLE}}</i>, is submitted by us as part of the course {{COURSE}} at the {{DEPT}}, {{INST}}. The dataset was compiled from published studies, which are credited in the report and listed in the file <i>data/papers.csv</i>, and the work of others has been cited wherever it is used. All results in this report come from the Python code supplied with it, and we have checked them and understand them. This report has not been submitted for any other course or degree.</p>
+  <h1 class="fmh" id="decl">Self Declaration</h1>
+  <p>We, the undersigned members of this group, declare that the project report <i>{{TITLE}}</i> is our own work, done for the course {{COURSE}} at the {{DEPT}}, {{INST}}, in the odd semester of {{SESSION_DASH}}.</p>
+  <p>The dataset used here was put together by us from published papers. Every paper we took numbers from is cited, and the full list of 70 sources is in the file <i>data/papers.csv</i>, which is submitted with the code and is also in our GitHub repository [13]. Wherever we have used someone else's figure, result or idea, we have said so. All the results reported here were produced by our own Python code, which is submitted along with this report, and each of us has gone through them and can explain them.</p>
+  <p>This report has not been submitted, in full or in part, for any other course or degree. The work done by each member is listed below.</p>
+  {{MEMBERS_CONTRIB}}
   {{DECL_SIG}}
   <p>Place: Jaipur &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Date: ____________________</p>
-  <h1 class="fmh" style="margin-top:14mm">Certificate</h1>
-  <p>This is to certify that the project report entitled <i>{{TITLE}}</i>, submitted by the students named on the title page, is a record of work carried out by them for the course {{COURSE}} during the odd semester of the academic year {{SESSION_DASH}}.</p>
-  <div style="height:18mm"></div>
-  <p style="text-align:left">______________________________<br>{{SUBMITTED_TO}}<br>{{DEPT}}<br>{{INST}}</p>
 </div>
 
-<!-- ===================== ACKNOWLEDGEMENT ===================== -->
-<div class="fm">
-  <h1 class="fmh" id="ack">Acknowledgement</h1>
-  <p>We would like to express our sincere thanks to {{SUBMITTED_TO}}, who taught us the course AI-ML in Chemical Engineering. The course showed us how regression, classification and neural networks can be applied to chemical engineering data, and he allowed us to choose a problem of our own for this project.</p>
-<p>We are thankful to Dr. Bikashbindu Das, {{DEPT}}, under whose guidance Ritesh Kumar Singh carried out the laboratory work on the synthesis of a ZnO-MgO catalyst and its use in PET glycolysis. That laboratory work gave us the idea for this project, and the same ZnO-MgO catalyst is used as the application case in Chapter 6.</p>
-<p>We also thank the {{DEPT}}, {{INST}}, for the facilities provided, the central library for access to the journals from which our dataset was built, and the authors of the published studies whose experimental results made this work possible.</p>
-  {{ACK_SIG}}
-</div>
-
-<!-- ===================== ABSTRACT + CONTENTS ===================== -->
+<!-- ===================== ABSTRACT ===================== -->
 <div class="fm">
   <h1 class="fmh" id="abstract">Abstract</h1>
-  <p>Glycolysis converts waste poly(ethylene terephthalate) (PET) with ethylene glycol into the monomer bis(2-hydroxyethyl) terephthalate (BHET), and the catalyst decides how much BHET is obtained. Testing every new catalyst in the laboratory is slow, so in this project we checked whether a machine-learning model trained on published experiments can predict the BHET yield of a catalyst before it is tested.</p>
-<p>We built our own dataset from 70 published sources: 922 reaction runs, each with the catalyst, its properties, the reaction conditions, the BHET yield and its source. After cleaning, 606 runs were usable, and the main models were trained on the 268 runs with solid metal-based catalysts (32 papers, 86 catalysts). Each catalyst was described by its class and by element properties such as electronegativity and ionic radius, so that a new catalyst can also be described by numbers.</p>
-<p>All the models of the course were compared under two validation schemes. With a random split the random forest reached R&sup2; = 0.451 (MAE 15.6 % points), but when whole catalysts were held out it fell to R&sup2; = 0.194 (MAE 19.1 % points). For classifying runs as high-yield (BHET &ge; 80 %), the RBF support vector machine was best (F1 = 0.617, ROC-AUC = 0.764). Keras neural networks overfitted the small dataset. When the laboratory of a new catalyst was already present in the data, a per-laboratory offset raised R&sup2; to 0.482. For the ZnO-MgO catalyst the model predicts 69 % BHET at 180 &deg;C and 2 h (80 % band 58-82 %) and about 80 % at 197 &deg;C. The EG:PET ratio, reaction time, catalyst loading and temperature were the most important inputs.</p>
-<p><b>Keywords:</b> PET glycolysis, BHET, heterogeneous catalyst, ZnO-MgO, random forest, support vector machine, neural network, cross-validation.</p>
-  <h1 class="fmh" style="margin-top:7mm">Table of Contents</h1>
-  <div class="toc">{{TOC}}</div>
+  <p>Glycolysis breaks waste PET down with ethylene glycol into its monomer, bis(2-hydroxyethyl) terephthalate (BHET), and how much BHET you get depends heavily on the catalyst. Trying out every new catalyst in the lab takes time, so we wanted to see whether a machine-learning model trained on experiments that others have already published could give a reasonable estimate of the BHET yield before a catalyst is even tested.</p>
+  <p>There was no ready-made dataset for this, so we built one from 70 published sources. It has 922 reaction runs, and each row records the catalyst, whatever properties of it were reported, the reaction conditions, the BHET yield and where the numbers came from. After cleaning we were left with 606 usable runs. For the main models we kept only the 268 runs that used solid, metal-based catalysts (32 papers, 86 catalysts), since our own catalyst belongs to that group. A catalyst name means nothing to a model, so each catalyst was described by its class and by properties of its metals such as electronegativity and ionic radius. This way a catalyst the model has never seen can still be turned into numbers.</p>
+  <p>We tried all the models covered in the course and checked them in two ways. With a random split, the random forest did best, with R&sup2; = 0.451 (MAE 15.6 % points). But when entire catalysts were kept out of training, the same model dropped to R&sup2; = 0.194 (MAE 19.1 % points), which is the more honest number for a new catalyst. For sorting runs into high-yield (BHET &ge; 80 %) or not, the RBF support vector machine worked best (F1 = 0.617, ROC-AUC = 0.764). The Keras neural networks overfitted, which is not surprising with this little data. If the laboratory that made a new catalyst was already in the data, adding a per-laboratory offset lifted R&sup2; to 0.482. For the ZnO-MgO catalyst made in our department, the model predicts 69 % BHET at 180 &deg;C after 2 h (80 % band 58-82 %) and about 80 % at 197 &deg;C. The inputs that mattered most were the EG:PET ratio, reaction time, catalyst loading and temperature.</p>
+  <p><b>Keywords:</b> PET glycolysis, BHET, heterogeneous catalyst, ZnO-MgO, random forest, support vector machine, neural network, cross-validation.</p>
 </div>
 
-<!-- ===================== 1 INTRODUCTION ===================== -->
-<h1 class="chap first" id="s1" data-toc="1  Introduction">Chapter 1&nbsp;&nbsp;Introduction</h1>
+<!-- ===================== 1 PROBLEM STATEMENT ===================== -->
+<h1 class="chap first" id="s1" data-toc="1  Problem Statement">Chapter 1&nbsp;&nbsp;Problem Statement</h1>
+<p>Many catalysts have been reported for PET glycolysis, but each paper tests its catalyst under its own conditions. Because of that, the yields from different papers can't simply be compared. A catalyst run at 197 &deg;C for 3 h with a big excess of ethylene glycol will look better on paper than one run at 180 &deg;C for 1 h, even if it is actually the weaker catalyst.</p>
+<p>This becomes a practical problem the moment a new catalyst is made. In our department a ZnO-MgO mixed oxide was prepared for PET glycolysis, and before running it there was no quick way to say what yield to expect, or which temperature, time and EG ratio to start with. At the same time, the literature already holds several hundred glycolysis runs. If they are gathered into one table, a model could learn how the yield depends on the conditions and on the catalyst, and then be asked about a catalyst it has never seen.</p>
+<p>So the problem we took up was:</p>
+<p style="margin-left:8mm; margin-right:8mm"><i>Using reaction data collected from published papers, build and test machine-learning models that predict the BHET yield of PET glycolysis from the catalyst and the reaction conditions, find out how far such predictions can be trusted for a catalyst that is not in the data, and use the best model to estimate the yield of our ZnO-MgO catalyst.</i></p>
+<p>To get there we set ourselves five objectives:</p>
+<ol>
+<li>Build a clean dataset of PET glycolysis runs from published papers, keeping the source of every number.</li>
+<li>Describe each catalyst with numbers that can also be worked out for a new catalyst.</li>
+<li>Predict the BHET yield (regression) and label runs as high-yield or not (classification), using the models taught in the course.</li>
+<li>Check how well these models do on a catalyst they have never seen during training.</li>
+<li>Apply the final model to the ZnO-MgO catalyst and give a predicted yield together with an uncertainty band.</li>
+</ol>
 
-<h2 id="s1-1">1.1 Background</h2>
-<p>Poly(ethylene terephthalate), PET, is the polyester used for drink bottles, food trays and most synthetic fibres. It does not degrade in the environment, and a large share of used PET is still landfilled or burnt. Mechanical recycling lowers the molecular weight in every cycle and cannot handle coloured or mixed waste well. Chemical recycling instead breaks the polymer back into its monomers, which can be purified and polymerized again into PET of virgin quality [1, 2].</p>
-<p>The four chemical routes are hydrolysis, methanolysis, aminolysis and glycolysis ([[f:routes]]). <b>Glycolysis</b> is the one closest to industrial use: PET is heated with an excess of ethylene glycol (EG) at about 180-200 &deg;C and atmospheric pressure, and the main product, BHET, can be fed directly back to a PET plant [2, 3]. Without a catalyst the reaction is very slow. Many catalysts have been reported: zinc acetate, metal oxides and mixed oxides, spinel ferrites, layered double hydroxides, supported catalysts, biomass-derived catalysts, ionic liquids, deep eutectic solvents and organic bases [2-4].</p>
+<!-- ===================== 2 INTRODUCTION ===================== -->
+<h1 class="chap" id="s2" data-toc="2  Introduction">Chapter 2&nbsp;&nbsp;Introduction</h1>
+
+<h2 id="s2-1">2.1 PET waste and chemical recycling</h2>
+<p>Poly(ethylene terephthalate), or PET, is the polyester in drink bottles, food trays and most synthetic fibres. It does not break down in the environment, and a large part of used PET still ends up in landfills or gets burnt. Mechanical recycling helps, but the polymer chains get shorter with every cycle, and coloured or mixed waste is hard to handle. Chemical recycling takes a different approach: it breaks the polymer back into monomers, which can be purified and turned into PET as good as new [1, 2].</p>
+<p>There are four main chemical routes: hydrolysis, methanolysis, aminolysis and glycolysis ([[f:routes]]). Of these, <b>glycolysis</b> is the closest to industrial use. PET is heated with excess ethylene glycol (EG) at around 180-200 &deg;C at normal pressure, and the main product, BHET, can go straight back into a PET plant [2, 3]. On its own the reaction is very slow, so a catalyst is needed. People have tried a wide range of them: zinc acetate, metal oxides and mixed oxides, spinel ferrites, layered double hydroxides, supported metals, catalysts made from biomass, ionic liquids, deep eutectic solvents and organic bases [2-4].</p>
 <figure id="f-routes" class="w75">
 <img src="images/pet_recycling_routes.png" alt="">
 <figcaption>Chemical recycling routes of PET and their products <span class="src">(Source: V. Beghetto et al., via Wikimedia Commons, CC BY 4.0)</span></figcaption>
 </figure>
 
-<h2 id="s1-2">1.2 Problem statement</h2>
-<p>Every paper reports its catalyst under its own conditions, so the yields cannot be compared directly: a catalyst tested at 197 &deg;C for 3 h with a large excess of EG will look better than one tested at 180 &deg;C for 1 h, even if it is not. When a new catalyst such as our ZnO-MgO mixed oxide is made in the laboratory, there is no quick way to know what yield to expect or which conditions to try first. The literature now has several hundred reported glycolysis runs. If these are collected in one table, a machine-learning model can learn how the yield depends on the conditions and on the catalyst, and can then be asked about a catalyst it has not seen.</p>
-
-<h2 id="s1-3">1.3 Objectives</h2>
-<ol>
-<li>To build a clean dataset of PET glycolysis runs from published papers, with the source of every value.</li>
-<li>To describe each catalyst by numbers that also exist for a new catalyst.</li>
-<li>To predict the BHET yield (regression) and classify runs as high-yield or not, using the models taught in the course.</li>
-<li>To check how well the models work for a catalyst they have never seen.</li>
-<li>To apply the final model to the ZnO-MgO catalyst and give a predicted yield with an uncertainty band.</li>
-</ol>
-
-<!-- ===================== 2 CHEMISTRY ===================== -->
-<h1 class="chap" id="s2" data-toc="2  Process Chemistry">Chapter 2&nbsp;&nbsp;Process Chemistry</h1>
-
-<h2 id="s2-1">2.1 Glycolysis of PET</h2>
-<p>PET is a polyester of terephthalic acid and ethylene glycol ([[f:pet]]). In glycolysis the hydroxyl group of EG attacks the carbonyl carbon of an ester bond in the chain, the bond breaks and a new ester with EG is formed (transesterification). Repeated many times, this cuts the chain into oligomers, dimers and finally the monomer BHET ([[f:bhet]]).</p>
+<h2 id="s2-2">2.2 Chemistry of glycolysis</h2>
+<p>PET is a polyester made from terephthalic acid and ethylene glycol ([[f:pet]]). During glycolysis, the OH group of EG attacks the carbonyl carbon of an ester link in the chain. That link breaks and a new ester with EG forms, which is a transesterification. Repeat this enough times and the chain is cut down into oligomers, then dimers, and finally the monomer BHET ([[f:bhet]]).</p>
 <div class="fig-row">
 <figure id="f-pet" class="s">
 <img src="images/pet_structure.png" alt="">
@@ -92,9 +80,9 @@
 </figure>
 </div>
 <div class="eq">&ndash;[OC&ndash;C<sub>6</sub>H<sub>4</sub>&ndash;CO&ndash;O&ndash;CH<sub>2</sub>CH<sub>2</sub>&ndash;O]<sub>n</sub>&ndash; + n HO&ndash;CH<sub>2</sub>CH<sub>2</sub>&ndash;OH &#8652; n BHET <span class="n">(2.1)</span></div>
-<p>Three points matter for the data. The reaction is <b>reversible</b>, so the yield levels off below 100 %. It starts as a <b>solid-liquid</b> process, and PET dissolves only above about 180 &deg;C, which is why almost all reported runs are between 180 and 200 &deg;C. An <b>excess of EG</b> shifts the equilibrium towards BHET. The yield is reported as</p>
+<p>A few things about this reaction show up directly in the data. It is <b>reversible</b>, so the yield flattens out below 100 %. It starts off as a <b>solid-liquid</b> reaction, and PET only dissolves above roughly 180 &deg;C, which is why nearly every reported run sits between 180 and 200 &deg;C. And an <b>excess of EG</b> pushes the equilibrium towards BHET. The yield is reported as</p>
 <div class="eq">Yield<sub>BHET</sub> (%) = (moles of BHET obtained / moles of PET repeat units charged) &times; 100 <span class="n">(2.2)</span></div>
-<p>For example, 2.50 g of PET can give at most 2.50 &times; 254.2 / 192.2 = 3.31 g of BHET. Some papers report the isolated BHET and others the amount measured by HPLC, which is one reason for scatter between laboratories. Basic data of the compounds are given in [[t:props]].</p>
+<p>As an example, 2.50 g of PET can give at most 2.50 &times; 254.2 / 192.2 = 3.31 g of BHET. Some papers report the BHET they actually isolated, while others report what HPLC measured, and this alone causes some of the scatter between labs. [[t:props]] lists basic data for the compounds involved.</p>
 <div class="tbl keep" id="t-props">
 <div class="cap">Basic data of the compounds involved</div>
 <table>
@@ -107,24 +95,84 @@
 </table>
 </div>
 
-<h2 id="s2-2">2.2 Role of the catalyst and the ZnO-MgO case</h2>
-<p>Most catalysts act in two ways. A <b>Lewis acid</b> site, usually a metal cation such as Zn<sup>2+</sup>, coordinates to the carbonyl oxygen of the ester and makes the carbonyl carbon more positive. A <b>basic</b> site, such as a lattice O<sup>2&minus;</sup>, takes the proton from the hydroxyl of EG and makes it a stronger nucleophile. This is why zinc compounds are very active, and why mixed oxides that combine an acidic and a basic metal are interesting. Surface area, particle size and calcination temperature change how many sites are exposed [3, 4].</p>
-<p>Our application case is a 1:1 ZnO-MgO mixed oxide. In the laboratory it was made by co-precipitating ZnCl<sub>2</sub> and Mg(NO<sub>3</sub>)<sub>2</sub> with NaOH at pH 10-11, washing until free of chloride, and calcining at 500 &deg;C, which gives ZnO and MgO crystallites of about 15-35 nm and 25-40 m<sup>2</sup>/g surface area. The expected mechanism is a "push-pull" at the ZnO/MgO interface: Zn<sup>2+</sup> polarizes the ester carbonyl and O<sup>2&minus;</sup> of MgO activates EG. The glycolysis test uses 2.50 g of PET in a 50 mL autoclave at 180 &deg;C, with a target of 88-93 % BHET for clear flakes [5].</p>
+<h2 id="s2-3">2.3 Role of the catalyst, and our ZnO-MgO catalyst</h2>
+<p>Most of these catalysts work in two ways at once. A <b>Lewis acid</b> site, usually a metal ion like Zn<sup>2+</sup>, binds to the carbonyl oxygen of the ester and makes the carbonyl carbon more positive. A <b>basic</b> site, such as a lattice O<sup>2&minus;</sup>, pulls the proton off the OH of EG and makes it a better nucleophile. This explains why zinc compounds are so active, and why mixed oxides that pair an acidic metal with a basic one are worth looking at. Surface area, particle size and calcination temperature all change how many of these sites are actually exposed [3, 4].</p>
+<p>The catalyst we apply our model to is a 1:1 ZnO-MgO mixed oxide. Ritesh Kumar Singh prepared it in the laboratory under the guidance of Dr. Bikashbindu Das, {{DEPT}}, and that lab work is what gave us the idea for this project. The oxide was made by co-precipitating ZnCl<sub>2</sub> and Mg(NO<sub>3</sub>)<sub>2</sub> with NaOH at pH 10-11, washing until no chloride was left, and calcining at 500 &deg;C. This is expected to give ZnO and MgO crystallites of about 15-35 nm with 25-40 m<sup>2</sup>/g of surface area. The idea is a "push-pull" effect at the ZnO/MgO interface, where Zn<sup>2+</sup> polarises the ester carbonyl and the O<sup>2&minus;</sup> of MgO activates the EG. The glycolysis test uses 2.50 g of PET in a 50 mL autoclave at 180 &deg;C, and the lab target is 88-93 % BHET for clear flakes [5].</p>
 
-<!-- ===================== 3 DATASET ===================== -->
-<h1 class="chap" id="s3" data-toc="3  Dataset and Data Analysis">Chapter 3&nbsp;&nbsp;Dataset and Data Analysis</h1>
+<h2 id="s2-4">2.4 Why machine learning</h2>
+<p>The yield depends on many things at once: temperature, time, EG ratio, catalyst amount, and the catalyst itself, and these effects are not simply additive. Working that out by hand from 70 papers is not realistic. A model trained on the collected runs can learn these effects from the data. The catch is that the data are small and messy, so a large part of this project was about checking honestly how far the predictions can be trusted, rather than just reporting the best score we could get.</p>
 
-<h2 id="s3-1">3.1 Collection of the data</h2>
-<p>No ready dataset of glycolysis runs over many catalysts is available, so we built one. Starting from a literature table prepared for the laboratory work (about 20 catalysts), we searched for papers in each catalyst family and preferred papers with condition sweeps, because each such paper gives many rows. Review articles with comparison tables [2, 6] and an open high-throughput dataset from the University of Birmingham [7] were also used. In total 70 sources were listed (60 papers, 9 reviews, 1 dataset).</p>
-<p>Each row is one experiment: catalyst (name, class, metals, support, calcination temperature, BET area, particle size, acid/base sites), conditions (EG:PET ratio, catalyst loading, temperature, time, heating mode), result (BHET yield) and source (DOI and the table or figure). Values were never guessed: if a paper did not give a quantity, the cell was left empty. Every value was checked a second time against the paper; this confirmed 563 rows, corrected 282, added 34 and could not check 43. The final file has 922 rows.</p>
+<!-- ===================== 3 METHODOLOGY ===================== -->
+<h1 class="chap" id="s3" data-toc="3  Methodology Adopted in Brief">Chapter 3&nbsp;&nbsp;Methodology Adopted in Brief</h1>
+<p>The work was done in five steps: collecting the data, cleaning it, turning catalysts and conditions into inputs, training the models with proper validation, and finally applying the best model to ZnO-MgO. Each step is described briefly below; the code is in Chapter 4.</p>
+
+<h2 id="s3-1">3.1 Building the dataset</h2>
+<p>We couldn't find any existing dataset of glycolysis runs that covers many catalysts, so we made our own. The starting point was a literature table of about 20 catalysts prepared for the lab work. From there we searched each catalyst family for more papers, and we preferred papers that vary the conditions, because one such paper can give many rows. We also used review articles with comparison tables [2, 6] and an open high-throughput dataset from the University of Birmingham [7]. Altogether we used 70 sources: 60 papers, 9 reviews and 1 dataset.</p>
+<p>Each row is one experiment and records the catalyst (name, class, metals, support, calcination temperature, BET area, particle size, acid and base sites), the conditions (EG:PET ratio, catalyst loading, temperature, time, heating mode), the result (BHET yield) and the source (DOI plus the table or figure it came from). We did not guess any values. If a paper didn't report something, we left the cell empty. Every value was then checked a second time against the paper: 563 rows were confirmed, 282 corrected and 34 added, while 43 could not be checked. The final file has 922 rows.</p>
 
 <h2 id="s3-2">3.2 Cleaning</h2>
-<p>The cleaning steps are listed in [[t:clean]]. Runs without a reaction time, catalyst reuse runs (cycle 2, 3, ...) and exact duplicates were removed, and rows without a yield or temperature cannot be used for training. This left <b>606 usable runs</b> from 49 papers.</p>
+<p>[[t:clean]] shows the cleaning step by step. We removed runs with no reaction time, catalyst reuse runs (cycle 2, 3 and so on) and exact duplicates. Rows that have no yield or no temperature can't be used for training either. That left <b>606 usable runs</b> from 49 papers.</p>
 <div class="tbl keep" id="t-clean">
 <div class="cap">Cleaning of the dataset, step by step</div>
 {{CSV:cleaning}}
 </div>
-<p>The cleaning function (<i>src/clean.py</i>) counts the rows removed by each rule:</p>
+
+<h2 id="s3-3">3.3 Inputs to the models</h2>
+<p>There are two kinds of inputs. The first is the <b>reaction conditions</b>: temperature, log<sub>10</sub> of the time, EG:PET mass ratio, catalyst loading, whether microwave heating was used, PET particle size and whether the PET was coloured. The second is the <b>catalyst description</b>. Since a model can't do anything with a name like "ZnO-MgO", we described each catalyst by its class (one-hot), whether it is homogeneous or supported, and the metals it contains, using element properties from the pymatgen library [8]: electronegativity, ionic radius, period, group, oxidation state and atomic mass, each taken as the mean, maximum and minimum over the metals. BET area, particle size and calcination temperature were added where the paper gave them. Missing values were filled with the median of the training data, and a 0/1 flag was added to mark that the value had been missing.</p>
+
+<h2 id="s3-4">3.4 Modelling subset and validation</h2>
+<p>Our application case is a solid oxide, so the models were trained on <b>metal-based heterogeneous catalysts</b> only (oxides, mixed oxides, spinels, LDHs, supported and biomass-derived catalysts that contain a metal). This gives <b>268 runs from 32 papers and 86 catalysts</b>, with 49 inputs (58 columns once the missing-value flags are added). Of these runs, 90 (33.6 %) are high-yield (&ge; 80 %), and 46 of the 86 catalysts appear in only one run. Some papers contribute many more rows than others, so each row was given a weight of 1/&radic;(rows from its paper) during training.</p>
+<p>For validation we used k-fold cross-validation, where the data are split into k parts and each part takes a turn as the test set ([[f:kfold]]). The problem with a plain random 5-fold split is that runs of the same catalyst end up in both training and test. In our data, 79 % of the test runs then have their own catalyst sitting in the training set ([[f:cv]]), so the model is mostly just filling in between known points. To really test a <b>new</b> catalyst, we also used <b>GroupKFold</b> with the catalyst as the group, which we call the <i>unseen-catalyst</i> split. Hyperparameters were always tuned inside the training folds only (nested cross-validation), so the test folds never influenced the tuning.</p>
+<div class="fig-row">
+<figure id="f-kfold">
+<img src="images/kfold_cv.png" alt="">
+<figcaption>Principle of k-fold cross-validation <span class="src">(Source: Wikimedia Commons)</span></figcaption>
+</figure>
+<figure id="f-cv">
+<img src="../figures/fig08_subset_and_cv_schemes.png" alt="">
+<figcaption>Runs per catalyst, and share of test runs whose catalyst is also in training for each split</figcaption>
+</figure>
+</div>
+
+<h2 id="s3-5">3.5 Models used</h2>
+<p><b>Regression (predicting the yield).</b> We started with <b>multiple linear regression</b>, solving for the coefficients with the normal equation <b>&beta;</b> = (<b>X</b><sup>T</sup><b>X</b>)<sup>&minus;1</sup><b>X</b><sup>T</sup><b>y</b>, and then reached the same answer with <b>gradient descent</b> written from scratch:</p>
+<div class="eq">&beta; &larr; &beta; &minus; &alpha; &nabla;J, &nbsp;&nbsp; &nabla;J = (1/n) <b>X</b><sup>T</sup>(<b>X</b>&beta; &minus; <b>y</b>) <span class="n">(3.1)</span></div>
+<p>Gradient descent only converges if the learning rate &alpha; is below 2/&lambda;<sub>max</sub>, where &lambda;<sub>max</sub> is the largest eigenvalue of the Hessian. <b>Ridge</b> and <b>Lasso</b> add a penalty (&alpha;&Sigma;&beta;<sub>j</sub><sup>2</sup> or &alpha;&Sigma;|&beta;<sub>j</sub>|) to keep the coefficients in check, and Lasso can push weak ones all the way to zero. We then tried <b>KNN</b> (average of the k nearest runs), a <b>decision tree</b>, a <b>random forest</b> (many trees on bootstrap samples, averaged, [[f:rf]]), <b>SVR</b> with an RBF kernel and <b>XGBoost</b>. Models were scored by R&sup2; = 1 &minus; &Sigma;(y &minus; &#375;)<sup>2</sup>/&Sigma;(y &minus; &#563;)<sup>2</sup> and by the mean absolute error (MAE) in yield percentage points.</p>
+<p><b>Classification (high-yield or not).</b> A run counts as <b>high-yield</b> if its BHET yield is 80 % or more. We used logistic regression, KNN, Gaussian Naive Bayes, an SVM with RBF kernel, a decision tree and a random forest. Only one run in three is high-yield, so class weights were balanced. Scores were accuracy, precision, recall, F1 and the area under the ROC curve (AUC).</p>
+<p><b>Neural networks and interpretation.</b> Two feed-forward networks ([[f:ann]]) were built in TensorFlow/Keras [9]: Network A with no regularisation, and Network B with L2 weight decay, dropout and early stopping. We also tried a <b>kinetic-hybrid</b> network that keeps the physical form Y = Y<sub>max</sub>[1 &minus; exp(&minus;kt)] with an Arrhenius rate constant and only learns the catalyst-specific parameters. To see which inputs drive the predictions we used SHAP values [10]. The libraries used are listed in [[t:soft]].</p>
+<div class="fig-row">
+<figure id="f-rf">
+<img src="images/random_forest.png" alt="">
+<figcaption>Random forest: trees on bootstrap samples, aggregated <span class="src">(Source: Wikimedia Commons)</span></figcaption>
+</figure>
+<figure id="f-ann" class="s">
+<img src="images/neural_network.png" alt="">
+<figcaption>Feed-forward neural network with one hidden layer <span class="src">(Source: Wikimedia Commons)</span></figcaption>
+</figure>
+</div>
+<div class="tbl keep" id="t-soft">
+<div class="cap">Software used</div>
+<table>
+<thead><tr><th class="l">Library</th><th>Version</th><th class="l">Used for</th></tr></thead>
+<tr><td class="l">Python</td><td>3.13</td><td class="l">everything</td></tr>
+<tr><td class="l">pandas / NumPy</td><td>3.1 / 2.5</td><td class="l">data handling, normal equation, gradient descent</td></tr>
+<tr><td class="l">scikit-learn [11]</td><td>1.9</td><td class="l">regression and classification models, cross-validation</td></tr>
+<tr><td class="l">XGBoost [12]</td><td>3.4</td><td class="l">gradient-boosted trees, ZnO-MgO prediction</td></tr>
+<tr><td class="l">TensorFlow / Keras</td><td>2.21 / 3.15</td><td class="l">neural networks</td></tr>
+<tr><td class="l">PyTorch</td><td>2.15</td><td class="l">kinetic-hybrid model</td></tr>
+<tr><td class="l">SHAP / pymatgen</td><td>0.54 / 2026.10</td><td class="l">input importance / element properties</td></tr>
+</table>
+</div>
+
+<h2 id="s3-6">3.6 Prediction for ZnO-MgO</h2>
+<p>Finally, ZnO-MgO was described in exactly the same way as the training catalysts, and the conditions were varied over a grid of temperature and time. To get an uncertainty band, 20 XGBoost models were each trained on a bootstrap sample of whole papers, and the spread of their predictions was used as the band.</p>
+
+<!-- ===================== 4 PYTHON CODE ===================== -->
+<h1 class="chap" id="s4" data-toc="4  Python Code">Chapter 4&nbsp;&nbsp;Python Code</h1>
+<p>This chapter has the main parts of our code. We have left out the plotting code and shortened a few lines to fit the page. The complete notebooks (01 to 04), the <i>src/</i> module and the full dataset are submitted along with this report, and are also available in our GitHub repository: <a href="https://github.com/grv-io/pet-glycolysis-bhet-ml">https://github.com/grv-io/pet-glycolysis-bhet-ml</a> [13].</p>
+
+<h2 id="s4-1">4.1 Cleaning the dataset</h2>
+<p>The cleaning function (<i>src/clean.py</i>) keeps a count of how many rows each rule removes, which is where [[t:clean]] comes from.</p>
 <pre class="code">def clean(df, verbose=True):
     d = df.copy()
     log = []
@@ -142,43 +190,7 @@
     d = drop(d.duplicated(subset=key, keep="first"), "exact duplicates")
     return d</pre>
 
-<h2 id="s3-3">3.3 Input features</h2>
-<p>The inputs are of two kinds. <b>Conditions</b>: temperature, log<sub>10</sub> of the time, EG:PET mass ratio, catalyst loading, microwave heating, PET particle size and coloured PET. <b>Catalyst descriptors</b>: a catalyst name means nothing to a model, so each catalyst is described by its class (one-hot), whether it is homogeneous or supported, and the metals it contains through element properties from the pymatgen library [8] (electronegativity, ionic radius, period, group, oxidation state and atomic mass, each as mean, maximum and minimum over the metals), plus BET area, particle size and calcination temperature where reported. In this way a new catalyst such as ZnO-MgO also gets a meaningful input vector. Missing values are filled with the median of the training folds, and a 0/1 "missing" indicator is added.</p>
-
-<h2 id="s3-4">3.4 Exploratory data analysis</h2>
-<p>The BHET yield is spread widely ([[f:yield]]), with a peak at 75-85 % from the optimum runs that papers like to report and many low values from sweeps and weak catalysts. Missing values are the main weakness of the data ([[f:missing]]): the conditions are almost always reported, but in the modelling subset the BET area is missing in 62 % of the runs and the acid and base site densities in about 93 %.</p>
-<div class="fig-row">
-<figure id="f-yield">
-<img src="../figures/fig03_yield_distribution.png" alt="">
-<figcaption>Distribution of the BHET yield with the 80 % line used for classification</figcaption>
-</figure>
-<figure id="f-missing">
-<img src="../figures/fig05_missing_values.png" alt="">
-<figcaption>Fraction of missing values per input</figcaption>
-</figure>
-</div>
-<p>[[f:cond]] plots the yield against the four main conditions. About 85 % of the runs lie between 180 and 200 &deg;C, and the scatter at any fixed condition is very large: the conditions alone cannot explain the yield, the catalyst and the laboratory matter as much. The Spearman correlation of every single variable with the yield is weak (|&rho;| &le; 0.29), which was the first hint that non-linear models would be needed. The rows are also unevenly spread over papers, so every row was given a weight of 1/&radic;(rows of its paper) during training.</p>
-<figure id="f-cond" class="w70">
-<img src="../figures/fig04_yield_vs_conditions.png" alt="">
-<figcaption>BHET yield against temperature, reaction time, EG:PET ratio and catalyst loading</figcaption>
-</figure>
-
-<!-- ===================== 4 METHODOLOGY ===================== -->
-<h1 class="chap" id="s4" data-toc="4  Methodology">Chapter 4&nbsp;&nbsp;Methodology</h1>
-
-<h2 id="s4-1">4.1 Modelling subset and validation</h2>
-<p>Since our application case is a solid oxide, the models were trained on the <b>metal-based heterogeneous catalysts</b> (oxides, mixed oxides, spinels, LDHs, supported and biomass-derived catalysts containing a metal): <b>268 runs from 32 papers and 86 catalysts</b>, with 49 inputs. 90 runs (33.6 %) are high-yield (&ge; 80 %), and 46 of the 86 catalysts have only one run.</p>
-<p>In k-fold cross-validation the data are split into k parts and each part is used once as the test set ([[f:kfold]]). A random 5-fold split puts runs of the same catalyst in both training and test folds: 79 % of the test runs then have their own catalyst in training ([[f:cv]]), so the model only interpolates. To test a <b>new</b> catalyst we also used <b>GroupKFold</b> with the catalyst as the group (the <i>unseen-catalyst</i> split). Hyperparameters were always tuned inside the training folds only (nested cross-validation).</p>
-<div class="fig-row">
-<figure id="f-kfold">
-<img src="images/kfold_cv.png" alt="">
-<figcaption>Principle of k-fold cross-validation <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-<figure id="f-cv">
-<img src="../figures/fig08_subset_and_cv_schemes.png" alt="">
-<figcaption>Runs per catalyst, and share of test runs whose catalyst is also in training for each split</figcaption>
-</figure>
-</div>
+<h2 id="s4-2">4.2 Validation splits and sample weights</h2>
 <pre class="code">def splits(meta, kind):
     if kind == "random":            # same catalyst can be in train and test
         return list(KFold(5, shuffle=True, random_state=SEED).split(meta))
@@ -189,206 +201,7 @@ def paper_weights(meta):            # 1/sqrt(number of rows of the paper)
     n = meta.groupby("paper_id")["paper_id"].transform("count").to_numpy()
     return 1.0 / np.sqrt(n)</pre>
 
-<h2 id="s4-2">4.2 Regression models</h2>
-<p><b>Multiple linear regression (MLR)</b> models the yield as &#375; = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>1</sub> + ... + &beta;<sub>p</sub>x<sub>p</sub>, with the coefficients from the normal equation <b>&beta;</b> = (<b>X</b><sup>T</sup><b>X</b>)<sup>&minus;1</sup><b>X</b><sup>T</sup><b>y</b>. <b>Gradient descent</b> reaches the same minimum step by step:</p>
-<div class="eq">&beta; &larr; &beta; &minus; &alpha; &nabla;J, &nbsp;&nbsp; &nabla;J = (1/n) <b>X</b><sup>T</sup>(<b>X</b>&beta; &minus; <b>y</b>) <span class="n">(4.1)</span></div>
-<p>and converges only if &alpha; &lt; 2/&lambda;<sub>max</sub> (largest eigenvalue of the Hessian). <b>Ridge</b> and <b>Lasso</b> add a penalty &alpha;&Sigma;&beta;<sub>j</sub><sup>2</sup> or &alpha;&Sigma;|&beta;<sub>j</sub>| to control overfitting; Lasso sets weak coefficients exactly to zero. <b>KNN</b> predicts the mean yield of the k nearest training runs ([[f:knn]]). A <b>decision tree</b> splits the data on one input at a time to reduce the squared error, and a <b>random forest</b> averages many trees grown on bootstrap samples ([[f:rf]]). <b>SVR</b> with an RBF kernel fits a smooth non-linear function, and <b>XGBoost</b> adds trees one after another on the residuals. The scores are R&sup2; = 1 &minus; &Sigma;(y &minus; &#375;)<sup>2</sup>/&Sigma;(y &minus; &#563;)<sup>2</sup> and the mean absolute error (MAE) in yield percentage points.</p>
-<div class="fig-row">
-<figure id="f-knn" class="s">
-<img src="images/knn.png" alt="">
-<figcaption>KNN with k = 3 (solid) and k = 5 (dashed) <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-<figure id="f-rf">
-<img src="images/random_forest.png" alt="">
-<figcaption>Random forest: trees on bootstrap samples, aggregated <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-</div>
-
-<h2 id="s4-3">4.3 Classification models</h2>
-<p>A run is labelled <b>high-yield</b> if its BHET yield is at least 80 %. <b>Logistic regression</b> gives p = 1/(1 + e<sup>&minus;z</sup>) with z = &beta;<sub>0</sub> + <b>&beta;</b><sup>T</sup><b>x</b> ([[f:sigmoid]]). <b>KNN</b> takes a majority vote of the k nearest runs, <b>Gaussian Naive Bayes</b> applies Bayes' rule assuming independent normal inputs, the <b>SVM</b> finds the boundary with the largest margin ([[f:svm]]), and the <b>decision tree</b> and <b>random forest</b> split on the Gini impurity. Class weights were balanced because only one run in three is high-yield. The scores are accuracy, precision, recall, F1 and the area under the ROC curve (AUC).</p>
-<div class="fig-row">
-<figure id="f-sigmoid">
-<img src="images/logistic_curve.png" alt="">
-<figcaption>The logistic (sigmoid) function <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-<figure id="f-svm" class="s">
-<img src="images/svm_margin.png" alt="">
-<figcaption>Maximum-margin boundary of an SVM <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-</div>
-
-<h2 id="s4-4">4.4 Neural networks and SHAP</h2>
-<p>A feed-forward network ([[f:ann]]) passes the inputs through hidden layers h = ReLU(<b>W</b>x + b) to one output. Built in TensorFlow/Keras [9], Network A had no regularization and Network B used L2 weight decay, dropout and early stopping. We also tried a <b>kinetic-hybrid</b> network that keeps the physical form Y = Y<sub>max</sub>[1 &minus; exp(&minus;kt)] with an Arrhenius rate constant and learns only the catalyst parameters. SHAP values [10] were used to see how much each input contributes to the predictions. All work was done in Python with pandas, NumPy, scikit-learn [11], XGBoost [12], TensorFlow/Keras, PyTorch, SHAP and pymatgen ([[t:soft]]).</p>
-<div class="fig-row">
-<figure id="f-ann" class="s">
-<img src="images/neural_network.png" alt="">
-<figcaption>Feed-forward neural network with one hidden layer <span class="src">(Source: Wikimedia Commons)</span></figcaption>
-</figure>
-<div class="tbl keep side" id="t-soft">
-<div class="cap">Software used</div>
-<table>
-<thead><tr><th class="l">Library</th><th>Version</th></tr></thead>
-<tr><td class="l">Python</td><td>3.13</td></tr>
-<tr><td class="l">pandas / NumPy</td><td>3.1 / 2.5</td></tr>
-<tr><td class="l">scikit-learn</td><td>1.9</td></tr>
-<tr><td class="l">XGBoost</td><td>3.4</td></tr>
-<tr><td class="l">TensorFlow / Keras</td><td>2.21 / 3.15</td></tr>
-<tr><td class="l">PyTorch</td><td>2.15</td></tr>
-<tr><td class="l">SHAP / pymatgen</td><td>0.54 / 2026.10</td></tr>
-</table>
-</div>
-</div>
-
-<!-- ===================== 5 RESULTS ===================== -->
-<h1 class="chap" id="s5" data-toc="5  Results and Discussion">Chapter 5&nbsp;&nbsp;Results and Discussion</h1>
-
-<h2 id="s5-1">5.1 Linear regression and gradient descent</h2>
-<p>The normal equation was solved in NumPy and matched scikit-learn (largest difference 6 &times; 10<sup>&minus;8</sup>). As X<sup>T</sup>X is singular for our collinear descriptors, the pseudo-inverse was used:</p>
-<pre class="code">class NormalEquation(BaseEstimator, RegressorMixin):
-    def fit(self, X, y, sample_weight=None):
-        X, y = np.asarray(X, float), np.asarray(y, float)
-        sw = np.ones(len(y)) if sample_weight is None else sample_weight
-        xm, ym = np.average(X, axis=0, weights=sw), np.average(y, weights=sw)
-        Xc, yc = X - xm, y - ym                       # centre, so the intercept drops out
-        XtW = Xc.T * sw
-        self.coef_ = np.linalg.pinv(XtW @ Xc) @ (XtW @ yc)
-        self.intercept_ = ym - xm @ self.coef_
-        return self</pre>
-<p>For gradient descent on the condition inputs, &lambda;<sub>max</sub> = 3.72, so it is stable only for &alpha; &lt; 0.54 ([[f:gd]]). With &alpha; = 0.27 the cost reached the normal-equation minimum (J = 261.5); with &alpha; = 0.0013 it was still 276 after 3000 iterations; with &alpha; = 0.55 it diverged.</p>
-<figure id="f-gd" class="w75">
-<img src="../figures/fig09_gradient_descent_cost.png" alt="">
-<figcaption>Cost against iteration for a learning rate that is too small, a good one, and one above 2/&lambda;<sub>max</sub></figcaption>
-</figure>
-<p>On unseen catalysts plain MLR failed badly (R&sup2; = &minus;1.248): with 58 correlated inputs and 268 runs the unpenalized coefficients become large and do not transfer. Ridge improved this to &minus;0.402, and Lasso was the only linear model with a positive score (0.061), keeping only four inputs ([[f:ridge]]).</p>
-<figure id="f-ridge" class="w75">
-<img src="../figures/fig10_ridge_lasso_cv.png" alt="">
-<figcaption>Out-of-fold RMSE against the penalty &alpha; for Ridge and Lasso</figcaption>
-</figure>
-
-<h2 id="s5-2">5.2 Comparison of regression models</h2>
-<p>For KNN the best k was 3 under the random split but 20 for unseen catalysts, and decision trees deeper than 3 levels were worse than the mean for unseen catalysts ([[f:kcurve]], [[f:depth]]): for a new catalyst there are no close neighbours from the same catalyst, so averaging more is safer.</p>
-<div class="fig-row">
-<figure id="f-kcurve">
-<img src="../figures/fig12_knn_k_curve.png" alt="">
-<figcaption>KNN regression: error against k</figcaption>
-</figure>
-<figure id="f-depth">
-<img src="../figures/fig13_tree_depth_curve.png" alt="">
-<figcaption>Decision tree: error against maximum depth</figcaption>
-</figure>
-</div>
-<p>[[t:reg]] compares all regression models. The <b>random forest</b> was best under both schemes: R&sup2; = 0.451 for the random split but only 0.194 (MAE 19.1) for unseen catalysts. XGBoost was nearly as good on the random split (0.425) but fell to 0.080 on unseen catalysts. Every model loses a large part of its score when whole catalysts are held out, because the random split mostly tests interpolation between runs of the same catalyst in the same laboratory. The parity plot ([[f:parity]]) shows that predictions for new catalysts are pulled towards 60-80 %.</p>
-<div class="tbl keep" id="t-reg">
-<div class="cap">Regression results (out-of-fold, 268 runs; MAE in % points; best model in bold)</div>
-{{CSV:regression}}
-</div>
-<div class="fig-row">
-<figure id="f-r2">
-<img src="../figures/fig16_r2_comparison.png" alt="">
-<figcaption>R&sup2; of every regression model under both splits</figcaption>
-</figure>
-<figure id="f-parity" class="s">
-<img src="../figures/fig17_parity_best_unseen.png" alt="">
-<figcaption>Predicted against reported yield, random forest, unseen catalysts</figcaption>
-</figure>
-</div>
-
-<h2 id="s5-3">5.3 Classification of high-yield runs</h2>
-<p>The results for unseen catalysts are given in [[t:clf]] and [[f:roc]]. The <b>SVM with RBF kernel</b> was best (F1 = 0.617, AUC = 0.764), close to the random forest (F1 = 0.609, AUC = 0.734) and KNN (AUC = 0.717). Naive Bayes and the decision tree found most high-yield runs (recall 0.77) but gave many false alarms. For logistic regression (AUC 0.681) the threshold can be moved: at 0.6 it flags 30 % of the runs with a precision of 0.575, so a flag raises the chance of a high yield from one in three to about one in two. Its largest odds ratio belonged to the flag "EG:PET ratio not reported", a reporting effect rather than chemistry.</p>
-<div class="tbl keep" id="t-clf">
-<div class="cap">Classification of high-yield runs, unseen-catalyst split (best model in bold)</div>
-{{CSV:classification}}
-</div>
-<figure id="f-roc" class="w65">
-<img src="../figures/fig21_roc_curves.png" alt="">
-<figcaption>ROC curves of all classifiers for the unseen-catalyst split (left) and the random split (right)</figcaption>
-</figure>
-
-<h2 id="s5-4">5.4 Neural networks, SHAP and lab calibration</h2>
-<p>Both Keras networks had two hidden layers (64 and 32 ReLU units). The learning curves ([[f:keras]]) show overfitting: the training loss of Network A keeps falling while the validation loss rises; in Network B (L2, 20 % dropout, early stopping) the gap is smaller. Still, for unseen catalysts both were negative ([[t:nn]]): with 268 runs and about 70 inputs, a network with thousands of weights has too many parameters. The kinetic-hybrid network was better on the random split (0.330) but also negative for new catalysts, because literature data report mostly end points and contain too little time-course information.</p>
-<figure id="f-keras" class="w65">
-<img src="../figures/fig26_keras_learning_curves.png" alt="">
-<figcaption>Training and validation loss of Keras Network A and Network B for one fold</figcaption>
-</figure>
-<div class="tbl" id="t-nn">
-<div class="cap">Neural networks, kinetic-hybrid model and lab-calibrated model (out-of-fold)</div>
-{{CSV:nn}}
-</div>
-<p>The SHAP analysis ([[f:shap]]) shows that the EG:PET ratio has the largest effect (mean |SHAP| 8.8 % points), followed by reaction time (5.8), catalyst loading (4.5) and temperature (4.1); the first catalyst inputs are the calcination temperature, the presence of zinc and the ionic radius of the metals. Finally, a model with a learned offset for each laboratory (paper) reached R&sup2; = 0.482 for a new catalyst from a laboratory already in the data. Most of the remaining error therefore comes from differences between laboratories, so one or two reference runs in our own laboratory would make the predictions much more reliable.</p>
-<figure id="f-shap" class="w45">
-<img src="../figures/fig29_shap_beeswarm.png" alt="">
-<figcaption>SHAP beeswarm plot: each dot is one run, coloured by the value of the input</figcaption>
-</figure>
-
-<h2 id="s5-5">5.5 Limitations</h2>
-<ul>
-<li><b>Laboratory differences:</b> the PET grade, reactor and the way BHET is measured differ between papers.</li>
-<li><b>Missing characterization:</b> BET area is missing in 62 % and acid/base sites in 93 % of the runs.</li>
-<li><b>Publication bias:</b> papers report their best results, so low-yield runs are rare.</li>
-<li><b>Small data:</b> 268 runs over 86 catalysts, 46 of them seen only once.</li>
-</ul>
-<p>The model is therefore a <b>screening tool</b>: it can suggest conditions and give an expected range, but a new catalyst must still be tested in the laboratory.</p>
-
-<!-- ===================== 6 APPLICATION ===================== -->
-<h1 class="chap" id="s6" data-toc="6  Application to the ZnO-MgO Catalyst">Chapter 6&nbsp;&nbsp;Application to the ZnO-MgO Catalyst</h1>
-<p>ZnO-MgO was described in the same way as the training runs: mixed oxide, metals Zn and Mg, calcined at 500 &deg;C, BET area 30 m<sup>2</sup>/g and particle size 25 nm (expected values from the laboratory manual [5]). The conditions were varied over temperature (160-197 &deg;C) and time (30-600 min) at EG:PET = 6 and 4 wt % catalyst. For an uncertainty, 20 XGBoost models were trained on bootstrap samples of whole papers, and the 10th-90th percentile of their predictions is reported as an 80 % band (code in Appendix A.6).</p>
-<div class="tbl keep" id="t-zno">
-<div class="cap">Predicted BHET yield (%) of ZnO-MgO at EG:PET = 6 and 4 wt % catalyst (mean of 20 models)</div>
-{{CSV:zno}}
-</div>
-<div class="fig-row">
-<figure id="f-zheat">
-<img src="../figures/fig32_zno_mgo_heatmap.png" alt="">
-<figcaption>Predicted yield of ZnO-MgO over temperature and time</figcaption>
-</figure>
-<figure id="f-zcurve">
-<img src="../figures/fig33_zno_mgo_time_curves.png" alt="">
-<figcaption>Predicted yield against time with 80 % bands</figcaption>
-</figure>
-</div>
-<p>The yield rises with temperature and time and levels off after about 2 h ([[t:zno]], [[f:zheat]], [[f:zcurve]]). At 180 &deg;C the model predicts 69 % after 2 h (band 58-82 %); at 197 &deg;C about 80 % (band 71-89 %). Raising the EG:PET ratio from 6 to 8 also gives about 80 %, while raising the loading from 1 to 10 wt % adds only about 8 points. The laboratory target (88-93 %) is above the predicted band, probably because the model has seen few binary oxides like this one and the surface area was assumed, not measured. We therefore suggest these first experiments: (1) 180 &deg;C, 2 h, EG:PET 6, 4 wt % (prediction 69 %); (2) the same at EG:PET 8 (80 %); (3) 197 &deg;C, 2 h, EG:PET 6 (80 %); and one zinc acetate run at condition (1) as a laboratory reference.</p>
-
-<!-- ===================== 7 CONCLUSIONS ===================== -->
-<h1 class="chap" id="s7" data-toc="7  Conclusions">Chapter 7&nbsp;&nbsp;Conclusions</h1>
-<h2 id="s7-1">7.1 Conclusions</h2>
-<ol>
-<li>A dataset of 922 PET glycolysis runs from 70 sources was built and checked; 268 runs of metal-based heterogeneous catalysts were used for modelling.</li>
-<li>Describing catalysts by class and element properties allows predictions for catalysts not in the training data.</li>
-<li>The random forest was the best regression model (R&sup2; = 0.451 random split, 0.194 unseen catalyst); linear models (normal equation, gradient descent, Ridge) did not transfer to new catalysts.</li>
-<li>The RBF SVM was the best classifier for unseen catalysts (F1 = 0.617, AUC = 0.764).</li>
-<li>Neural networks overfitted the small dataset; a per-laboratory offset raised R&sup2; to 0.482 for a known laboratory.</li>
-<li>For ZnO-MgO the model predicts 69 % BHET at 180 &deg;C and 2 h and about 80 % at 197 &deg;C or EG:PET 8.</li>
-<li>Holding out whole catalysts in validation is essential: a random split overstated R&sup2; by more than two times.</li>
-</ol>
-<h2 id="s7-2">7.2 Future scope</h2>
-<p>Test ZnO-MgO at the suggested conditions with a zinc acetate reference, measure its BET area and acid/base sites, add these runs to the dataset, and use the model's uncertainty to choose the next experiment.</p>
-<h2 id="s7-3">7.3 Contribution of members</h2>
-{{MEMBERS_CONTRIB}}
-
-<!-- ===================== REFERENCES ===================== -->
-<h1 class="end" id="refs">References</h1>
-<ol class="refs">
-<li>[1]&nbsp; "Polyethylene Terephthalate (PET) Recycled by Catalytic Glycolysis: A Bridge toward Circular Economy Principles," <i>Materials</i>, vol. 17, 2024, doi:10.3390/ma17122991.</li>
-<li>[2]&nbsp; "Comparison of Catalyst Effectiveness in Different Chemical Depolymerization Methods of Poly(ethylene terephthalate)," <i>Molecules</i>, vol. 28, 2023, doi:10.3390/molecules28176385.</li>
-<li>[3]&nbsp; "Progress in the catalytic glycolysis of polyethylene terephthalate," <i>Journal of Environmental Management</i>, 2021, doi:10.1016/j.jenvman.2021.113267.</li>
-<li>[4]&nbsp; D. Sharma <i>et al.</i>, "Integrated Chemical Upcycling of Poly(ethylene terephthalate) Waste to Multiple Value-Added Products Catalyzed by Ni<sub>2</sub>P Supported on SiO<sub>2</sub>," <i>ACS ES&amp;T Engineering</i>, 2025, doi:10.1021/acsestengg.5c00357.</li>
-<li>[5]&nbsp; Laboratory manual, "Synthesis of binary ZnO-MgO nanocomposite catalyst and its application in PET glycolytic depolymerization to BHET," Department of Chemical Engineering, MNIT Jaipur, 2026 (unpublished).</li>
-<li>[6]&nbsp; "Recent advancement on heterogeneous metal catalysts for the upgradation of PET plastic waste into BHET," <i>Reaction Chemistry &amp; Engineering</i>, 2026, doi:10.1039/D5RE00372E.</li>
-<li>[7]&nbsp; Batchelor <i>et al.</i>, "Dataset in support of: Catalysts for the Glycolysis of PET: High-Throughput Experimentation to Design a Thermoresponsive Approach," University of Birmingham, doi:10.25500/edata.bham.00001702.</li>
-<li>[8]&nbsp; S. P. Ong <i>et al.</i>, "Python Materials Genomics (pymatgen)," <i>Computational Materials Science</i>, vol. 68, pp. 314-319, 2013.</li>
-<li>[9]&nbsp; F. Chollet <i>et al.</i>, <i>Keras</i>, 2015, https://keras.io; M. Abadi <i>et al.</i>, "TensorFlow," 2015, arXiv:1603.04467.</li>
-<li>[10]&nbsp; S. M. Lundberg and S.-I. Lee, "A unified approach to interpreting model predictions," <i>NeurIPS</i>, vol. 30, 2017.</li>
-<li>[11]&nbsp; F. Pedregosa <i>et al.</i>, "Scikit-learn: Machine Learning in Python," <i>JMLR</i>, vol. 12, pp. 2825-2830, 2011.</li>
-<li>[12]&nbsp; T. Chen and C. Guestrin, "XGBoost: A scalable tree boosting system," <i>Proc. 22nd ACM SIGKDD</i>, pp. 785-794, 2016.</li>
-</ol>
-<p class="small">The full list of the 70 sources of the dataset, with DOIs, is in <i>data/papers.csv</i> submitted with the code.</p>
-<p class="small"><b>Image credits</b> (Wikimedia Commons): PET recycling routes, V. Beghetto, R. Sole, C. Buranello <i>et al.</i>, CC BY 4.0; PET repeat unit, Schippmeister, CC BY-SA 4.0; BHET, public domain; k-fold CV, Gufosowa, CC BY-SA 4.0; KNN, AnAj, CC BY-SA 3.0; random forest, Harry585, CC BY-SA 4.0; logistic curve, public domain; SVM margin, Larhmam, CC BY-SA 4.0; neural network, Glosser.ca, CC BY-SA 3.0.</p>
-
-<!-- ===================== APPENDIX ===================== -->
-<h1 class="end" id="appA">Appendix A&nbsp;&nbsp;Essential Python Code</h1>
-<p>The main parts of the code are given below (plotting code left out, some lines shortened). The complete notebooks and the <i>src/</i> module are submitted with the report.</p>
-
-<h2 id="appA-1">A.1 Out-of-fold evaluation with nested tuning</h2>
+<h2 id="s4-3">4.3 Out-of-fold evaluation with nested tuning</h2>
 <pre class="code">def tuned(est, grid):        # inner CV also keeps catalysts together
     return GridSearchCV(est, grid, cv=GroupKFold(4),
                         scoring="neg_root_mean_squared_error", n_jobs=-1)
@@ -410,7 +223,20 @@ def evaluate(name, model):
         RESULTS.append(dict(model=name, split=kind, R2=r2_score(yv, p),
                             MAE=mean_absolute_error(yv, p)))</pre>
 
-<h2 id="appA-2">A.2 Gradient descent from scratch</h2>
+<h2 id="s4-4">4.4 Normal equation</h2>
+<p>Our descriptors are strongly correlated, so X<sup>T</sup>X turned out to be singular and we used the pseudo-inverse instead of the plain inverse.</p>
+<pre class="code">class NormalEquation(BaseEstimator, RegressorMixin):
+    def fit(self, X, y, sample_weight=None):
+        X, y = np.asarray(X, float), np.asarray(y, float)
+        sw = np.ones(len(y)) if sample_weight is None else sample_weight
+        xm, ym = np.average(X, axis=0, weights=sw), np.average(y, weights=sw)
+        Xc, yc = X - xm, y - ym                       # centre, so the intercept drops out
+        XtW = Xc.T * sw
+        self.coef_ = np.linalg.pinv(XtW @ Xc) @ (XtW @ yc)
+        self.intercept_ = ym - xm @ self.coef_
+        return self</pre>
+
+<h2 id="s4-5">4.5 Gradient descent from scratch</h2>
 <pre class="code">A = np.column_stack([np.ones(len(Zc)), Zc])     # intercept + condition columns
 sw = w / w.sum()
 
@@ -431,7 +257,7 @@ print("GD stable for lr &lt;", 2 / lam.max())       # 0.54 for our data
 runs = {k: gradient_descent(v, 3000) for k, v in
         {"too small": 0.0013, "good": 1 / lam.max(), "too large": 2.05 / lam.max()}.items()}</pre>
 
-<h2 id="appA-3">A.3 Regression models</h2>
+<h2 id="s4-6">4.6 Regression models</h2>
 <pre class="code">evaluate("Linear (normal eq.)", scaled(NormalEquation()))
 evaluate("Ridge", tuned(scaled(Ridge()), {"ridge__alpha": np.logspace(-1, 5, 13)}))
 evaluate("Lasso", tuned(scaled(Lasso(max_iter=20000)), {"lasso__alpha": np.logspace(-2, 1.3, 12)}))
@@ -444,7 +270,7 @@ evaluate("Random forest", tuned(imputed(RandomForestRegressor(n_estimators=200, 
 evaluate("SVR (RBF)", tuned(scaled(SVR(kernel="rbf")),
                             {"svr__C": [10, 30, 100], "svr__gamma": ["scale", 0.01, 0.03]}))</pre>
 
-<h2 id="appA-4">A.4 Classification models</h2>
+<h2 id="s4-7">4.7 Classification models</h2>
 <pre class="code">label = (y &gt;= 80).astype(int).to_numpy()        # 1 = high-yield run
 MODELS = {
     "Logistic regression": (scaled(LogisticRegression(class_weight="balanced", max_iter=5000)),
@@ -465,7 +291,7 @@ for name, (est, grid) in MODELS.items():
         score[te], pred[te] = score_of(m, X.iloc[te]), m.predict(X.iloc[te])
     print(name, f1_score(label, pred), roc_auc_score(label, score))</pre>
 
-<h2 id="appA-5">A.5 Keras network</h2>
+<h2 id="s4-8">4.8 Keras neural network</h2>
 <pre class="code">def make_net(n_in, kind, seed):
     keras.utils.set_random_seed(seed)
     reg = regularizers.l2(1e-3) if kind == "B" else None
@@ -481,7 +307,7 @@ for name, (est, grid) in MODELS.items():
 cb = [keras.callbacks.EarlyStopping(monitor="val_mse", patience=30, restore_best_weights=True)]
 hist = net.fit(train_ds, validation_data=val_ds, epochs=300, verbose=0, callbacks=cb)</pre>
 
-<h2 id="appA-6">A.6 Prediction for the ZnO-MgO catalyst</h2>
+<h2 id="s4-9">4.9 Prediction for the ZnO-MgO catalyst</h2>
 <pre class="code">paper_ids = meta.paper_id.unique()
 boot_models = []
 for b in range(20):                               # bootstrap over whole papers
@@ -497,6 +323,150 @@ def predict_band(cond):
     out["low_10pct"] = np.percentile(P, 10, axis=0).round(1)
     out["high_90pct"] = np.percentile(P, 90, axis=0).round(1)
     return out</pre>
+
+<!-- ===================== 5 RESULTS ===================== -->
+<h1 class="chap" id="s5" data-toc="5  Results and Discussion">Chapter 5&nbsp;&nbsp;Results and Discussion</h1>
+
+<h2 id="s5-1">5.1 A first look at the data</h2>
+<p>The BHET yields are spread over a wide range ([[f:yield]]). There is a peak at 75-85 %, which comes from the optimum runs that papers like to highlight, and a long tail of low values from condition sweeps and weaker catalysts. Missing values turned out to be the biggest weakness of the data ([[f:missing]]). Conditions are almost always reported, but in the modelling subset the BET area is missing for 62 % of runs and the acid and base site densities for about 93 %.</p>
+<div class="fig-row">
+<figure id="f-yield">
+<img src="../figures/fig03_yield_distribution.png" alt="">
+<figcaption>Distribution of the BHET yield with the 80 % line used for classification</figcaption>
+</figure>
+<figure id="f-missing">
+<img src="../figures/fig05_missing_values.png" alt="">
+<figcaption>Fraction of missing values per input</figcaption>
+</figure>
+</div>
+<p>[[f:cond]] plots the yield against the four main conditions. About 85 % of runs are between 180 and 200 &deg;C, and at any fixed condition the yields are all over the place. In other words, the conditions alone don't explain the yield; the catalyst and the lab matter just as much. No single variable correlates strongly with the yield (Spearman |&rho;| &le; 0.29), and that was our first hint that linear models would struggle.</p>
+<figure id="f-cond" class="w70">
+<img src="../figures/fig04_yield_vs_conditions.png" alt="">
+<figcaption>BHET yield against temperature, reaction time, EG:PET ratio and catalyst loading</figcaption>
+</figure>
+
+<h2 id="s5-2">5.2 Linear regression and gradient descent</h2>
+<p>Our NumPy normal-equation solution (Section 4.4) matched scikit-learn to within 6 &times; 10<sup>&minus;8</sup>, so we were confident the implementation was right. For gradient descent on the condition inputs, &lambda;<sub>max</sub> came out as 3.72, which means it is only stable for &alpha; &lt; 0.54 ([[f:gd]]). With &alpha; = 0.27 the cost reached the same minimum as the normal equation (J = 261.5). With &alpha; = 0.0013 it was still at 276 after 3000 iterations, and with &alpha; = 0.55 it blew up, just as the theory says it should.</p>
+<figure id="f-gd" class="w75">
+<img src="../figures/fig09_gradient_descent_cost.png" alt="">
+<figcaption>Cost against iteration for a learning rate that is too small, a good one, and one above 2/&lambda;<sub>max</sub></figcaption>
+</figure>
+<p>On unseen catalysts, plain linear regression did very badly (R&sup2; = &minus;1.248). With 58 correlated columns and only 268 runs, the unpenalised coefficients grow large and don't carry over to new catalysts. Ridge brought this up to &minus;0.402, and Lasso was the only linear model to score above zero (0.061), keeping just four inputs ([[f:ridge]]).</p>
+<figure id="f-ridge" class="w75">
+<img src="../figures/fig10_ridge_lasso_cv.png" alt="">
+<figcaption>Out-of-fold RMSE against the penalty &alpha; for Ridge and Lasso</figcaption>
+</figure>
+
+<h2 id="s5-3">5.3 Comparison of regression models</h2>
+<p>Two tuning results told us a lot about the problem. For KNN, the best k was 3 under the random split but 20 for unseen catalysts. And decision trees deeper than 3 levels did worse than just predicting the mean for unseen catalysts ([[f:kcurve]], [[f:depth]]). The reason is the same in both cases: a new catalyst has no close neighbours from the same catalyst in the training data, so averaging over more runs is the safer choice.</p>
+<div class="fig-row">
+<figure id="f-kcurve">
+<img src="../figures/fig12_knn_k_curve.png" alt="">
+<figcaption>KNN regression: error against k</figcaption>
+</figure>
+<figure id="f-depth">
+<img src="../figures/fig13_tree_depth_curve.png" alt="">
+<figcaption>Decision tree: error against maximum depth</figcaption>
+</figure>
+</div>
+<p>[[t:reg]] puts all the regression models side by side. The <b>random forest</b> came out on top in both schemes, with R&sup2; = 0.451 on the random split, but only 0.194 (MAE 19.1) for unseen catalysts. XGBoost was almost as good on the random split (0.425) but dropped to 0.080 for unseen catalysts. Every model loses a big part of its score once whole catalysts are held out. This is because the random split mainly tests interpolation between runs of the same catalyst from the same lab, which is a much easier job. The parity plot ([[f:parity]]) shows that predictions for new catalysts get pulled towards the 60-80 % range.</p>
+<div class="tbl keep" id="t-reg">
+<div class="cap">Regression results (out-of-fold, 268 runs; MAE in % points; best model in bold)</div>
+{{CSV:regression}}
+</div>
+<div class="fig-row">
+<figure id="f-r2">
+<img src="../figures/fig16_r2_comparison.png" alt="">
+<figcaption>R&sup2; of every regression model under both splits</figcaption>
+</figure>
+<figure id="f-parity" class="s">
+<img src="../figures/fig17_parity_best_unseen.png" alt="">
+<figcaption>Predicted against reported yield, random forest, unseen catalysts</figcaption>
+</figure>
+</div>
+
+<h2 id="s5-4">5.4 Classification of high-yield runs</h2>
+<p>The results for unseen catalysts are in [[t:clf]] and [[f:roc]]. The <b>SVM with an RBF kernel</b> did best (F1 = 0.617, AUC = 0.764), with the random forest (F1 = 0.609, AUC = 0.734) and KNN (AUC = 0.717) close behind. Naive Bayes and the decision tree caught most of the high-yield runs (recall 0.77), but they also raised a lot of false alarms. Logistic regression had an AUC of 0.681, and its threshold can be moved to suit the need. At a threshold of 0.6 it flags 30 % of runs with a precision of 0.575, so a flagged run has roughly a one-in-two chance of being high-yield instead of one-in-three. One thing we found interesting: the biggest odds ratio in the logistic model belonged to the flag "EG:PET ratio not reported". That says something about how papers report their data, not about the chemistry.</p>
+<div class="tbl keep" id="t-clf">
+<div class="cap">Classification of high-yield runs, unseen-catalyst split (best model in bold)</div>
+{{CSV:classification}}
+</div>
+<figure id="f-roc" class="w65">
+<img src="../figures/fig21_roc_curves.png" alt="">
+<figcaption>ROC curves of all classifiers for the unseen-catalyst split (left) and the random split (right)</figcaption>
+</figure>
+
+<h2 id="s5-5">5.5 Neural networks, SHAP and lab calibration</h2>
+<p>Both Keras networks had two hidden layers of 64 and 32 ReLU units. Their learning curves ([[f:keras]]) show clear overfitting. In Network A the training loss keeps going down while the validation loss climbs, and in Network B (L2, 20 % dropout, early stopping) the gap is smaller. Even so, both scored below zero on unseen catalysts ([[t:nn]]). With only 268 runs, a network with thousands of weights simply has too many parameters to fit reliably. The kinetic-hybrid network did better on the random split (0.330), but it was also negative for new catalysts. Most papers only report the final yield, so there is very little time-course data for it to learn the kinetics from.</p>
+<figure id="f-keras" class="w65">
+<img src="../figures/fig26_keras_learning_curves.png" alt="">
+<figcaption>Training and validation loss of Keras Network A and Network B for one fold</figcaption>
+</figure>
+<div class="tbl keep" id="t-nn">
+<div class="cap">Neural networks, kinetic-hybrid model and lab-calibrated model (out-of-fold)</div>
+{{CSV:nn}}
+</div>
+<p>According to the SHAP analysis ([[f:shap]]), the EG:PET ratio has the biggest effect on the predicted yield (mean |SHAP| of 8.8 % points), followed by reaction time (5.8), catalyst loading (4.5) and temperature (4.1). The most important catalyst inputs are the calcination temperature, whether the catalyst contains zinc, and the ionic radius of the metals. That zinc shows up near the top fits well with what is known about zinc catalysts.</p>
+<figure id="f-shap" class="w45">
+<img src="../figures/fig29_shap_beeswarm.png" alt="">
+<figcaption>SHAP beeswarm plot: each dot is one run, coloured by the value of the input</figcaption>
+</figure>
+<p>Lastly, we gave the model a learned offset for each laboratory (paper). For a new catalyst coming from a lab already in the data, R&sup2; then rose to 0.482. This tells us that much of the remaining error comes from differences between labs, not from the catalyst itself. In practice, running one or two reference experiments in our own lab would make the predictions a lot more reliable.</p>
+
+<h2 id="s5-6">5.6 Predicted yield of the ZnO-MgO catalyst</h2>
+<p>We described ZnO-MgO exactly like the training catalysts: mixed oxide, metals Zn and Mg, calcined at 500 &deg;C, BET area 30 m<sup>2</sup>/g and particle size 25 nm. The last two are the values expected from the lab manual [5], not measurements. Temperature was varied from 160 to 197 &deg;C and time from 30 to 600 min, with EG:PET = 6 and 4 wt % catalyst. The band given is the 10th to 90th percentile of the 20 bootstrap models (Section 4.9).</p>
+<div class="tbl keep" id="t-zno">
+<div class="cap">Predicted BHET yield (%) of ZnO-MgO at EG:PET = 6 and 4 wt % catalyst (mean of 20 models)</div>
+{{CSV:zno}}
+</div>
+<div class="fig-row">
+<figure id="f-zheat">
+<img src="../figures/fig32_zno_mgo_heatmap.png" alt="">
+<figcaption>Predicted yield of ZnO-MgO over temperature and time</figcaption>
+</figure>
+<figure id="f-zcurve">
+<img src="../figures/fig33_zno_mgo_time_curves.png" alt="">
+<figcaption>Predicted yield against time with 80 % bands</figcaption>
+</figure>
+</div>
+<p>The predicted yield goes up with temperature and time, and levels off after about 2 h ([[t:zno]], [[f:zheat]], [[f:zcurve]]). At 180 &deg;C the model predicts 69 % after 2 h (band 58-82 %), and at 197 &deg;C about 80 % (band 71-89 %). Raising EG:PET from 6 to 8 also gives about 80 %, whereas raising the loading from 1 to 10 wt % only adds around 8 points. The lab target of 88-93 % is above the predicted band. We think this is mostly because the model has seen few binary oxides like this one, and because the surface area was assumed rather than measured. Based on this, we would suggest starting with: (1) 180 &deg;C, 2 h, EG:PET 6, 4 wt % (predicted 69 %); (2) the same but with EG:PET 8 (80 %); (3) 197 &deg;C, 2 h, EG:PET 6 (80 %); plus one zinc acetate run at condition (1) as a reference for our lab.</p>
+
+<h2 id="s5-7">5.7 Limitations</h2>
+<p>A few limits of this work should be kept in mind. Labs differ in the grade of PET, the reactor and how they measure BHET, and the model can't fully separate these effects from the catalyst. Many catalyst properties are missing: BET area for 62 % of runs and acid/base sites for 93 %. Papers also tend to report their best results, so low-yield runs are under-represented. And the data are small, with 268 runs over 86 catalysts, 46 of which appear only once. For these reasons we see the model as a <b>screening tool</b>. It can suggest which conditions to try and what range of yield to expect, but a new catalyst still has to be tested in the lab.</p>
+
+<!-- ===================== 6 CONCLUSIONS ===================== -->
+<h1 class="chap" id="s6" data-toc="6  Conclusions">Chapter 6&nbsp;&nbsp;Conclusions</h1>
+<p>The main things we learned from this project are:</p>
+<ol>
+<li>We built and double-checked a dataset of 922 PET glycolysis runs from 70 sources. The 268 runs with metal-based heterogeneous catalysts were used for modelling.</li>
+<li>Describing a catalyst by its class and the properties of its metals makes it possible to predict for catalysts that are not in the training data.</li>
+<li>The random forest was the best regression model (R&sup2; = 0.451 on the random split, 0.194 for unseen catalysts). Linear models, whether solved by the normal equation, gradient descent or Ridge, did not carry over to new catalysts.</li>
+<li>For unseen catalysts, the RBF SVM was the best classifier of high-yield runs (F1 = 0.617, AUC = 0.764).</li>
+<li>The neural networks overfitted our small dataset. Adding a per-laboratory offset raised R&sup2; to 0.482 when the lab was already known.</li>
+<li>For ZnO-MgO, the model predicts 69 % BHET at 180 &deg;C and 2 h, and about 80 % at 197 &deg;C or at EG:PET 8.</li>
+<li>The way the model is validated matters as much as the model itself. A random split overstated R&sup2; by more than two times compared with holding out whole catalysts.</li>
+</ol>
+<p><b>Future scope.</b> The obvious next step is to run ZnO-MgO at the suggested conditions alongside a zinc acetate reference, measure its BET area and acid/base sites, and add those runs to the dataset. After that, the spread of the model's predictions can be used to decide which experiment to run next, so each new lab run adds as much information as possible.</p>
+
+<!-- ===================== REFERENCES ===================== -->
+<h1 class="end" id="refs">References</h1>
+<ol class="refs">
+<li>[1]&nbsp; "Polyethylene Terephthalate (PET) Recycled by Catalytic Glycolysis: A Bridge toward Circular Economy Principles," <i>Materials</i>, vol. 17, 2024, <a href="https://doi.org/10.3390/ma17122991">doi:10.3390/ma17122991</a>.</li>
+<li>[2]&nbsp; "Comparison of Catalyst Effectiveness in Different Chemical Depolymerization Methods of Poly(ethylene terephthalate)," <i>Molecules</i>, vol. 28, 2023, <a href="https://doi.org/10.3390/molecules28176385">doi:10.3390/molecules28176385</a>.</li>
+<li>[3]&nbsp; "Progress in the catalytic glycolysis of polyethylene terephthalate," <i>Journal of Environmental Management</i>, 2021, <a href="https://doi.org/10.1016/j.jenvman.2021.113267">doi:10.1016/j.jenvman.2021.113267</a>.</li>
+<li>[4]&nbsp; D. Sharma <i>et al.</i>, "Integrated Chemical Upcycling of Poly(ethylene terephthalate) Waste to Multiple Value-Added Products Catalyzed by Ni<sub>2</sub>P Supported on SiO<sub>2</sub>," <i>ACS ES&amp;T Engineering</i>, 2025, <a href="https://doi.org/10.1021/acsestengg.5c00357">doi:10.1021/acsestengg.5c00357</a>.</li>
+<li>[5]&nbsp; Laboratory manual, "Synthesis of binary ZnO-MgO nanocomposite catalyst and its application in PET glycolytic depolymerization to BHET," Department of Chemical Engineering, MNIT Jaipur, 2026 (unpublished).</li>
+<li>[6]&nbsp; "Recent advancement on heterogeneous metal catalysts for the upgradation of PET plastic waste into BHET," <i>Reaction Chemistry &amp; Engineering</i>, 2026, <a href="https://doi.org/10.1039/D5RE00372E">doi:10.1039/D5RE00372E</a>.</li>
+<li>[7]&nbsp; Batchelor <i>et al.</i>, "Dataset in support of: Catalysts for the Glycolysis of PET: High-Throughput Experimentation to Design a Thermoresponsive Approach," University of Birmingham, <a href="https://doi.org/10.25500/edata.bham.00001702">doi:10.25500/edata.bham.00001702</a>.</li>
+<li>[8]&nbsp; S. P. Ong <i>et al.</i>, "Python Materials Genomics (pymatgen)," <i>Computational Materials Science</i>, vol. 68, pp. 314-319, 2013.</li>
+<li>[9]&nbsp; F. Chollet <i>et al.</i>, <i>Keras</i>, 2015, <a href="https://keras.io">https://keras.io</a>; M. Abadi <i>et al.</i>, "TensorFlow," 2015, <a href="https://arxiv.org/abs/1603.04467">arXiv:1603.04467</a>.</li>
+<li>[10]&nbsp; S. M. Lundberg and S.-I. Lee, "A unified approach to interpreting model predictions," <i>NeurIPS</i>, vol. 30, 2017.</li>
+<li>[11]&nbsp; F. Pedregosa <i>et al.</i>, "Scikit-learn: Machine Learning in Python," <i>JMLR</i>, vol. 12, pp. 2825-2830, 2011.</li>
+<li>[12]&nbsp; T. Chen and C. Guestrin, "XGBoost: A scalable tree boosting system," <i>Proc. 22nd ACM SIGKDD</i>, pp. 785-794, 2016.</li>
+<li>[13]&nbsp; R. K. Singh, T. Soni, S. S. Somnath and T. Kaswan, "PET glycolysis BHET-yield dataset and machine-learning code" (this work), GitHub repository, 2026, <a href="https://github.com/grv-io/pet-glycolysis-bhet-ml">https://github.com/grv-io/pet-glycolysis-bhet-ml</a>.</li>
+</ol>
+<p class="small">The full list of the 70 sources of the dataset, with DOIs, is in <i>data/papers.csv</i>: <a href="https://github.com/grv-io/pet-glycolysis-bhet-ml/blob/main/data/papers.csv">https://github.com/grv-io/pet-glycolysis-bhet-ml/blob/main/data/papers.csv</a>. The cleaned dataset used for training is in the <i>data/</i> folder of the same repository.</p>
+<p class="small"><b>Image credits</b> (Wikimedia Commons): PET recycling routes, V. Beghetto, R. Sole, C. Buranello <i>et al.</i>, CC BY 4.0; PET repeat unit, Schippmeister, CC BY-SA 4.0; BHET, public domain; k-fold CV, Gufosowa, CC BY-SA 4.0; random forest, Harry585, CC BY-SA 4.0; neural network, Glosser.ca, CC BY-SA 3.0.</p>
 
 </body>
 </html>

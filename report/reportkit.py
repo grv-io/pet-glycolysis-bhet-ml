@@ -155,7 +155,7 @@ def find_pages(raw_pdf, heads, figs, tabs):
     text = [squash(doc[i].get_text()) for i in range(len(doc))]
     n_pages = len(doc)
     doc.close()
-    body = next(i for i in range(n_pages) if "Chapter1" in text[i] and "Chapter1Introduction" in text[i])
+    body = next(i for i in range(n_pages) if "Chapter1ProblemStatement" in text[i])
     front = {}
     for key, word in (("decl", "DECLARATION"), ("ack", "ACKNOWLEDGEMENT"), ("abstract", "ABSTRACT")):
         front[key] = next((i for i in range(1, n_pages) if word in text[i]), None)
@@ -193,7 +193,7 @@ def stamp(raw_pdf, out_pdf, team, short_title, heads, absp, front, body):
             page.insert_text((cx - w / 2, 34), short_title, fontname="tiit", fontsize=8.5, color=(0.3, 0.3, 0.3))
             page.draw_line((left, 40), (right, 40), color=(0.5, 0.5, 0.5), width=0.4)
     toc = [[1, "Cover", 1]]
-    for key, name in (("decl", "Declaration"), ("ack", "Acknowledgement"), ("abstract", "Abstract")):
+    for key, name in (("decl", "Self Declaration"), ("ack", "Acknowledgement"), ("abstract", "Abstract")):
         if front.get(key) is not None:
             toc.append([1, name, front[key] + 1])
     toc += [[lvl, text, absp[hid] + 1] for lvl, hid, text, _ in heads if hid in absp]
